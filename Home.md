@@ -2,8 +2,8 @@ Welcome to the DroidCoroutinesUsecases wiki!
 
 
 
-|   | **` Contents of Wiki `** |
-| - | ------------------------ |
+| **` Contents of Wiki `** |
+| - |
 | [**`Description`**]() |
 | [**`Single network request`**](#1-perform-single-network-request) |
 | [**`Sequential network request`**](#2-perform-two-sequential-network-requests) |
