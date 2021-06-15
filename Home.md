@@ -16,8 +16,8 @@ Welcome to the DroidCoroutinesUsecases wiki!
 | [**` Analyzing and debugging of coroutines`**](#9-debugging-coroutines) |
 | [**`How to perform a heavy operation in background thread`**](#10-offload-expensive-calculation-to-background-thread) |
 | [**`How to perform cancellation`**](#11-cooperative-cancellation) |
-| [**`Using many coroutines to pass on the work](#12-offload-expensive-calculation-to-several-coroutines) |
+| [**`Using many coroutines to pass on the work`**](#12-offload-expensive-calculation-to-several-coroutines) |
 | [**`How to perform exception handling in the coroutines`**](#13-exception-handling) |
-| [**`How to run the coroutine even if the user leaves the screen](#14-continue-coroutine-execution-when-the-user-leaves-the-screen) |
+| [**`How to run the coroutine even if the user leaves the screen`**](#14-continue-coroutine-execution-when-the-user-leaves-the-screen) |
 | [**`Using work manager along with coroutines`**](#15-using-workmanager-with-coroutines) |
 | [**`UI intensive work without freezing the UI`**](#17-perform-expensive-calculation-on-main-thread-without-freezing-the-ui) |
