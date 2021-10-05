@@ -2,7 +2,7 @@ Welcome to the DroidCoroutinesUsecases wiki!
 
 | **` Contents of Concepts Wiki `** |
 | - |
-| [How asynchronous programming works](https://github.com/devrath/DroidCoroutinesUsecases/wiki/How-asynchronous-programming-works) |
+| [**`How asynchronous programming works`**](https://github.com/devrath/DroidCoroutinesUsecases/wiki/How-asynchronous-programming-works) |
 
 
 | **` Contents of Practical Wiki `** |
