@@ -35,5 +35,19 @@ fun uploadImageToServer(image: Image) {
 * We use the many threads to achieve what we called concurrency with the help of multi-threading.
 * Understanding how threads communicate is the key to knowing concurrency.
 * All threads should be able to communicate between them seamlessly without causing problems.
+* Understanding how threads communicate is key in knowing how `concurrency` happens between the threads.
+* `Communicating` between the threads is a challenge, it is the key to the challenge of achieving a well-written concurrent code.
+* There needs to be proper synchronization.
+  * Say you are displaying the `loader`, so we display multiple frames of images one after another -> Now If before one image is displayed another image replaces it, There is a loss in the frame. So we need a data structure that manages a thread-safe condition meaning the `data structure` should work correctly even though multiple threads access it. 
+  * Accessing one data from multiple places maintaining concurrency and performance is not easy.
+
+### Good data structure for thread safety 
+* We can use `queue` as a good example for thread safety.
+* Threads communicate using the `queue` as `producers` and `consumers`, The `producer` is the one who puts the data into the queue and the `consumer` is the one who takes the data from the queue.
+* Data structure we call it as `first in first out`. Threads put the information to queue as messages thus encapsulating it.
+* Using this queue system. The consumer can wait until the message becomes available and if the thread is blocking the queue the consumer can block the queue and just try on after some time.
+   
+
+ 
 
 
