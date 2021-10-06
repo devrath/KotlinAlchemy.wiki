@@ -46,6 +46,8 @@ fun uploadImageToServer(image: Image) {
 * Threads communicate using the `queue` as `producers` and `consumers`, The `producer` is the one who puts the data into the queue and the `consumer` is the one who takes the data from the queue.
 * Data structure we call it as `first in first out`. Threads put the information to queue as messages thus encapsulating it.
 * Using this queue system. The consumer can wait until the message becomes available and if the thread is blocking the queue the consumer can block the queue and just try on after some time.
+* A good example we can take is, say there is a queue of customers in the food delivery shop KFC, Now if the food is available the consumer thread that is the person that servers the food at the counter give the food, now if food is not available the consumer will make the customers wait in the queue and block the queue so customers wait, later once the food is prepared, he unblocks the queue.
+ 
    
 
  
