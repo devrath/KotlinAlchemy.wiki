@@ -54,7 +54,35 @@ fun uploadImageToServer(image: Image) {
   * Each step has success and failure blocks, and they have to be nested inside another, we can observe a lot of nested levels here itself.
   * **`Drawback of using the nested way is passing data from one to another leading to nested levels and hard to maintain code`**
 
+### Reactive solution for callback hell 
+* Using `rx` or the reactive extensions, we can have asynchronous functions wrapped in the stream of events.
+* Rx provides useful constructs called operators and uses the observer pattern
+* You can subscribe to a stream of events map, filter, reduce, combine them using the chain of operators with a single lambda event.
 
- 
+**Callback Sample**
+```kotlin
+fun uploadImage(imagePath: String) {
+  showLoadingSpinner()
+  loadImage(imagePath) { image ->
+    resizeImage(image) { resizedImage ->
+      uploadImage(resizedImage) {
+        hideLoadingSpinner()
+      }
+    }
+  }
+}
+```
+**Callback Sample transformed to reactive sample**
+```kotlin
+fun uploadImage(imagePath: String) {
+  loadImage(imagePath)
+    .doOnSubscribe(::showLoadingSpinner)
+    .flatMap(::resizeImage)
+    .flatMapCompletable(::uploadImage)
+    .subscribe(::hideLoadingSpinner, ::handleError)
+}
+```
+* In the modified `rx` sample, we can observe that a stream of data is being modified by a bunch of `rx operators`
+
 
 
