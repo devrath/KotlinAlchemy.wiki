@@ -48,7 +48,12 @@ fun uploadImageToServer(image: Image) {
 * Using this queue system. The consumer can wait until the message becomes available and if the thread is blocking the queue the consumer can block the queue and just try on after some time.
 * A good example we can take is, say there is a queue of customers in the food delivery shop KFC, Now if the food is available the consumer thread that is the person that servers the food at the counter give the food, now if food is not available the consumer will make the customers wait in the queue and block the queue so customers wait, later once the food is prepared, he unblocks the queue.
  
-   
+### Callback Hell 
+* One challenge we face in asynchronous programming is callback nesting.
+  * **Consider a scenario, We upload an image to server** : `show the spinner` --then--> `load the image` --then--> `resize the image` --then--> `upload the resized image` --then--> `hide the spinner`
+  * Each step has success and failure blocks, and they have to be nested inside another, we can observe a lot of nested levels here itself.
+  * **`Drawback of using the nested way is passing data from one to another leading to nested levels and hard to maintain code`**
+
 
  
 
