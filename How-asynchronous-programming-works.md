@@ -84,5 +84,10 @@ fun uploadImage(imagePath: String) {
 ```
 * In the modified `rx` sample, we can observe that a stream of data is being modified by a bunch of `rx operators`
 * Data is passed from `loadImage()` ---> to another function creating new stream ----> Then the modified stream is passed to another function called `resizeImage()` ---> Then now yet again the modified stream is passed to `uploadimage()` where the image is uploaded to server ---> These stream is not executed until someone subscribes to them ---> When someone subscribes to them `doOnSubscribe()` is executed.
+* One more advantage here is, If there is an exception in the stream at any point here, It is not thrown straight away instead it's propagated down the stream and handled at one place.
 
+### Problems in Rx based approach 
+* Even though it solves these problems associated with the traditional approach, the `rx` brings a lot more complexity to the table things like `observer design pattern`, `knowing about streams`,`should we need to consider clicks also as streams or not`,`it can be simpler and then why to make it so complex`,`learning curve is high here`. 
+
+**_A simpler way to deal with synchronicity is by using coroutines_**
 
