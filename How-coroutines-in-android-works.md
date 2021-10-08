@@ -49,4 +49,7 @@ public fun CoroutineScope.launch(
      * `UNDISPATCHED` -> Runs the coroutine until the first suspension point.
   * **`suspend CoroutineScope.()`**-> It is a lamda where we need to pass the code that we want to execute and it's suspended because we can nest multiple coroutines in as children.
 
- 
+### Why the coroutine scope was created
+* Actually in earlier versions of coroutine API's, There were problems like, Say the main coroutine finishes the child coroutines might not have finished and used to create a lot of problem in handling them.
+* So the coroutine API's was improved to have the context of the previous lifecycle of a parent using coroutine context.
+
