@@ -7,4 +7,19 @@
 * Now the program gets bigger and bigger and so does the number of functions and number of calls to other functions.
 * Now say you call another function from the **`main-routine`** we call it as `sub-routine`. So a `sub routine` is just another routine nested in a routine
 * The android os stack all these routines in a `stack`,  A construct that keeps track of what’s currently running and how the current routine has been called. when the subroutine is finished, that routine is popped off the stack and the control is passed back to the routine that is called that stack -> finally if the stack is empty and there are no more routines the program finishes 
-* A subroutine is a blocking call and a coroutine is a nonblocking call. so a nonblocking call saying coroutine can run in parallel 
+* A subroutine is a blocking call and a coroutine is a non-blocking call. so a nonblocking call saying coroutine can run in parallel 
+
+```kotlin
+fun main() {
+  (1..50000).forEach { // - This will launch a loop of 50,000 coroutines
+    GlobalScope.launch { // - This will launch a coroutine
+      val threadName = Thread.currentThread().name 
+      println("$it printed on thread ${threadName}")
+    }
+  }
+  Thread.sleep(1000) // ---> This is to keep the program main thread waiting until all co-routines are completed
+}
+```
+* If same above we launch in a thread, like 50,000 threads one after another in a loop, the program will crash from out-of-memory error.
+* But using a co-routine still we are able to run easily
+* This is because
