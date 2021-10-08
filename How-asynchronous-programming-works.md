@@ -83,6 +83,6 @@ fun uploadImage(imagePath: String) {
 }
 ```
 * In the modified `rx` sample, we can observe that a stream of data is being modified by a bunch of `rx operators`
-
+* Data is passed from `loadImage()` ---> to another function creating new stream ----> Then the modified stream is passed to another function called `resizeImage()` ---> Then now yet again the modified stream is passed to `uploadimage()` where the image is uploaded to server ---> These stream is not executed until someone subscribes to them ---> When someone subscribes to them `doOnSubscribe()` is executed.
 
 
