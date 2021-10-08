@@ -22,4 +22,31 @@ fun main() {
 ```
 * If same above we launch in a thread, like 50,000 threads one after another in a loop, the program will crash from out-of-memory error.
 * But using a co-routine still we are able to run easily
-* This is because
+* This is because coroutines manage the existing threads instead of creating a new one 
+
+### Why do we need the coroutine scope
+* We need the `coroutine scope` to launch coroutines because the coroutines are just background mechanisms that don't care about the life cycle of the starting point
+* Now suppose we close the application before coroutine completes without scope we will not have to control of the coroutines that we launch in the background.
+
+### What is meant by launching a coroutine
+* We need a coroutine builder to launch a coroutine.
+* The coroutine library has several coroutine builders that are used to launch a coroutine.
+
+```kotlin
+public fun CoroutineScope.launch(
+  context: CoroutineContext = EmptyCoroutineContext,
+  start: CoroutineStart = CoroutineStart.DEFAULT,
+  block: suspend CoroutineScope.() -> Unit
+): Job
+```
+* First two parameters are optional.
+* The third one needs a suspend function which is compulsory.
+  * `**CoroutineContext**`-> It is the contextual dataset information about the current coroutine, This can contain information like `job` and `dispatcher`, since noting is specified we mention `EmptyCoroutineContext`. So whatever the context the coroutine specifies the current coroutine uses it.
+  * `**CoroutineStart**`-> It is the mode in which coroutine starts
+     * `DEFAULT` -> It schedules the coroutine for the execution based on the context it is passed. 
+     * `LAZY` -> Starts the coroutine lazily. 
+     * `ATOMIC` -> It is the same as default but it cannot be canceled before it starts.
+     * `UNDISPATCHED` -> Runs the coroutine until the first suspension point.
+  * `**suspend CoroutineScope.()**`-> It is a lamda where we need to pass the code that we want to execute and it's suspend because we can nest multiple coroutines in as children.
+
+ 
