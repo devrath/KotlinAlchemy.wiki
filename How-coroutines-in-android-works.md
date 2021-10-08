@@ -41,12 +41,12 @@ public fun CoroutineScope.launch(
 ```
 * First two parameters are optional.
 * The third one needs a suspend function which is compulsory.
-  * `**CoroutineContext**`-> It is the contextual dataset information about the current coroutine, This can contain information like `job` and `dispatcher`, since noting is specified we mention `EmptyCoroutineContext`. So whatever the context the coroutine specifies the current coroutine uses it.
-  * `**CoroutineStart**`-> It is the mode in which coroutine starts
+  * **`CoroutineContext`**-> It is the contextual dataset information about the current coroutine, This can contain information like `job` and `dispatcher`, since noting is specified we mention `EmptyCoroutineContext`. So whatever the context the coroutine specifies the current coroutine uses it.
+  * **`CoroutineStart`**-> It is the mode in which coroutine starts
      * `DEFAULT` -> It schedules the coroutine for the execution based on the context it is passed. 
      * `LAZY` -> Starts the coroutine lazily. 
      * `ATOMIC` -> It is the same as default but it cannot be canceled before it starts.
      * `UNDISPATCHED` -> Runs the coroutine until the first suspension point.
-  * `**suspend CoroutineScope.()**`-> It is a lamda where we need to pass the code that we want to execute and it's suspend because we can nest multiple coroutines in as children.
+  * **`suspend CoroutineScope.()`**-> It is a lamda where we need to pass the code that we want to execute and it's suspended because we can nest multiple coroutines in as children.
 
  
