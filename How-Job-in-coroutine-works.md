@@ -28,3 +28,7 @@
    * Usually the `uncaught exception` causes the entire program to crash, but since the coroutines have suspending behavior, the exception can also be suspended and handled or managed later
    * We can cancel a job by calling `cancel()` on the job's reference, The job along with all its children's jobs are also cancelled.
    * If a Job has a parent and the job is canceled, The parent job is also cancelled.
+
+<p align="center">
+  <img src="https://github.com/devrath/DroidCoroutinesUsecases/blob/main/documentation/images/supervisor_job.png">
+</p>
