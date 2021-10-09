@@ -43,6 +43,7 @@
 
 
 ### Sample One
+
 ```kotlin
  private fun simpleJobDemo() {
 
@@ -63,10 +64,11 @@
             println("Three")
         }
 
-        /**
-         * 2021-10-09 12:08:38.108 18586-18711/com.demo.code I/System.out: One
-         * 2021-10-09 12:08:38.311 18586-18711/com.demo.code I/System.out: Two
-         * 2021-10-09 12:08:38.519 18586-18711/com.demo.code I/System.out: Three
+        /** OUTPUT:
+         *
+         * One
+         * Two
+         * Three
          */
 }
 ```
