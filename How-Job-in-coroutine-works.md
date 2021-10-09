@@ -36,7 +36,7 @@
     * The `supervisor job` is a special job, where we don't need all the children's jobs to complete for a parent job to complete.
     * If we have certain conditions of our own for checking the child scope of the job, We should append it with `isActive()` just to be on the safer side.
 
-### `Delay() in Action
+### Delay() in Action
 * Using the delay function inside the coroutine we can make the coroutine wait for a certain amount of time.
 * Delay is much different because the thread is `not blocked` instead it's just `suspended`.
 * Meaning a coroutine that is suspended with delay can be canceled.
