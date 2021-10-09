@@ -117,6 +117,51 @@ private fun simpleJobTwoDemo() {
          * Child one job started
          */
 }
+```
 
+### Sample Three
+`Without passing parent job to the coroutine context`
 
+```kotlin
+  private fun simpleJobTwoDemo() {
+
+       val rootJob = GlobalScope.launch(start = CoroutineStart.DEFAULT){
+
+           val parentJob = launch {
+               delay(10)
+               println("Parent job started")
+               delay(10)
+           }
+
+           val childOneJob = launch() {
+               delay(10)
+               println("Child one job started")
+               delay(10)
+           }
+
+           val childTwoJob = launch() {
+               delay(10)
+               println("Child two job started")
+               delay(10)
+           }
+
+           if(parentJob.children.iterator().hasNext()){
+               val childCnt = parentJob.children
+               println("Parent has $childCnt children")
+           }else{
+               println("Parent has no children")
+           }
+
+           Thread.sleep(1000)
+       }
+
+        /**
+         * OUTPUT:->
+         * Parent has no children
+         * Parent job started
+         * Child two job started
+         * Child one job started
+         */
+
+}
 ```
