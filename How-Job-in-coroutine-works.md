@@ -41,6 +41,26 @@
 * Delay is much different because the thread is `not blocked` instead it's just `suspended`.
 * Meaning a coroutine that is suspended with delay can be canceled.
 
+### Retry() in Action
+* Using the retry mechanism we can loop the code inside the coroutine context a certain number of times mentioned as input.
+* This is helpful in writing complex `retry()` mechanism sometimes useful in when writing network request.
+
+```kotlin
+private fun retryDemo(){
+        GlobalScope.launch {
+            repeat(3){
+                delay(200)
+                println("Execution happened")
+            }
+        }
+
+        /** Output: 
+         * Execution happened
+         * Execution happened
+         * Execution happened
+         */
+    }
+```
 
 ### Sample One
 
