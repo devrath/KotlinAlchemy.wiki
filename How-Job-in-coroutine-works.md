@@ -40,3 +40,33 @@
 * Using the delay function inside the coroutine we can make the coroutine wait for a certain amount of time.
 * Delay is much different because the thread is `not blocked` instead it's just `suspended`.
 * Meaning a coroutine that is suspended with delay can be canceled.
+
+
+### Sample One
+```kotlin
+ private fun simpleJobDemo() {
+
+        /**
+         * This since executed by Lazy, It will start only when invoked
+         */
+        val job1 = GlobalScope.launch(start=CoroutineStart.LAZY) {
+            delay(200)
+            println("Two")
+            delay(200)
+        }
+
+        GlobalScope.launch {
+            delay(200)
+            println("One")
+            // Job is invoked here so it is executed here
+            job1.join()
+            println("Three")
+        }
+
+        /**
+         * 2021-10-09 12:08:38.108 18586-18711/com.demo.code I/System.out: One
+         * 2021-10-09 12:08:38.311 18586-18711/com.demo.code I/System.out: Two
+         * 2021-10-09 12:08:38.519 18586-18711/com.demo.code I/System.out: Three
+         */
+}
+```
