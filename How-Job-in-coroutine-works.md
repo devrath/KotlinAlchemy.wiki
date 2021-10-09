@@ -44,6 +44,8 @@
 
 ### Sample One
 
+`Here there is dependency in job instances`
+
 ```kotlin
  private fun simpleJobDemo() {
 
@@ -74,7 +76,7 @@
 ```
 
 ### Sample Two
-`Passing parent job to the coroutine context`
+`Passing parent job to the coroutine context, Here There is a parent-child hierarchy. We can clearly see that parent job has the children in it`
 
 ```kotlin
 private fun simpleJobTwoDemo() {
