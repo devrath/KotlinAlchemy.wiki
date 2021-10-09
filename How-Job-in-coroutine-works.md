@@ -13,3 +13,11 @@
 <p align="center">
   <img src="https://github.com/devrath/DroidCoroutinesUsecases/blob/main/documentation/images/job_states.png">
 </p>
+
+* `New-State`:-> When you launch a co-routine, you can create a job, It returns a new state.
+* `Active-State`:-> 
+   * Once the coroutine is started the job goes from `new-state` into `active-state` by default.
+   * If you have started the co-routine by `LAZY` then you need to invoke `start()` or `join()` to make job go from `new-state` into `active-state`.
+   * A running co-routine is always in `active-state`. At any point, a running co-routine can be `canceled` or `completed`.
+   * We can check if a job is in `active-state`. 
+   * We can also check by looping the Job to check its children and do something for a particular state of the child.
