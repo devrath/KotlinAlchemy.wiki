@@ -21,3 +21,10 @@
    * A running co-routine is always in `active-state`. At any point, a running co-routine can be `canceled` or `completed`.
    * We can check if a job is in `active-state`. 
    * We can also check by looping the Job to check its children and do something for a particular state of the child.
+* `Cancelling-State`:-> 
+   * Once you launch a coroutine, many things can possibly happen
+     * Exception might occur 
+     * Because of some new condition, We might need to cancel the job.
+   * Usually the `uncaught exception` causes the entire program to crash, but since the coroutines have suspending behavior, the exception can also be suspended and handled or managed later
+   * We can cancel a job by calling `cancel()` on the job's reference, The job along with all its children's jobs are also cancelled.
+   * If a Job has a parent and the job is canceled, The parent job is also cancelled.
