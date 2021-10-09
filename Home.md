@@ -6,7 +6,7 @@ Welcome to the DroidCoroutinesUsecases wiki!
 | [**`How coroutines programming works`**](https://github.com/devrath/DroidCoroutinesUsecases/wiki/How-coroutines-programming-works) |
 | [**`How coroutines in android works`**](https://github.com/devrath/DroidCoroutinesUsecases/wiki/How-coroutines-in-android-works) |
 | [**`How job in coroutine works`**](https://github.com/devrath/DroidCoroutinesUsecases/wiki/How-Job-in-coroutine-works) |
-| [**`How suspending functions works`**](https://github.com/devrath/DroidCoroutinesUsecases/wiki/How-suspending-functions-works) |
+| [**`How suspending function works`**](https://github.com/devrath/DroidCoroutinesUsecases/wiki/How-suspending-functions-works) |
 
 
 
