@@ -1,3 +1,19 @@
 <p align="center">
   <img width=600 height=400 src="https://github.com/devrath/DroidCoroutinesUsecases/blob/main/documentation/images/suspending_functions.png">
 </p>
+
+# Suspending and non-suspending functions
+* We understand that coroutines rely on the concept of `suspending code` and `suspending functions`.
+* `Suspending Code` -> This unlike the regular code, the system has the ability to pause its execution and continue it later on.
+* System differentiates between `suspend function` and `regular function` based on the `suspend keyword`.
+* Calling a regular function from a to `suspend function` is that unlike the `regular function`, the `suspend function` had to be wrapped in a `launch block` because that is how the coroutines API are built.
+* Unlike the threads where we call `thread.sleep()` to delay the execution, in the coroutines we call `delay()`. 
+
+### Continuation
+* `Continuation` forms the foundation of coroutines, and it is the most important part where suspend functions differ from regular ones.
+* The system uses it to `continuation` to navigate around the call stack and code in general.
+* They use it to navigate `from` and `to` between `call point` and `where to` it is called.
+* Consider we call `delay()` in a suspend function on a line inside the suspend function, this creates a `continuation object` determining a flow of execution.
+* There can be multiple execution points in a `suspend function`.
+* Code usually wraps the function that is called from `suspending` function with the continuation arguments and so because once the execution of the called function is finished, the called function checks the label of the continuation object and returns to the point of execution from where it is called.
+* Before the label called function can serve the purpose, if an exception happens, the exception is thrown
