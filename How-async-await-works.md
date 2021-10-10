@@ -18,4 +18,4 @@
   * As simply explained in above flow, we perform action after action and during this time if there is any error, we catch the error down the stream in catch block
   * _**Disadvantages**_ associated with promise for android include, Since the promise doesn't return a value and returns a promise, This is not suitable for android type of programming.
 * Using the `future` pattern
-  * 
+  
