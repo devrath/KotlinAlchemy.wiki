@@ -17,3 +17,12 @@
 * There can be multiple execution points in a `suspend function`.
 * Code usually wraps the function that is called from `suspending` function with the continuation arguments and so because once the execution of the called function is finished, the called function checks the label of the continuation object and returns to the point of execution from where it is called.
 * Before the label called function can serve the purpose, if an exception happens, the exception is thrown
+
+### Continuation in the call stack
+* Every time a function is called in a program, It is added to the call stack, This is the stack of all the functions in the order that they were called and held in memory and haven't finished execution yet.
+* Continuation is like a callback but implemented at a very low system level.
+* It controls how and when the program will execute and what the result is going to be, whether it's an exception or a value.
+* When one function finishes it takes it off the stack and proceeded with the next function.
+* The important point here to note is knowing where to return.
+* Continuation holds the information like `context in which the function was called` , `variables & parameters passed for the function`.
+ 
