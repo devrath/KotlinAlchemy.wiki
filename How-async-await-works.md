@@ -13,9 +13,15 @@
 * Best part is they can return the values.
 
 ### Inspiration to `async/await` pattern
-* Using the `promise` pattern
+* **Using the `promise` pattern**
   * There the flow is like `then(do something)` --> `then(do something)` --> `then(do something)` --> . --> `catch(if errors)`
-  * As simply explained in above flow, we perform action after action and during this time if there is any error, we catch the error down the stream in catch block
-  * _**Disadvantages**_ associated with promise for android include, Since the promise doesn't return a value and returns a promise, This is not suitable for android type of programming.
-* Using the `future` pattern
-  
+  * As simply explained in the above flow, we perform action after action, and during this time if there is an error, we catch the error down the stream in the catch block
+  * _**Disadvantages**_ associated with promise for android include, Since the promise doesn't return a value and returns a promise, This is not suitable for the android type of programming.
+* **Using the `future` pattern**
+  * Future is much similar to promise and they behave similarly.
+  * When you create a future, you are not promising, some value will be there down the line. Remember `promises` are easy to break.
+  * In `promise` it's just a possibility that something will exist, a promise can be broken.
+  * In `promise` you miss a return call and everything can be broken, In turn freezing the entire call.
+  * In `future`, you need to mention the return type otherwise there will be a compile-time error.
+  * 
+
