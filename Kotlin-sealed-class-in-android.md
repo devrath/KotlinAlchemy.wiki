@@ -1,4 +1,3 @@
-## `Defining Sealed classes`
 
 <div align="center">
 
