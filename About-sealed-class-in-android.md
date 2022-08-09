@@ -7,6 +7,7 @@
 | [`All the members of the sealed class must be defined in the same file`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/About-sealed-class-in-android#all-the-members-of-the-sealed-class-must-be-defined-in-the-same-file) |
 | [`A bit of understanding on how classes are different in kotlin compared to java`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/About-sealed-class-in-android#a-bit-of-understanding-on-how-classes-are-different-in-kotlin-compared-to-java) |
 | [`A sealed class can be extended by a normal class`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/About-sealed-class-in-android#a-sealed-class-can-be-extended-by-a-normal-class) |
+| [`Member functions and member variables marked private`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/About-sealed-class-in-android#a-sealed-class-can-be-extended-by-a-normal-class) |
 
 </div>
 
@@ -55,3 +56,7 @@ class Monkey : Animal() {
      }
 }
 ```
+
+### `Member functions and member variables marked private`
+* If we mark the `member-function` and `member-variable` private, no one outside the sealed class can access it.
+* No instance of sealed class also can access it if marked private.
