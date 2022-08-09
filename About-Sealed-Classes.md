@@ -28,6 +28,29 @@ object Monkey : Animal()
 ### Suggesting all possible options
 * If we use `when` option, the compiler will recommend all the `options(subclasses)` of the sealed class state.
 
+```kotlin
+class MainActivity : AppCompatActivity() {
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        setContentView(R.layout.activity_main)
+
+        val catData = getCats()
+
+        when(catData){
+            is Camel -> { /* Some logic */ }
+            is Animal.Cat -> { /* Some logic */ }
+            is Animal.Dog -> { /* Some logic */ }
+            is Monkey -> { /* Some logic */ }
+        }
+
+    }
+
+    fun getCats() : Animal {  return Animal.Cat }
+
+}
+```
+
 ### `A bit of understanding on how classes are different in kotlin compared to java`
 * In `kotlin` classes are `final` by default meaning they cannot be inherited by just extending.
 * We need to explicitly make them `open` to be inherited.
