@@ -9,7 +9,9 @@ sealed class Animal {
 }
 ```
 ### `All the members of the sealed class must be defined in the same file`
-Here you can observe that we are inheriting `Animal` for `Camel` and `Monkey` but it's defined in the same file. If we try to inherit in another file, it will not work
+* Here you can observe that we are inheriting `Animal` for `Camel` and `Monkey` but it's defined in the same file. If we try to inherit in another file, it will not work.
+* What the `sealed` `modifier` does is, it is impossible to define another subclass outside the file.
+* Because of this, we know the sub-classes of a class by just analyzing a single file.
 
 ***Animal.kt***
 ```kotlin
@@ -22,3 +24,15 @@ sealed class Animal {
 object Camel : Animal()
 object Monkey : Animal()
 ```
+
+### `Suggesting all possible options
+* If we use `when` option, the compiler will recommend all the `options(subclasses)` of the sealed class state.
+
+### `A bit of understanding on how classes are different in kotlin compared to java`
+* In `kotlin` classes are `final` by default meaning they cannot be inherited by just extending.
+* We need to explicitly make them `open` to be inherited.
+* Sealed classes fit between `final` and `open`. This **Final** <-------> `Sealed classes` <-------> **Open**
+* So sealed classes help in taking advantage of inheritance but in a limited format.
+* This will ensure we don't end up with a massive long inheritance tree and not knowing easily where its inherited by whom but here all the children are in same class.
+
+
