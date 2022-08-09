@@ -6,7 +6,7 @@
 | [`Sealed classes are abstract classes`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/About-sealed-class-in-android#sealed-classes-are-abstract-classes) |
 | [`All the members of the sealed class must be defined in the same file`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/About-sealed-class-in-android#all-the-members-of-the-sealed-class-must-be-defined-in-the-same-file) |
 | [`A bit of understanding on how classes are different in kotlin compared to java`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/About-sealed-class-in-android#a-bit-of-understanding-on-how-classes-are-different-in-kotlin-compared-to-java) |
-| [`A sealed class can be extended by a normal class`]() |
+| [`A sealed class can be extended by a normal class`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/About-sealed-class-in-android#a-sealed-class-can-be-extended-by-a-normal-class) |
 
 </div>
 
@@ -21,7 +21,7 @@ sealed class Animal {
 ```
 ### `All the members of the sealed class must be defined in the same file`
 * Here you can observe that we are inheriting `Animal` for `Camel` and `Monkey` but it's defined in the same file. If we try to inherit in another file, it will not work.
-* What the `sealed` `modifier` does is, it is impossible to define another subclass outside the file.
+* What the `sealed` `modifier` does is, that it is impossible to define another subclass outside the file.
 * Because of this, we know the sub-classes of a class by just analyzing a single file.
 
 ***`Animal.kt`***
@@ -44,3 +44,14 @@ object Monkey : Animal()
 * This will ensure we don't end up with a massive long inheritance tree and not knowing easily where it's inherited by whom but here all the children are in the same class.
 
 ### `A sealed class can be extended by a normal class`
+* Earlier we noticed that, If a `sealed class` is inheriting another `sealed class`, it has to be defined in the same file to restrict the hierarchy.
+* But say a `normal class`, It can extend the sealed class even outside the file of `sealed class`
+
+**Monkey.kt**
+```kotlin
+class Monkey : Animal() {
+     init {
+         println("Initializing the monkey class")
+     }
+}
+```
