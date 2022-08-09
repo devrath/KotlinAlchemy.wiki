@@ -32,3 +32,10 @@ class Monkey : Animal() {
      }
 }
 ```
+
+**Output**
+```kotlin
+2022-08-09 21:04:35.863 6982-6982/com.droid.democode D/Hello: Initializing the animal class
+2022-08-09 21:04:35.863 6982-6982/com.droid.democode D/Hello: Initializing the monkey class
+2022-08-09 21:04:35.863 6982-6982/com.droid.democode D/Hello: White
+```
