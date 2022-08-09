@@ -4,7 +4,7 @@
 | `contents` |
 | ---------- |
 | [`Sealed classes are abstract classes`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/About-Sealed-Classes#sealed-classes-are-abstract-classes) |
-| [`All the members of the sealed class must be defined in the same file`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/About-Sealed-Classes#all-the-members-of-the-sealed-class-must-be-defined-in-the-same-file) |
+| [`All the members of the sealed class must be defined in the same file`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/About-sealed-class-in-android#all-the-members-of-the-sealed-class-must-be-defined-in-the-same-file) |
 | [`Suggesting all possible options`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/About-Sealed-Classes#suggesting-all-possible-options) |
 | [`A bit of understanding on how classes are different in kotlin compared to java`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/About-Sealed-Classes#a-bit-of-understanding-on-how-classes-are-different-in-kotlin-compared-to-java) |
 
