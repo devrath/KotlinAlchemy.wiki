@@ -13,7 +13,7 @@ sealed class Animal {
 * What the `sealed` `modifier` does is, it is impossible to define another subclass outside the file.
 * Because of this, we know the sub-classes of a class by just analyzing a single file.
 
-***Animal.kt***
+***`Animal.kt`***
 ```kotlin
 package com.demo.subclasses
 
@@ -25,7 +25,7 @@ object Camel : Animal()
 object Monkey : Animal()
 ```
 
-### `Suggesting all possible options
+### Suggesting all possible options
 * If we use `when` option, the compiler will recommend all the `options(subclasses)` of the sealed class state.
 
 ### `A bit of understanding on how classes are different in kotlin compared to java`
