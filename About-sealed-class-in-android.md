@@ -7,7 +7,7 @@
 | [`All the members of the sealed class must be defined in the same file`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/About-sealed-class-in-android#all-the-members-of-the-sealed-class-must-be-defined-in-the-same-file) |
 | [`A bit of understanding on how classes are different in kotlin compared to java`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/About-sealed-class-in-android#a-bit-of-understanding-on-how-classes-are-different-in-kotlin-compared-to-java) |
 | [`A sealed class can be extended by a normal class`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/About-sealed-class-in-android#a-sealed-class-can-be-extended-by-a-normal-class) |
-| [`Member functions and member variables marked private`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/About-sealed-class-in-android#a-sealed-class-can-be-extended-by-a-normal-class) |
+| [`Member functions and member variables marked private`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/About-sealed-class-in-android#member-functions-and-member-variables-marked-private) |
 
 </div>
 
