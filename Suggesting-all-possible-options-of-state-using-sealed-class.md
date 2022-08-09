@@ -35,3 +35,36 @@ sealed class Animal {
 object Camel : Animal()
 object Monkey : Animal()
 ```
+
+---
+
+## Representation of all kinds of events
+
+* We can have one file, it can be a class 
+* Have a sealed class and the subclasses in that file itself
+* Then use it to define the events 
+
+### Here is an example of it
+
+```kotlin
+import java.math.BigDecimal
+
+sealed class Payment
+data class CashPayment(val amount: BigDecimal, val pointId: Int): Payment()
+data class CardPayment(val amount: BigDecimal, val orderId: Int): Payment()
+data class BankTransfer(val amount: BigDecimal, val orderId: Int): Payment()
+
+fun process(payment: Payment) {
+    when (payment) {
+        is CashPayment -> {
+            showPaymentInfo(payment.amount, payment.pointId)
+        }
+        is CardPayment -> {
+            moveToCardPaiment(payment.amount, payment.orderId)
+        }
+        is BankTransfer -> {
+            moveToCardPaiment(payment.amount, payment.orderId)
+        }
+    }
+}
+```
