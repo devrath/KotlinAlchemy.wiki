@@ -1,5 +1,15 @@
 ## `Defining Sealed classes`
 
+<div align="center">
+| `contents` |
+| ---------- |
+| [`Sealed classes are abstract classes`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/About-Sealed-Classes#sealed-classes-are-abstract-classes) |
+| [`All the members of the sealed class must be defined in the same file`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/About-Sealed-Classes#all-the-members-of-the-sealed-class-must-be-defined-in-the-same-file) |
+| [`Suggesting all possible options`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/About-Sealed-Classes#suggesting-all-possible-options) |
+| [`A bit of understanding on how classes are different in kotlin compared to java`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/About-Sealed-Classes#a-bit-of-understanding-on-how-classes-are-different-in-kotlin-compared-to-java) |
+</div>
+
+
 ### `Sealed classes are abstract classes`
 There are only abstract methods defined and concrete implementations are defined.
 ```kotlin
@@ -25,7 +35,7 @@ object Camel : Animal()
 object Monkey : Animal()
 ```
 
-### Suggesting all possible options
+### `Suggesting all possible options`
 * If we use `when` option, the compiler will recommend all the `options(subclasses)` of the sealed class state.
 
 ```kotlin
