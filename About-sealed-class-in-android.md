@@ -5,7 +5,6 @@
 | ---------- |
 | [`Sealed classes are abstract classes`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/About-sealed-class-in-android#sealed-classes-are-abstract-classes) |
 | [`All the members of the sealed class must be defined in the same file`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/About-sealed-class-in-android#all-the-members-of-the-sealed-class-must-be-defined-in-the-same-file) |
-| [`Suggesting all possible options`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/About-Sealed-Classes#suggesting-all-possible-options) |
 | [`A bit of understanding on how classes are different in kotlin compared to java`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/About-Sealed-Classes#a-bit-of-understanding-on-how-classes-are-different-in-kotlin-compared-to-java) |
 
 </div>
@@ -36,37 +35,9 @@ object Camel : Animal()
 object Monkey : Animal()
 ```
 
-### `Suggesting all possible options`
-* If we use `when` option, the compiler will recommend all the `options(subclasses)` of the sealed class state.
-
-```kotlin
-class MainActivity : AppCompatActivity() {
-
-    override fun onCreate(savedInstanceState: Bundle?) {
-        super.onCreate(savedInstanceState)
-        setContentView(R.layout.activity_main)
-
-        val catData = getCats()
-
-        when(catData){
-            is Camel -> { /* Some logic */ }
-            is Animal.Cat -> { /* Some logic */ }
-            is Animal.Dog -> { /* Some logic */ }
-            is Monkey -> { /* Some logic */ }
-        }
-
-    }
-
-    fun getCats() : Animal {  return Animal.Cat }
-
-}
-```
-
 ### `A bit of understanding on how classes are different in kotlin compared to java`
 * In `kotlin` classes are `final` by default meaning they cannot be inherited by just extending.
 * We need to explicitly make them `open` to be inherited.
 * Sealed classes fit between `final` and `open`. This **Final** <-------> `Sealed classes` <-------> **Open**
 * So sealed classes help in taking advantage of inheritance but in a limited format.
-* This will ensure we don't end up with a massive long inheritance tree and not knowing easily where its inherited by whom but here all the children are in same class.
-
-
+* This will ensure we don't end up with a massive long inheritance tree and not knowing easily where its inherited by whom but here all the children are in the same class.
