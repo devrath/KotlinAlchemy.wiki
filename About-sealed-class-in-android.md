@@ -6,6 +6,7 @@
 | [`Sealed classes are abstract classes`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/About-sealed-class-in-android#sealed-classes-are-abstract-classes) |
 | [`All the members of the sealed class must be defined in the same file`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/About-sealed-class-in-android#all-the-members-of-the-sealed-class-must-be-defined-in-the-same-file) |
 | [`A bit of understanding on how classes are different in kotlin compared to java`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/About-sealed-class-in-android#a-bit-of-understanding-on-how-classes-are-different-in-kotlin-compared-to-java) |
+| [`A sealed class can be extended by a normal class`]() |
 
 </div>
 
@@ -40,4 +41,6 @@ object Monkey : Animal()
 * We need to explicitly make them `open` to be inherited.
 * Sealed classes fit between `final` and `open`. This **Final** <-------> `Sealed classes` <-------> **Open**
 * So sealed classes help in taking advantage of inheritance but in a limited format.
-* This will ensure we don't end up with a massive long inheritance tree and not knowing easily where its inherited by whom but here all the children are in the same class.
+* This will ensure we don't end up with a massive long inheritance tree and not knowing easily where it's inherited by whom but here all the children are in the same class.
+
+### `A sealed class can be extended by a normal class`
