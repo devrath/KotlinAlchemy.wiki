@@ -1,4 +1,4 @@
-_**`Without canceling job and executing a happy scenario`**_
+_**`Happy scenario: Completing a job for execution`**_
 ```kotlin
 class MainActivity : AppCompatActivity() {
 
