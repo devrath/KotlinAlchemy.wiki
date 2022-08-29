@@ -1,12 +1,10 @@
 | `Contents` |
 | ---------- |
-| [Happy scenario: Completing a job for execution]() |
-| [Canceling a job]() |
-| [Exception handling in a job]() |
-| [Exception handling when 2 Jobs are running under a normal parent job and an exception is thrown in one of the child jobs]() |
-| [Exception handling when 2 Jobs are running under a supervisor parent job and an exception is thrown in one of child jobs]() |
-
-
+| [`Happy scenario: Completing a job for execution`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Canceling-the-parent-and-child-job#happy-scenario-completing-a-job-for-execution) |
+| [`Canceling a job`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Canceling-the-parent-and-child-job#cancelling-a-job) |
+| [`Exception handling in a job`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Canceling-the-parent-and-child-job#exception-handling-in-a-job) |
+| [`Exception handling when 2 Jobs are running under a normal parent job and an exception is thrown in one of the child jobs`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Canceling-the-parent-and-child-job#exception-handling-when-2-jobs-are-running-under-a-normal-parent-job-and-exception-is-thrown-in-one-of-child-jobs) |
+| [`Exception handling when 2 Jobs are running under a supervisor parent job and an exception is thrown in one of child jobs`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Canceling-the-parent-and-child-job#exception-handling-when-2-jobs-are-running-under-a-supervisor-parent-job-and-an-exception-is-thrown-in-one-of-child-jobs) |
 
 
 #### _**`Happy scenario: Completing a job for execution`**_
