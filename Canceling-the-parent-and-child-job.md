@@ -1,4 +1,4 @@
-_**`Happy scenario: Completing a job for execution`**_
+#### _**`Happy scenario: Completing a job for execution`**_
 ```kotlin
 class MainActivity : AppCompatActivity() {
 
@@ -34,7 +34,7 @@ _**`Output`**_
 ```
 ---
 
-_**`Cancelling a job`**_
+#### _**`Cancelling a job`**_
 ```kotlin
 class MainActivity : AppCompatActivity() {
 
@@ -72,7 +72,7 @@ _**`Output`**_
 ```
 ---
 
-_**`Exception handling in a job`**_
+#### _**`Exception handling in a job`**_
 ```kotlin
 class MainActivity : AppCompatActivity() {
 
@@ -115,7 +115,7 @@ _**`Output`**_
 
 ---
 
-_**`Exception handling when 2 Jobs are running under a normal parent job and exception is thrown in one of child jobs`**_
+#### _**`Exception handling when 2 Jobs are running under a normal parent job and exception is thrown in one of child jobs`**_
 ```kotlin
 class MainActivity : AppCompatActivity() {
 
@@ -172,7 +172,7 @@ _**`Output`**_
 ```
 ---
 
-_**`Exception handling when 2 Jobs are running under a supervisor parent job and exception is thrown in one of child jobs`**_
+#### _**`Exception handling when 2 Jobs are running under a supervisor parent job and exception is thrown in one of child jobs`**_
 ```kotlin
 class MainActivity : AppCompatActivity() {
 
