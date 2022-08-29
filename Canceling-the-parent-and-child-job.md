@@ -112,3 +112,61 @@ _**`Output`**_
 2022-08-28 21:59:50.285 16084-16118/com.droid.test D/hello: Caught Exception:-> Custom Runtime Exception
 2022-08-28 21:59:50.285 16084-16118/com.droid.test D/hello: Completed JOB-1
 ```
+
+---
+
+_**`Exception handling when 2 Jobs are running under a normal parent job and exception is thrown in one of child jobs`**_
+```kotlin
+class MainActivity : AppCompatActivity() {
+
+    val exceptionHandler = CoroutineExceptionHandler { coroutineContext, throwable ->
+        Log.d("hello", "Caught Exception:-> ${throwable.message}")
+    }
+
+    val parentScope = CoroutineScope(Job() + Dispatchers.Default + exceptionHandler)
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        setContentView(R.layout.activity_main)
+
+        Log.d("hello", "Starting point")
+
+        val job1 = parentScope.launch {
+            Log.d("hello", "Starting JOB-1")
+            delay(1000)
+            throw RuntimeException("Custom Runtime Exception")
+            Log.d("hello", "Ending JOB-1")
+        }.invokeOnCompletion {
+            if(it is CancellationException){
+                Log.d("hello", "Canceled JOB-1: ${it.message}")
+            }else{
+                Log.d("hello", "Completed JOB-1")
+            }
+        }
+
+
+        val job2 = parentScope.launch {
+            Log.d("hello", "Starting JOB-2")
+            delay(2000)
+            Log.d("hello", "Ending JOB-2")
+        }.invokeOnCompletion {
+            if(it is CancellationException){
+                Log.d("hello", "Canceled JOB-2: ${it.message}")
+            }else{
+                Log.d("hello", "Completed JOB-2")
+            }
+        }
+
+    }
+}
+```
+
+_**`Output`**_
+```kotlin
+2022-08-29 10:02:46.269 18356-18356/com.droid.test D/hello: Starting point
+2022-08-29 10:02:46.330 18356-18407/com.droid.test D/hello: Starting JOB-1
+2022-08-29 10:02:46.333 18356-18408/com.droid.test D/hello: Starting JOB-2
+2022-08-29 10:02:47.350 18356-18407/com.droid.test D/hello: Canceled JOB-2: Parent job is Cancelling
+2022-08-29 10:02:47.350 18356-18408/com.droid.test D/hello: Caught Exception:-> Custom Runtime Exception
+2022-08-29 10:02:47.350 18356-18408/com.droid.test D/hello: Completed JOB-1
+```
