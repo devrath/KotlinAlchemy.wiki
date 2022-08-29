@@ -1,3 +1,14 @@
+| `Contents` |
+| ---------- |
+| [Happy scenario: Completing a job for execution]() |
+| [Canceling a job]() |
+| [Exception handling in a job]() |
+| [Exception handling when 2 Jobs are running under a normal parent job and an exception is thrown in one of the child jobs]() |
+| [Exception handling when 2 Jobs are running under a supervisor parent job and an exception is thrown in one of child jobs]() |
+
+
+
+
 #### _**`Happy scenario: Completing a job for execution`**_
 ```kotlin
 class MainActivity : AppCompatActivity() {
@@ -172,7 +183,7 @@ _**`Output`**_
 ```
 ---
 
-#### _**`Exception handling when 2 Jobs are running under a supervisor parent job and exception is thrown in one of child jobs`**_
+#### _**`Exception handling when 2 Jobs are running under a supervisor parent job and an exception is thrown in one of child jobs`**_
 ```kotlin
 class MainActivity : AppCompatActivity() {
 
