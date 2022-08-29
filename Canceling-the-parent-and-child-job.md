@@ -170,3 +170,61 @@ _**`Output`**_
 2022-08-29 10:02:47.350 18356-18408/com.droid.test D/hello: Caught Exception:-> Custom Runtime Exception
 2022-08-29 10:02:47.350 18356-18408/com.droid.test D/hello: Completed JOB-1
 ```
+---
+
+_**`Exception handling when 2 Jobs are running under a supervisor parent job and exception is thrown in one of child jobs`**_
+```kotlin
+class MainActivity : AppCompatActivity() {
+
+    val exceptionHandler = CoroutineExceptionHandler { coroutineContext, throwable ->
+        Log.d("hello", "Caught Exception:-> ${throwable.message}")
+    }
+
+    val parentScope = CoroutineScope(SupervisorJob() + Dispatchers.Default + exceptionHandler)
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        setContentView(R.layout.activity_main)
+
+        Log.d("hello", "Starting point")
+
+        val job1 = parentScope.launch {
+            Log.d("hello", "Starting JOB-1")
+            delay(1000)
+            throw RuntimeException("Custom Runtime Exception")
+            Log.d("hello", "Ending JOB-1")
+        }.invokeOnCompletion {
+            if(it is CancellationException){
+                Log.d("hello", "Canceled JOB-1: ${it.message}")
+            }else{
+                Log.d("hello", "Completed JOB-1")
+            }
+        }
+
+
+        val job2 = parentScope.launch {
+            Log.d("hello", "Starting JOB-2")
+            delay(2000)
+            Log.d("hello", "Ending JOB-2")
+        }.invokeOnCompletion {
+            if(it is CancellationException){
+                Log.d("hello", "Canceled JOB-2: ${it.message}")
+            }else{
+                Log.d("hello", "Completed JOB-2")
+            }
+        }
+
+    }
+}
+```
+
+_**`Output`**_
+```kotlin
+2022-08-29 10:51:55.088 18709-18709/com.droid.test D/hello: Starting point
+2022-08-29 10:51:55.161 18709-18759/com.droid.test D/hello: Starting JOB-1
+2022-08-29 10:51:55.174 18709-18760/com.droid.test D/hello: Starting JOB-2
+2022-08-29 10:51:56.185 18709-18759/com.droid.test D/hello: Caught Exception:-> Custom Runtime Exception
+2022-08-29 10:51:56.185 18709-18759/com.droid.test D/hello: Completed JOB-1
+2022-08-29 10:51:57.176 18709-18759/com.droid.test D/hello: Ending JOB-2
+2022-08-29 10:51:57.177 18709-18759/com.droid.test D/hello: Completed JOB-2
+```
