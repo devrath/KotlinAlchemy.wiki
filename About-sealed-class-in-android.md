@@ -24,6 +24,7 @@ sealed class Animal {
 * Here you can observe that we are inheriting `Animal` for `Camel` and `Monkey` but it's defined in the same file. If we try to inherit in another file, it will not work.
 * What the `sealed` `modifier` does is, that it is impossible to define another subclass outside the file.
 * Because of this, we know the sub-classes of a class by just analyzing a single file.
+* In Kotlin, a sealed class is typically defined in a single file. However, you can extend a sealed class with subclasses in different files. Each subclass should be in its own file, and they can be spread across multiple files within the same package.
 
 ***`Animal.kt`***
 ```kotlin
