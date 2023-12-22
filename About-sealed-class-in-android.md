@@ -69,13 +69,10 @@ class Monkey : Animal() {
 
 ```kotlin
 sealed class Animal {
-
     companion object {
         const val color : String = "Red"
         const val age : Int =  50
     }
-
     //const val height : Int =  50 // -----------> This is not possible
-    
 }
 ```
