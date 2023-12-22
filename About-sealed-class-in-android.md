@@ -8,6 +8,7 @@
 | [`A bit of understanding on how classes are different in kotlin compared to java`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/About-sealed-class-in-android#a-bit-of-understanding-on-how-classes-are-different-in-kotlin-compared-to-java) |
 | [`A sealed class can be extended by a normal class`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/About-sealed-class-in-android#a-sealed-class-can-be-extended-by-a-normal-class) |
 | [`Member functions and member variables marked private`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/About-sealed-class-in-android#member-functions-and-member-variables-marked-private) |
+| [`Can we define constants in sealed class`]() |
 
 </div>
 
@@ -61,3 +62,20 @@ class Monkey : Animal() {
 ### `Member functions and member variables marked private`
 * If we mark the `member-function` and `member-variable` private, no one outside the sealed class can access it.
 * No instance of sealed class also can access it if marked private.
+
+### `Can we define constants in sealed class`
+* We can do it by making `companion object` and defining the constants inside.
+* We cannot define the constants outside the `companion object`.
+
+```kotlin
+sealed class Animal {
+
+    companion object {
+        const val color : String = "Red"
+        const val age : Int =  50
+    }
+
+    //const val height : Int =  50 // -----------> This is not possible
+    
+}
+```
