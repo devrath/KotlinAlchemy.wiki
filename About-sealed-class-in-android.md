@@ -8,7 +8,7 @@
 | [`A bit of understanding on how classes are different in kotlin compared to java`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/About-sealed-class-in-android#a-bit-of-understanding-on-how-classes-are-different-in-kotlin-compared-to-java) |
 | [`A sealed class can be extended by a normal class`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/About-sealed-class-in-android#a-sealed-class-can-be-extended-by-a-normal-class) |
 | [`Member functions and member variables marked private`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/About-sealed-class-in-android#member-functions-and-member-variables-marked-private) |
-| [`Can we define constants in sealed class`]() |
+| [`Can we define constants in sealed class`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/About-sealed-class-in-android#can-we-define-constants-in-sealed-class) |
 
 </div>
 
