@@ -9,7 +9,7 @@
 | [`A sealed class can be extended by a normal class`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/About-sealed-class-in-android#a-sealed-class-can-be-extended-by-a-normal-class) |
 | [`Member functions and member variables marked private`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/About-sealed-class-in-android#member-functions-and-member-variables-marked-private) |
 | [`Can we define constants in sealed class`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/About-sealed-class-in-android#can-we-define-constants-in-sealed-class) |
-| [`Can we create a object of sealed class`]() |
+| [`Can we create a object of sealed class`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/About-sealed-class-in-android#can-we-create-an-object-of-sealed-class) |
 
 </div>
 
