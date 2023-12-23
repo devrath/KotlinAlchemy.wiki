@@ -6,6 +6,7 @@
 | [`Cancelling a channel`]() |
 | [`Closing a channel`]() |
 | [`Choosing between close() and cancel()`]() |
+| [`Code`]() |
 
 </div>
 
@@ -88,3 +89,111 @@ Sending value - 2
 * If you want to explicitly signal the end of data transmission through the channel, allowing the receiver to gracefully handle the termination of communication, use close().
 * If you need to abruptly stop the entire coroutine, including both the sender and receiver, use cancel(). This can be useful, for example, when you want to interrupt the coroutine in response to external events or timeouts.
 * In many cases, close() is sufficient for signaling the end of communication through the channel. cancel() is more aggressive and can be used when you want to cancel the entire coroutine, including any ongoing operations, due to external conditions or certain constraints in your application logic.
+
+## `Code`
+```kotlin
+@HiltViewModel
+class ChannelsDemoVm @Inject constructor( ) : ViewModel() {
+
+    // A channel of languages
+    private var languageChannel = Channel<Languages>()
+
+    /**
+     * Sending and receiving only one value
+     */
+    fun simpleCommunication() {
+
+        // Co-Routine - 1
+        viewModelScope.launch {
+            languageChannel.send(Languages.English)
+        }
+
+        // Co-Routine - 2
+        viewModelScope.launch {
+            println(languageChannel.receive())
+        }
+
+    }
+
+    /**
+     * Sending and receiving multiple values
+     */
+    fun sendingMultipleValues() {
+
+        // Co-Routine - 1
+        viewModelScope.launch {
+            languageChannel.send(Languages.English)
+            languageChannel.send(Languages.Hindi)
+            languageChannel.send(Languages.French)
+        }
+
+        // Co-Routine - 2
+        viewModelScope.launch {
+            languageChannel.consumeEach {
+                println(languageChannel.receive())
+            }
+        }
+
+    }
+
+
+    /**
+     * Canceling a channel
+     */
+    fun cancellingChannel() {
+
+        // Co-Routine - 1
+        viewModelScope.launch {
+            println("Sending value - 1")
+            languageChannel.send(Languages.English)
+            println("Sending value - 2")
+            languageChannel.send(Languages.Hindi)
+            println("Sending value - 3")
+            languageChannel.send(Languages.French)
+        }
+
+        // Co-Routine - 2
+        viewModelScope.launch {
+            try {
+                println(languageChannel.receive())
+                languageChannel.cancel(CancellationException("Custom Exception"))
+                println(languageChannel.receive())
+                println(languageChannel.receive())
+            }catch (ex : Exception){
+                println(ex.message)
+                println("Is it closed for Send: -> "+languageChannel.isClosedForSend)
+                println("Is it closed for Receive: -> "+languageChannel.isClosedForReceive)
+            }
+        }
+
+    }
+
+
+    /**
+     * Closing a channel
+     */
+    fun closingChannel() {
+
+        // Co-Routine - 1
+        viewModelScope.launch {
+            languageChannel.send(Languages.English)
+            languageChannel.close()
+            languageChannel.send(Languages.Hindi)
+            languageChannel.send(Languages.French)
+
+        }
+
+        // Co-Routine - 2
+        viewModelScope.launch {
+            languageChannel.consumeEach {
+                println(languageChannel.receive())
+            }
+        }
+
+    }
+
+
+    enum class Languages { English , Hindi , French }
+
+}
+```
