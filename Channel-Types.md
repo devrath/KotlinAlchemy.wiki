@@ -7,4 +7,8 @@
 </div>
 
 ## `Types of Channels`
+* `Buffered`
+* `Conflated`
+* `Rendezvous`
+* `Unlimited`
 
