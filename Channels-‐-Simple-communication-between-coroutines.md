@@ -2,11 +2,11 @@
 
 | `Contents` |
 | ---------- |
-| [`Sending & receiving values in channel`]() |
-| [`Cancelling a channel`]() |
-| [`Closing a channel`]() |
-| [`Choosing between close() and cancel()`]() |
-| [`Code`]() |
+| [`Sending & receiving values in channel`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Channels-%E2%80%90-Simple-communication-between-coroutines#sending--receiving-values-in-channel) |
+| [`Cancelling a channel`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Channels-%E2%80%90-Simple-communication-between-coroutines#cancelling-a-channel) |
+| [`Closing a channel`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Channels-%E2%80%90-Simple-communication-between-coroutines#closing-a-channel) |
+| [`Choosing between close() and cancel()`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Channels-%E2%80%90-Simple-communication-between-coroutines#choosing-between-close-and-cancel) |
+| [`Code`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Channels-%E2%80%90-Simple-communication-between-coroutines#code) |
 
 </div>
 
