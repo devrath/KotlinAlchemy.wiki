@@ -140,7 +140,8 @@ BIRD : ----> Dodo
 * That is because a few items are sent to the channel but some are not received on the receiver coroutine, Thus channel is not closed.
 
 #### `Observation`
-* Observe only there elements are printed since we are receiving only 3 elements then the receiver co-routine is suspended.
+* Observe that only these elements are printed since we are receiving only 3 elements then the receiver co-routine is suspended.
+* Also point to note when you are sending some elements in between some elements get received as well but in the `UNLIMITED` buffer size all are sent once and elements start to get received on the receiver.
 
 #### `code`
 ```kotlin
@@ -151,12 +152,19 @@ BIRD : ----> Dodo
         viewModelScope.launch {
 
             receiveRendezvousChannel = produce() {
+                println("SENT : ----> ${Cars.Maruthi}")
                 send(Cars.Maruthi)
+                println("SENT : ----> ${Cars.BMW}")
                 send(Cars.BMW)
+                println("SENT : ----> ${Cars.Tesla}")
                 send(Cars.Tesla)
+                println("SENT : ----> ${Cars.Byd}")
                 send(Cars.Byd)
+                println("SENT : ----> ${Cars.TATA}")
                 send(Cars.TATA)
+                println("SENT : ----> ${Cars.Ferrari}")
                 send(Cars.Ferrari)
+                println("SENT : ----> ${Cars.Porshe}")
                 send(Cars.Porshe)
             }
 
@@ -176,7 +184,11 @@ BIRD : ----> Dodo
 
 #### `out-put`
 ```kotlin
+SENT : ----> Maruthi
 CAR : ----> Maruthi
+SENT : ----> BMW
+SENT : ----> Tesla
 CAR : ----> BMW
 CAR : ----> Tesla
+SENT : ----> Byd
 ```
