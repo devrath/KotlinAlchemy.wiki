@@ -194,7 +194,7 @@ CAR : ----> Tesla
 SENT : ----> Byd
 ```
 
-## ``Channel Type --> Unlimited``
+## ``Channel Type --> Unlimited`
 
 
 #### `Observation`
