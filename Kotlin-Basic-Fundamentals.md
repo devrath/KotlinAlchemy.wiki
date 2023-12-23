@@ -3,7 +3,7 @@
 
 | | **` Contents in Wiki `** |
 | - | ---------------------- |
-| `1` | [ **`Using Strings in Kotlin`**]() |
+| `1` | [ **`Using Strings in Kotlin`**](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Kotlin-Basic-Fundamentals#using-strings-in-kotlin) |
 | `2` | [ **`Using comparison operators`**]() |
 | `3` | [ **`What is the scope in kotlin`**]() |
 | `4`| [ **`Large tree of condition statements`**]() |
@@ -37,4 +37,21 @@ println("My name is $firstName $lastName and I am $age years old scientist")
 // Appending the variables in the string is reformatting it is called string interpolation
 ```
 
+## `Using comparison operators`
 
+```kotlin
+        var tonyStarckAge : Int = 25
+
+        var isTonyAnAdult = tonyStarckAge >21
+        println(isTonyAnAdult)
+
+        var firstValue = Any()
+        var secondValue = Any()
+
+        // We use double equal operator to check if two variables are equal by value
+        val resultValueOne =  firstValue==secondValue
+        println(resultValueOne)
+        // We use triple equal operator to check if two variables are equal by reference
+        val resultValueTwo =  firstValue==secondValue
+        println(resultValueTwo)
+```
