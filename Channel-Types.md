@@ -135,12 +135,48 @@ BIRD : ----> Dodo
 ```
 
 ## `Channel Type --> Rendezvous`
-
+* If you do not specify any type, By default it is `Rendezvous`
+* Here on the receiver co-routine if it is not triggered the same number of times as the sender, then the co-routines remain suspended
+* That is because a few items are sent to the channel but some are not received on the receiver coroutine, Thus channel is not closed.
 
 #### `Observation`
-
+* Observe only there elements are printed since we are receiving only 3 elements then the receiver co-routine is suspended.
 
 #### `code`
+```kotlin
+    private var receiveRendezvousChannel : ReceiveChannel<Cars> = Channel()
 
+    fun usingRendezvous() {
+        // Co-Routine - 1
+        viewModelScope.launch {
+
+            receiveRendezvousChannel = produce() {
+                send(Cars.Maruthi)
+                send(Cars.BMW)
+                send(Cars.Tesla)
+                send(Cars.Byd)
+                send(Cars.TATA)
+                send(Cars.Ferrari)
+                send(Cars.Porshe)
+            }
+
+        }
+
+        // Co-Routine - 2
+        viewModelScope.launch {
+            println("CAR : ----> ${receiveConflatedChannel.receive()}")
+            println("CAR : ----> ${receiveConflatedChannel.receive()}")
+            println("CAR : ----> ${receiveConflatedChannel.receive()}")
+        }
+    }
+
+    enum class Cars { Maruthi , BMW , Tesla , Byd , TATA , Ferrari , Porshe }
+
+```
 
 #### `out-put`
+```kotlin
+CAR : ----> Maruthi
+CAR : ----> BMW
+CAR : ----> Tesla
+```
