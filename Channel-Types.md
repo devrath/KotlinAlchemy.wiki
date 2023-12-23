@@ -6,6 +6,7 @@
 | [`Channel Type --> Buffered`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Channel-Types#channel-type----buffered) |
 | [`Channel Type --> Conflated`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Channel-Types#channel-type----conflated) |
 | [`Channel Type --> Rendezvous`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Channel-Types#channel-type----rendezvous) |
+| [`Channel Type --> Unlimited`]() |
 
 </div>
 
@@ -192,3 +193,14 @@ CAR : ----> BMW
 CAR : ----> Tesla
 SENT : ----> Byd
 ```
+
+## ``Channel Type --> Unlimited``
+
+
+#### `Observation`
+
+
+#### `code`
+
+
+#### `out-put`
