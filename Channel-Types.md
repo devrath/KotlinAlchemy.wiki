@@ -6,7 +6,7 @@
 | [`Channel Type --> Buffered`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Channel-Types#channel-type----buffered) |
 | [`Channel Type --> Conflated`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Channel-Types#channel-type----conflated) |
 | [`Channel Type --> Rendezvous`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Channel-Types#channel-type----rendezvous) |
-| [`Channel Type --> Unlimited`]() |
+| [`Channel Type --> Unlimited`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Channel-Types#channel-type----unlimited) |
 
 </div>
 
@@ -195,12 +195,61 @@ SENT : ----> Byd
 ```
 
 ## ``Channel Type --> Unlimited`
-
+* Here as the name suggests the channel size is unlimited  but might cause out-of-memory if the size is not available
+* Also it differed from default one `Rendezvous` as shown in observation.
 
 #### `Observation`
-
+* Note that in output only 3 elements are received.
+* Also see all are sent, Only then do elements start to get received.
 
 #### `code`
+```kotlin
+    private var receiveUnlimitedChannel : ReceiveChannel<Cars> = Channel()
 
+    fun usingUnlimited() {
+        // Co-Routine - 1
+        viewModelScope.launch {
+
+            receiveUnlimitedChannel = produce {
+                println("SENT : ----> ${Cars.Maruthi}")
+                send(Cars.Maruthi)
+                println("SENT : ----> ${Cars.BMW}")
+                send(Cars.BMW)
+                println("SENT : ----> ${Cars.Tesla}")
+                send(Cars.Tesla)
+                println("SENT : ----> ${Cars.Byd}")
+                send(Cars.Byd)
+                println("SENT : ----> ${Cars.TATA}")
+                send(Cars.TATA)
+                println("SENT : ----> ${Cars.Ferrari}")
+                send(Cars.Ferrari)
+                println("SENT : ----> ${Cars.Porshe}")
+                send(Cars.Porshe)
+            }
+
+        }
+
+        // Co-Routine - 2
+        viewModelScope.launch {
+            println("CAR : ----> ${receiveUnlimitedChannel.receive()}")
+            println("CAR : ----> ${receiveUnlimitedChannel.receive()}")
+            println("CAR : ----> ${receiveUnlimitedChannel.receive()}")
+        }
+    }
+
+    enum class Cars { Maruthi , BMW , Tesla , Byd , TATA , Ferrari , Porshe }
+```
 
 #### `out-put`
+```kotlin
+SENT : ----> Maruthi
+SENT : ----> BMW
+SENT : ----> Tesla
+SENT : ----> Byd
+SENT : ----> TATA
+SENT : ----> Ferrari
+SENT : ----> Porshe
+CAR : ----> Maruthi
+CAR : ----> BMW
+CAR : ----> Tesla
+```
