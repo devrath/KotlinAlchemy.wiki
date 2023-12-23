@@ -4,7 +4,7 @@
 | | **` Contents in Wiki `** |
 | - | ---------------------- |
 | `1` | [ **`Using Strings in Kotlin`**](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Kotlin-Basic-Fundamentals#using-strings-in-kotlin) |
-| `2` | [ **`Using comparison operators`**]() |
+| `2` | [ **`Using comparison operators`**](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Kotlin-Basic-Fundamentals#using-comparison-operators) |
 | `3` | [ **`What is the scope in kotlin`**]() |
 | `4`| [ **`Large tree of condition statements`**]() |
 | `5`| [ **`Defining and using Nullable values`**]() |
