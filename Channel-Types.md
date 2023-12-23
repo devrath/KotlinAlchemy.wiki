@@ -3,6 +3,7 @@
 | `Contents` |
 | ---------- |
 | [`Types of Channels`]() |
+| [`Channel Type --> Buffered`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Channel-Types#channel-type----buffered) |
 
 </div>
 
