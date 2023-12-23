@@ -4,7 +4,7 @@
 | ---------- |
 | [`Types of Channels`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Channel-Types#types-of-channels) |
 | [`Channel Type --> Buffered`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Channel-Types#channel-type----buffered) |
-| [`Channel Type --> Conflated`]() |
+| [`Channel Type --> Conflated`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Channel-Types#channel-type----conflated) |
 
 </div>
 
