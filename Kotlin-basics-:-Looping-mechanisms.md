@@ -2,12 +2,12 @@
 
 | **`Contants`** |
 | -------------- |
-| [**`While Loop`**](https://github.com/devrath/solid-kotlin-concepts/wiki/Looping-mechanisms-in-kotlin#while-loop)  |
-| [**`doWhile Loop`**](https://github.com/devrath/solid-kotlin-concepts/wiki/Looping-mechanisms-in-kotlin#dowhile-loop)  |
-| [**`For Loop`**](https://github.com/devrath/solid-kotlin-concepts/wiki/Looping-mechanisms-in-kotlin#for-loop)  |
-| [**`Using BREAK and CONTINUE in looping`**](https://github.com/devrath/solid-kotlin-concepts/wiki/Looping-mechanisms-in-kotlin#using-break-and-continue-in-looping) |
-| [**`Using custom label for the loop`**](https://github.com/devrath/solid-kotlin-concepts/wiki/Looping-mechanisms-in-kotlin#using-custom-label-for-the-loop) |
-| [**`Usage of when construct`**](https://github.com/devrath/solid-kotlin-concepts/wiki/Looping-mechanisms-in-kotlin#usage-of-when-construct) |
+| [**`While Loop`**](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Kotlin-basics-:-Looping-mechanisms#while-loop)  |
+| [**`doWhile Loop`**](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Kotlin-basics-:-Looping-mechanisms#dowhile-loop)  |
+| [**`For Loop`**](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Kotlin-basics-:-Looping-mechanisms#for-loop)  |
+| [**`Using BREAK and CONTINUE in looping`**](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Kotlin-basics-:-Looping-mechanisms#using-break-and-continue-in-looping) |
+| [**`Using custom label for the loop`**](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Kotlin-basics-:-Looping-mechanisms#using-custom-label-for-the-loop) |
+| [**`Usage of when construct`**](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Kotlin-basics-:-Looping-mechanisms#usage-of-when-construct) |
 
 </div>
 
