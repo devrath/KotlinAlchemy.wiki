@@ -1,3 +1,4 @@
+```kotlin
 val conditionCheck = 25 > 21
 println("Condition Check Result:-> $conditionCheck")
 
@@ -11,3 +12,4 @@ println("DoubleEqual:-> $resultValueOne")// Result: true
 // TripleEqual => Check if both variables are equal by reference
 val resultValueTwo =  firstValue===secondValue
 println("TripleEqual:-> $resultValueTwo")// Result: false
+```
