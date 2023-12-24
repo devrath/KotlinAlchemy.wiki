@@ -40,18 +40,19 @@
 ## `Using comparison operators`
 
 ```kotlin
-        var tonyStarckAge : Int = 25
+    fun comparisionOperators() {
+        val conditionCheck = 25 > 21
+        println("Condition Check Result:-> $conditionCheck")
 
-        var isTonyAnAdult = tonyStarckAge >21
-        println(isTonyAnAdult)
+        var firstValue = Student("Mahesh",22)
+        var secondValue = Student("Mahesh",22)
 
-        var firstValue = Any()
-        var secondValue = Any()
-
-        // We use double equal operator to check if two variables are equal by value
+        // DoubleEqual => Check if both variables are equal by value
         val resultValueOne =  firstValue==secondValue
-        println(resultValueOne)
-        // We use triple equal operator to check if two variables are equal by reference
-        val resultValueTwo =  firstValue==secondValue
-        println(resultValueTwo)
+        println("DoubleEqual:-> $resultValueOne")// Result: true
+
+        // TripleEqual => Check if both variables are equal by reference
+        val resultValueTwo =  firstValue===secondValue
+        println("TripleEqual:-> $resultValueTwo")// Result: false
+    }
 ```
