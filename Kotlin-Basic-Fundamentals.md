@@ -57,7 +57,7 @@
     }
 ```
 
-## `What is the scope in kotlin`
+# `What is the scope in kotlin`
 
 ### About Scoping
 * The scope is the boundary of an operation or a block. 
