@@ -5,7 +5,7 @@
 | - | ---------------------- |
 | `1` | [ **`Using Strings in Kotlin`**](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Kotlin-Basic-Fundamentals#using-strings-in-kotlin) |
 | `2` | [ **`Using comparison operators`**](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Kotlin-Basic-Fundamentals#using-comparison-operators) |
-| `3` | [ **`What is the scope in kotlin`**]() |
+| `3` | [ **`What is the scope in kotlin`**](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Kotlin-Basic-Fundamentals#what-is-the-scope-in-kotlin) |
 | `4`| [ **`Large tree of condition statements`**]() |
 | `5`| [ **`Defining and using Nullable values`**]() |
 | `6`| [ **`What are pairs and triplets`**]() |
@@ -69,3 +69,39 @@
 ### Advantage of scoping
 * Using scoping the advantage is that, Say if the control of the code does not reach a particular part of the scope. In such a scenario, the memory is not created for the variables inside the scope thus saving the memory needed to create the variables in the first place.
 
+
+## `Large tree of condition statements`
+### Consider the structure
+
+```kotlin
+val finalOutput = if( ... )
+{
+  ...
+  //returns String
+}else if( ... ){
+  ...
+  //returns Int
+}else if( ... ){
+  ...
+  //returns Double
+}
+```
+
+* We can observe that each block returns a different datatype - > The way `kotlin` compiler resolves this is it has an `Any()` type meaning the return type can be any of the types.
+* The way the compiler does this is the final result will become the data type of the tree.
+
+### Always define a type in this large nested condition
+* This is because, once we define a type while defining the large nested condition, the error will be thrown.
+```kotlin
+val finalOutput : String = if( ... )
+{
+  ...
+  //returns String 
+}else if( ... ){
+  ...
+  //returns Int | - > Error is thrown
+}else if( ... ){
+  ...
+  //returns Double | - > Error is thrown
+}
+```
