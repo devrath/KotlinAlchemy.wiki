@@ -22,7 +22,7 @@
 </div>
 
 
-## `Using Strings in Kotlin`
+# `Using Strings in Kotlin`
 
 ```kotlin
     fun stringsInKotlin() {
@@ -37,7 +37,7 @@
     }
 ```
 
-## `Using comparison operators`
+# `Using comparison operators`
 
 ```kotlin
     fun comparisionOperators() {
@@ -70,7 +70,7 @@
 * Using scoping the advantage is that, Say if the control of the code does not reach a particular part of the scope. In such a scenario, the memory is not created for the variables inside the scope thus saving the memory needed to create the variables in the first place.
 
 
-## `Large tree of condition statements`
+# `Large tree of condition statements`
 ### Consider the structure
 
 ```kotlin
