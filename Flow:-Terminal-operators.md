@@ -3,6 +3,8 @@
 | `Terminal Operators` |
 | ---------- |
 | [`First`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Flow:-Terminal-operators#first) |
+| [`Last`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Flow:-Terminal-operators#first) |
+
 
 </div>
 
@@ -54,3 +56,46 @@ Emitting first value
 Result:-> 1
 ```
 
+# `Last`
+#### `Observation`
+* Here also observe that all the emissions are done from the flow but only the last emission is received in flow
+
+
+#### `Code`
+```kotlin
+@HiltViewModel
+class TerminalOperatorsVm @Inject constructor(
+    @ApplicationContext private val context: Context,
+) : ViewModel() {
+    companion object {
+        const val emissionDelay : Long = 100
+    }
+
+    private val terminalOperatorDemo = flow <Int>{
+        delay(emissionDelay)
+        println("Emitting first value")
+        emit(1)
+        delay(emissionDelay)
+        println("Emitting second value")
+        emit(2)
+    }
+
+    /** *********************** DEMO's *********************** **/
+
+    fun demoLast() {
+        viewModelScope.launch {
+            val result = terminalOperatorDemo.lastOrNull()
+            println("Result:-> $result")
+        }
+    }
+
+    /** *********************** DEMO's *********************** **/
+}
+```
+
+#### `Output`
+```kotlin
+Emitting first value
+Emitting second value
+Result:-> 2
+```
