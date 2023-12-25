@@ -4,6 +4,7 @@
 | ---------- |
 | [`First`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Flow:-Terminal-operators#first) |
 | [`Last`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Flow:-Terminal-operators#last) |
+| [`Single`]() |
 
 
 </div>
