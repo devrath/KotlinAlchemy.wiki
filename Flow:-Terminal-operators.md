@@ -2,7 +2,7 @@
 
 | `Terminal Operators` |
 | ---------- |
-| [`First`]() |
+| [`First`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Flow:-Terminal-operators#first) |
 
 </div>
 
