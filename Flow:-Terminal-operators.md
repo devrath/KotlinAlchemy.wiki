@@ -6,6 +6,7 @@
 | [`Last`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Flow:-Terminal-operators#last) |
 | [`Single`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Flow:-Terminal-operators#single) |
 | [`ToList And ToSet`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Flow:-Terminal-operators#tolist-and-toset) |
+| [`LaunchIn`]() |
 
 </div>
 
@@ -136,4 +137,61 @@ viewModelScope.launch {
 ```kotlin
 Result List:-> [1, 2]
 Result Set:-> [1, 2]
+```
+
+# `LaunchIn`
+#### `Observation`
+* `LaunchIn` is not a suspended function but a regular function. 
+* So it will not suspend the coroutine which it is called. 
+* Thus in the output observe that emissions are sent and receiving also happen before either of the co-routines to complete.
+
+
+#### `Code`
+```kotlin
+@HiltViewModel
+class TerminalOperatorsVm @Inject constructor(
+    @ApplicationContext private val context: Context,
+) : ViewModel() {
+    companion object {
+        const val emissionDelay : Long = 100
+    }
+
+    private val terminalOperatorDemo = flow <Int>{
+        delay(emissionDelay)
+        println("Emitting first value")
+        emit(1)
+        delay(emissionDelay)
+        println("Emitting second value")
+        emit(2)
+    }
+
+   
+    fun launchIn() {
+
+        val scope = CoroutineScope(EmptyCoroutineContext)
+
+        viewModelScope.launch {
+            terminalOperatorDemo
+                .onEach { println("Result Collect <1>:-> $it") }
+                .launchIn(scope)
+
+            terminalOperatorDemo
+                .onEach { println("Result Collect <2>:-> $it") }
+                .launchIn(scope)   
+        }
+
+    }
+}
+```
+
+#### `Output`
+```kotlin
+Emitting first value
+Result Collect <1>:-> 1
+Emitting first value
+Result Collect <2>:-> 1
+Emitting second value
+Emitting second value
+Result Collect <1>:-> 2
+Result Collect <2>:-> 2
 ```
