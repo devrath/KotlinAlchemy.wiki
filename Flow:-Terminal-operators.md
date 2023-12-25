@@ -100,3 +100,19 @@ Emitting first value
 Emitting second value
 Result:-> 2
 ```
+
+# `Single`
+#### `Observation`
+* If there is more than one element in the flow 
+  * If we use `single` it will return `IllegalArgumentException: More than one element`
+  * If we use `singleOrNull` it will return null
+* If there is just one element in the flow, It will return that element.
+
+
+#### `Code`
+```kotlin
+viewModelScope.launch {
+    val result = terminalOperatorDemo.singleOrNull()
+    println("Result:-> $result")
+}
+```
