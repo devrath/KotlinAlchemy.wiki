@@ -7,6 +7,8 @@
 | [`Single`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Flow:-Terminal-operators#single) |
 | [`ToList And ToSet`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Flow:-Terminal-operators#tolist-and-toset) |
 | [`LaunchIn`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Flow:-Terminal-operators#launchin) |
+| [`Differences between Launch and LaunchIn`]() |
+
 
 </div>
 
@@ -194,4 +196,48 @@ Emitting second value
 Emitting second value
 Result Collect <1>:-> 2
 Result Collect <2>:-> 2
+```
+
+# `Differences between Launch and LaunchIn`
+* If we use `scope.launch{}` Until the one flow inside the scope is completed the next flow is suspended and not executed, thus sequential.
+* In `launchIn(scope)` The coroutines are executed in parallel.
+
+```kotlin
+// <------------> Launch <-------------->
+fun launch() {
+
+        val scope = CoroutineScope(EmptyCoroutineContext)
+
+        scope.launch {
+
+            // Collect -> Starting first collection
+            terminalOperatorDemo.collect{
+                println("Result Collect <1>:-> $it")
+            }
+
+            // <--- Until first collection is complete, collection is suspended --->
+
+            // Collect -> Starting second collection
+            terminalOperatorDemo.collect{
+                println("Result Collect <2>:-> $it")
+            }
+
+}
+
+// <------------> LaunchIn <------------>
+fun launchIn() {
+
+        val scope = CoroutineScope(EmptyCoroutineContext)
+
+        viewModelScope.launch {
+            terminalOperatorDemo
+                .onEach { println("Result Collect <1>:-> $it") }
+                .launchIn(scope)
+
+            terminalOperatorDemo
+                .onEach { println("Result Collect <2>:-> $it") }
+                .launchIn(scope)
+        }
+
+}
 ```
