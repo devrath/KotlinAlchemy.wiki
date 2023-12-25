@@ -118,3 +118,22 @@ viewModelScope.launch {
 ```
 
 # `ToList And ToSet`
+#### `Observation`
+* It provides us the ability to convert the flow into `List` and `Set`.
+
+#### `Code`
+```kotlin
+ fun toListAndToSet() {
+        viewModelScope.launch {
+            val resultList = terminalOperatorDemo.toList()
+            val resultSet = terminalOperatorDemo.toSet()
+            println("Result List:-> $resultList")
+            println("Result Set:-> $resultSet")
+        }
+}
+```
+#### `Output`
+```kotlin
+Result List:-> [1, 2]
+Result Set:-> [1, 2]
+```
