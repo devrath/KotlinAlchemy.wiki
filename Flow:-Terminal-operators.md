@@ -5,8 +5,7 @@
 | [`First`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Flow:-Terminal-operators#first) |
 | [`Last`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Flow:-Terminal-operators#last) |
 | [`Single`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Flow:-Terminal-operators#single) |
-| [`ToList And ToSet`]() |
-
+| [`ToList And ToSet`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Flow:-Terminal-operators#tolist-and-toset) |
 
 </div>
 
