@@ -1,5 +1,34 @@
 In Kotlin, nested classes and inner classes are two different concepts, and they are used to achieve different goals.
 
+```kotlin
+class OuterClass {
+
+    val outerClassMember = "outerClassMember"
+    fun outerClassFunction() { }
+
+    class NestedClass {
+        val nestedClassMember = "nestedClassMember"
+        fun nestedClassFunction() { 
+            // This is not possible
+            // val nestedClassVariable = outerClassMember 
+            // This is not possible
+            // outerClassFunction()
+        }
+    }
+
+    inner class InnerClass {
+        val innerClassMember = "innerClassMember"
+        fun innerClassFunction() {
+            // This is possible
+            val nestedClassVariable = outerClassMember
+            // This is possible
+            outerClassFunction()
+        }
+    }
+
+}
+```
+
 ### Nested Class:
 
 A nested class in Kotlin is simply a class that is declared inside another class. It doesn't have access to the members of the outer class by default, and you can instantiate it without an instance of the outer class.
