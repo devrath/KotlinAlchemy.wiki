@@ -5,6 +5,7 @@
 | [`Map`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Flow:-Intermediate-operators#map) |
 | [`Filter`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Flow:-Intermediate-operators#filter) |
 | [`Take`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Flow:-Intermediate-operators#take) |
+| [`Difference between Filter and Take`]() |
 
 </div>
 
@@ -124,54 +125,18 @@ Received value: -->4
 ```kotlin
         val scope = CoroutineScope(EmptyCoroutineContext)
         scope.launch {
-            println("<-----------DEMO-take(count=2)----------->")
             flowOfIntegers.take(2).collect{
                 println("Received value: -->$it")
             }
-            println("<-----------DEMO-take(count=2)----------->")
-            println()
-            println("<-----------DEMO-takeIf------------------>")
-            flowOfIntegers.takeIf {
-                it.first()==1
-            }?.collect{
-                println("Received value: -->$it")
-            }
-            println("<-----------DEMO-takeIf------------------>")
-            println()
-            println("<-----------DEMO-takeWhile--------------->")
-            flowOfIntegers.takeWhile {
-                it%2==0
-            }.collect{
-                println("Received value: -->$it")
-            }
-            println("<-----------DEMO-takeWhile--------------->")
-            println()
-            println("<-----------DEMO-takeWhile--------------->")
-            flowOfIntegers.takeUnless {
-                it.first()==1
-            }?.collect{
-                println("Received value: -->$it")
-            }
-            println("<-----------DEMO-takeWhile--------------->")
-
         }
 ```
 
 ### `Output`
 ```kotlin
-2023-12-27 19:47:26.335 19046-19082 System.out              com.istudio.app                      I  <-----------DEMO-take(count=2)----------->
-2023-12-27 19:47:26.336 19046-19082 System.out              com.istudio.app                      I  Received value: -->1
-2023-12-27 19:47:26.336 19046-19082 System.out              com.istudio.app                      I  Received value: -->2
-2023-12-27 19:47:26.337 19046-19082 System.out              com.istudio.app                      I  <-----------DEMO-take(count=2)----------->
-2023-12-27 19:47:26.337 19046-19082 System.out              com.istudio.app                      I  <-----------DEMO-takeIf------------------>
-2023-12-27 19:47:26.338 19046-19082 System.out              com.istudio.app                      I  Received value: -->1
-2023-12-27 19:47:26.338 19046-19082 System.out              com.istudio.app                      I  Received value: -->2
-2023-12-27 19:47:26.338 19046-19082 System.out              com.istudio.app                      I  Received value: -->3
-2023-12-27 19:47:26.338 19046-19082 System.out              com.istudio.app                      I  Received value: -->4
-2023-12-27 19:47:26.338 19046-19082 System.out              com.istudio.app                      I  Received value: -->5
-2023-12-27 19:47:26.338 19046-19082 System.out              com.istudio.app                      I  <-----------DEMO-takeIf------------------>
-2023-12-27 19:47:26.340 19046-19082 System.out              com.istudio.app                      I  <-----------DEMO-takeWhile--------------->
-2023-12-27 19:47:26.341 19046-19082 System.out              com.istudio.app                      I  <-----------DEMO-takeWhile--------------->
-2023-12-27 19:47:26.341 19046-19082 System.out              com.istudio.app                      I  <-----------DEMO-takeWhile--------------->
-2023-12-27 19:47:26.341 19046-19082 System.out              com.istudio.app                      I  <-----------DEMO-takeWhile--------------->
+Received value: -->1
+Received value: -->2
 ```
+
+# `Difference between Filter and Take`
+* Filter does not cancel the upstream flow when the conditions are not met, Actually it just forwards the filtered flow.
+* Take cancel the upstream flow when certain condition is not met.
