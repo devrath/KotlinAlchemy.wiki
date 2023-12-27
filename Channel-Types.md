@@ -194,7 +194,7 @@ CAR : ----> Tesla
 SENT : ----> Byd
 ```
 
-## ``Channel Type --> Unlimited`
+## `Channel Type --> Unlimited`
 * Here as the name suggests the channel size is unlimited  but might cause out-of-memory if the size is not available
 * Also it differed from default one `Rendezvous` as shown in observation.
 
