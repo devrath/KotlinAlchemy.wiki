@@ -6,6 +6,7 @@
 | [`Filter`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Flow:-Intermediate-operators#filter) |
 | [`Take`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Flow:-Intermediate-operators#take) |
 | [`Difference between Filter and Take`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Flow:-Intermediate-operators#difference-between-filter-and-take) |
+| [`Drop`]() |
 
 </div>
 
@@ -139,4 +140,32 @@ Received value: -->2
 
 # `Difference between Filter and Take`
 * Filter does not cancel the upstream flow when the conditions are not met, Actually it just forwards the filtered flow.
-* Take cancel the upstream flow when certain condition is not met.
+* Take cancel the upstream flow when a certain condition is not met.
+
+# `Drop`
+
+#### `Observation`
+* Here we can drop an initial specified number of emissions in the flow and allow the rest
+
+| Operator                                 | Description                                                                                                     |
+|------------------------------------------|-----------------------------------------------------------------------------------------------------------------|
+| `flowOfIntegers.drop { }`                | Drops a specified number of items from the beginning of the flow.                                                |
+| `flowOfIntegers.dropWhile { }`           | Drops items from the beginning of the flow as long as a specified predicate is true; emits the rest of the items. |
+
+#### `Code`
+```kotlin
+        val scope = CoroutineScope(EmptyCoroutineContext)
+        scope.launch {
+            flowOfIntegers.drop(1).collect{
+                println("Received value: -->$it")
+            }
+        }
+```
+
+### `Output`
+```kotlin
+Received value: -->2
+Received value: -->3
+Received value: -->4
+Received value: -->5
+```
