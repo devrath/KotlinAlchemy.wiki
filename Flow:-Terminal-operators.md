@@ -9,10 +9,11 @@
 | [`LaunchIn`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Flow:-Terminal-operators#launchin) |
 | [`Differences between Launch and LaunchIn`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Flow:-Terminal-operators#differences-between-launch-and-launchin) |
 
-**`Terminal operators are the operators that actually start the flow by connecting the flow builder, operators with the collector.`**
-
-
 </div>
+
+* **`Terminal operators are the operators that start the flow by connecting the flow builder, operators with the collector.`**
+* **`No flow is started/executed unless a terminal operator is used on a flow.`**
+
 
 # `First`
 #### `Observation`
