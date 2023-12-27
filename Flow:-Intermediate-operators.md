@@ -6,7 +6,7 @@
 | [`Filter`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Flow:-Intermediate-operators#filter) |
 | [`Take`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Flow:-Intermediate-operators#take) |
 | [`Difference between Filter and Take`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Flow:-Intermediate-operators#difference-between-filter-and-take) |
-| [`Drop`]() |
+| [`Drop`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Flow:-Intermediate-operators#drop) |
 
 </div>
 
