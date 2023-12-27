@@ -73,11 +73,13 @@ Received value: -->5
 
 #### `Observation`
 * Here we pass a collection of items but emit only those that pass a predicate test
-| Operator                             | Description       |
-|--------------------------------------|-------------------|
-| `flowOfIntegers.filter { }`          | Filters items emitted by the flow based on a given predicate. Only items that satisfy the predicate are included in the new flow. |
-| `flowOfIntegers.filterNot { }`       | Filters items emitted by the flow based on a given predicate. Only items that do not satisfy the predicate are included in the new flow. |
-| `flowOfIntegers.filterIsInstance<Int>{ }` | Filters items emitted by the flow and includes only those that are instances of the specified type (in this case, `Int`). |
+
+| Operator                               | Description                                                                                                     |
+|----------------------------------------|-----------------------------------------------------------------------------------------------------------------|
+| `flowOfIntegers.filter { }`            | Filters items emitted by the flow based on a given predicate. Only items that satisfy the predicate are included in the new flow. |
+| `flowOfIntegers.filterNot { }`         | Filters items emitted by the flow based on a given predicate. Only items that do not satisfy the predicate are included in the new flow. |
+| `flowOfIntegers.filterIsInstance<Int>{ }` | Filters items emitted by the flow and includes only those that are instances of the specified type (`Int` in this case). |
+
 
 
 #### `Code`
