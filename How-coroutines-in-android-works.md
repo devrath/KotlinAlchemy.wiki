@@ -40,7 +40,7 @@ public fun CoroutineScope.launch(
 ): Job
 ```
 
-![Untitled Diagram drawio](https://github.com/devrath/KotlinAlchemy/assets/1456191/2cc46abf-03d3-4ec4-855a-b0ccd37cca33)
+![0_zfczumO5AsG80pyj](https://github.com/devrath/KotlinAlchemy/assets/1456191/1eb641c5-b711-4455-ac56-537397626ca2)
 
 
 * First two parameters are optional.
