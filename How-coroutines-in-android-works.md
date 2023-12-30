@@ -39,6 +39,10 @@ public fun CoroutineScope.launch(
   block: suspend CoroutineScope.() -> Unit
 ): Job
 ```
+
+![Untitled Diagram drawio](https://github.com/devrath/KotlinAlchemy/assets/1456191/2cc46abf-03d3-4ec4-855a-b0ccd37cca33)
+
+
 * First two parameters are optional.
 * The third one needs a suspend function which is compulsory.
   * **`CoroutineContext`**-> It is the contextual dataset information about the current coroutine, This can contain information like `job` and `dispatcher`, since noting is specified we mention `EmptyCoroutineContext`. So whatever the context the coroutine specifies the current coroutine uses it.
