@@ -5,9 +5,9 @@
 
 | `𝙲𝙾𝙽𝚃𝙴𝙽𝚃𝚂` |
 | ---------- |
-| [`Quick Reference`]() |
-| [`Defining dispatchers`]() |
-| [`Difference between Dispatchers.DEFAULT and Dispatcher.IO`]() |
+| [`Quick Reference`](https://github.com/devrath/KotlinAlchemy/wiki/Coroutines:-Types-of-dispatchers#quick-reference) |
+| [`Defining dispatchers`](https://github.com/devrath/KotlinAlchemy/wiki/Coroutines:-Types-of-dispatchers#defining-dispatchers) |
+| [`Difference between Dispatchers.DEFAULT and Dispatcher.IO`](https://github.com/devrath/KotlinAlchemy/wiki/Coroutines:-Types-of-dispatchers#difference-between-dispatchersdefault-and-dispatcherio) |
 
 </div>
 
