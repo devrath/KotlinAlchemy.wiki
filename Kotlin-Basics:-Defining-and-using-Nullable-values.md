@@ -6,10 +6,10 @@
 
 | **`Contents`** |
 | -------------- |
-| [**`What is meant by Nullability`**](https://github.com/devrath/solid-kotlin-concepts/wiki/Defining-and-using-Nullable-values#what-is-meant-by-nullability) |
-| [**`Solution to Nullability`**](https://github.com/devrath/solid-kotlin-concepts/wiki/Defining-and-using-Nullable-values#solution-to-nullability) |
-| [**`How to create nullable types`**](https://github.com/devrath/solid-kotlin-concepts/wiki/Defining-and-using-Nullable-values#how-to-create-nullable-types) |
-| [**`Can we print null`**](https://github.com/devrath/solid-kotlin-concepts/wiki/Defining-and-using-Nullable-values#can-we-print-null) |
+| [**`What is meant by Nullability`**](https://github.com/devrath/KotlinAlchemy/wiki/Defining-and-using-Nullable-values#what-is-meant-by-nullability) |
+| [**`Solution to Nullability`**](https://github.com/devrath/KotlinAlchemy/wiki/Defining-and-using-Nullable-values#solution-to-nullability) |
+| [**`How to create nullable types`**](https://github.com/devrath/KotlinAlchemy/wiki/Defining-and-using-Nullable-values#how-to-create-nullable-types) |
+| [**`Can we print null`**](https://github.com/devrath/KotlinAlchemy/wiki/Defining-and-using-Nullable-values#can-we-print-null) |
 | [**`Will, we never get a null pointer exception`**](https://github.com/devrath/solid-kotlin-concepts/wiki/Defining-and-using-Nullable-values#will-we-never-get-a-null-pointer-exception) |
 
 </div>
