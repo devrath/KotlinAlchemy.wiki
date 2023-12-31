@@ -8,7 +8,7 @@
 * In the diagram, there are 3 levels.
 * Top highest level is the parent level, which has 4 children. now all 3 have the same context as the parent since they inherit the context.
 * One child will have a different context since it has overridden the context to a different one.
-* In the output `InnermostCoroutine2` the name is modified, but rest all will have same context inherited
+* In the output `InnermostCoroutine2` the name is modified, but the rest all will have the same context inherited
 
 ### `Code`
 ```kotlin
