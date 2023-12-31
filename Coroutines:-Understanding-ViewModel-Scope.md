@@ -1,4 +1,3 @@
-## `Representation of view model scope`
 <div align="center">
 
 ![Untitled Diagram drawio](https://github.com/devrath/KotlinAlchemy/assets/1456191/e5bb0962-0e0d-4ede-9bff-5fa135cae996)
