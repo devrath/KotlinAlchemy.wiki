@@ -1,1 +1,0 @@
-We can use `@JvmField` and `@JvmStatic` to achieve it.
