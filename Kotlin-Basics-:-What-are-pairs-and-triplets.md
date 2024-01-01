@@ -8,11 +8,11 @@
 
 | **`Contents`** |
 | -------------- |
-| [**`About pairs & triplets`**](https://github.com/devrath/solid-kotlin-concepts/wiki/What-are-pairs-and-triplets#about-pairs-and-triplets) |
-| [**`Storing in pairs`**](https://github.com/devrath/solid-kotlin-concepts/wiki/What-are-pairs-and-triplets#storing-in-pairs) |
-| [**`Sample of constructing a pair`**](https://github.com/devrath/solid-kotlin-concepts/wiki/What-are-pairs-and-triplets#sample-of-constructing-a-pair) |
-| [**`Sample of destructing a pair`**](https://github.com/devrath/solid-kotlin-concepts/wiki/What-are-pairs-and-triplets#sample-of-destructing-a-pair) |
-| [**`Using Triple`**](https://github.com/devrath/solid-kotlin-concepts/wiki/What-are-pairs-and-triplets#using-triple) |
+| [**`About pairs & triplets`**](https://github.com/devrath/KotlinAlchemy/wiki/Kotlin-Basics-:-What-are-pairs-and-triplets#about-pairs-and-triplets) |
+| [**`Storing in pairs`**](https://github.com/devrath/KotlinAlchemy/wiki/Kotlin-Basics-:-What-are-pairs-and-triplets#storing-in-pairs) |
+| [**`Sample of constructing a pair`**](https://github.com/devrath/KotlinAlchemy/wiki/Kotlin-Basics-:-What-are-pairs-and-triplets#sample-of-constructing-a-pair) |
+| [**`Sample of destructing a pair`**](https://github.com/devrath/KotlinAlchemy/wiki/Kotlin-Basics-:-What-are-pairs-and-triplets#sample-of-destructing-a-pair) |
+| [**`Using Triple`**](https://github.com/devrath/KotlinAlchemy/wiki/Kotlin-Basics-:-What-are-pairs-and-triplets#using-triple) |
 
 </div>
 
