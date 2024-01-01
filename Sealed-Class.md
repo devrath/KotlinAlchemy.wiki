@@ -4,6 +4,7 @@
 | ---------- |
 | [`About sealed class in Android`](https://github.com/devrath/KotlinAlchemy/wiki/Sealed-Class#about-sealed-class-in-android) |
 | [`Suggesting all possible options of state using sealed class`](https://github.com/devrath/KotlinAlchemy/wiki/Sealed-Class#suggesting-all-possible-options-of-state-using-the-sealed-class) |
+| [`Accessing a variable of a sealed class`]() |
 
 </div>
 
@@ -164,5 +165,6 @@ fun process(payment: Payment) {
 }
 ```
 
+# `Accessing a variable of a sealed class`
 
 
