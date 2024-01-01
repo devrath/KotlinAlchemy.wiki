@@ -133,8 +133,6 @@ object Camel : Animal()
 object Monkey : Animal()
 ```
 
----
-
 ## Representation of all kinds of events
 
 * We can have one file, it can be a class 
