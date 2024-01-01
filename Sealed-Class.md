@@ -3,7 +3,7 @@
 | `contents` |
 | ---------- |
 | [`About sealed class in Android`](https://github.com/devrath/KotlinAlchemy/wiki/Sealed-Class#about-sealed-class-in-android) |
-| [`Suggesting all possible options of state using sealed class`]() |
+| [`Suggesting all possible options of state using sealed class`](https://github.com/devrath/KotlinAlchemy/wiki/Sealed-Class#suggesting-all-possible-options-of-state-using-the-sealed-class) |
 
 </div>
 
@@ -91,6 +91,8 @@ sealed class Animal {
 ### `Can we create an object of sealed class`
 * We cannot create a object of sealed class
 * But we can extend normal class with sealed class and create a object of normal class.
+
+---------------------
 
 # `Suggesting all possible options of state using the sealed class`
 ### `Suggesting all possible options`
