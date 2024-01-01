@@ -2,7 +2,7 @@
 
 | `contents` |
 | ---------- |
-| [About sealed class in Android]() |
+| [About sealed class in Android](https://github.com/devrath/KotlinAlchemy/wiki/Sealed-Class#about-sealed-class-in-android) |
 
 </div>
 
