@@ -7,6 +7,7 @@
 * Suspending functions are those, whose execution will not block the execution of the main function.
 * Other tasks can be executed until the blocking function is complete.
 * The Suspending function will not block the thread on which it is executing.
+* _**NOTE:**_ A suspending function can only be called from a co-routine 
 
 <div align="center"><h2>Summary</h2></div>
 
