@@ -5,7 +5,7 @@
 * If we cancel only the children, We can restart the co-routine again.
   * It will throw the exception called `StandaloneCoroutine was canceled` but as said above, we can restart it.
 
-
+**DemoCode**
 ```kotlin
 class CoroutineCancelSelectionVm @Inject constructor( ) : ViewModel() {
 
