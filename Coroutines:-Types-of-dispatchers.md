@@ -117,7 +117,7 @@ In Kotlin coroutines, `Dispatcher.Default` and `Dispatcher.IO` serve different p
    - Uses a larger pool of threads compared to `Default`.
    - Suitable for tasks that involve waiting for external resources, like reading from or writing to a database, making network requests, etc.
    - Ideally used for non-blocking I/O operations.
-   - Tasks for usually waiting.
+   - Tasks that are usually waiting.
 
    ```kotlin
    // Example usage
