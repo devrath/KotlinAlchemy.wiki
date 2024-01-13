@@ -2,12 +2,13 @@
 
 | `Contents` |
 | ---------- |
-| [Basic meaning of concurrency]() |
-| [In the context of co-routines]() |
-| [Challenges faced by other approaches to concurrency]() |
-| [Basic Idea]() |
-| [Structured concurrency in case of unit test]() |
-| [Code]() |
+| [Basic meaning of concurrency](https://github.com/devrath/KotlinAlchemy/wiki/What-is-Structured-concurrency#basic-meaning-of-concurrency) |
+| [In the context of co-routines](https://github.com/devrath/KotlinAlchemy/wiki/What-is-Structured-concurrency#in-the-context-of-co-routines) |
+| [Challenges faced by other approaches to concurrency](https://github.com/devrath/KotlinAlchemy/wiki/What-is-Structured-concurrency#challenges-faced-by-other-approaches-to-concurrency) |
+| [Basic Idea](https://github.com/devrath/KotlinAlchemy/wiki/What-is-Structured-concurrency#basic-idea) |
+| [Main design rule of Android]() |
+| [Structured concurrency in case of unit test](https://github.com/devrath/KotlinAlchemy/wiki/What-is-Structured-concurrency#structured-concurrency-in-case-of-unit-test) |
+| [Code](https://github.com/devrath/KotlinAlchemy/wiki/What-is-Structured-concurrency#code) |
 
 </div>
 
@@ -23,6 +24,9 @@ In traditional concurrency models such as `threads` or `callback-based` systems,
 
 ### `Basic Idea`
 Create a scope and launch the co-routines within the scope so that when the scope is canceled, all the co-routines in it are canceled.
+
+### `Main design rule of Android`
+
 
 ### `Structured concurrency in case of unit test`
 In the case of unit tests, We use the test dispatchers who enable us to achieve the concurrency synchronously by completing the execution of `SUT` before asserting a test case. 
