@@ -6,7 +6,7 @@
 | [In the context of co-routines](https://github.com/devrath/KotlinAlchemy/wiki/What-is-Structured-concurrency#in-the-context-of-co-routines) |
 | [Challenges faced by other approaches to concurrency](https://github.com/devrath/KotlinAlchemy/wiki/What-is-Structured-concurrency#challenges-faced-by-other-approaches-to-concurrency) |
 | [Basic Idea](https://github.com/devrath/KotlinAlchemy/wiki/What-is-Structured-concurrency#basic-idea) |
-| [Main design rule of Android]() |
+| [Main design rule of Android](https://github.com/devrath/KotlinAlchemy/wiki/What-is-Structured-concurrency#main-design-rule-of-android) |
 | [Structured concurrency in case of unit test](https://github.com/devrath/KotlinAlchemy/wiki/What-is-Structured-concurrency#structured-concurrency-in-case-of-unit-test) |
 | [Code](https://github.com/devrath/KotlinAlchemy/wiki/What-is-Structured-concurrency#code) |
 
@@ -26,7 +26,9 @@ In traditional concurrency models such as `threads` or `callback-based` systems,
 Create a scope and launch the co-routines within the scope so that when the scope is canceled, all the co-routines in it are canceled.
 
 ### `Main design rule of Android`
-
+* The presentation layer should only run on the `UI thread`
+* Any other long-running task must be offloaded to a separate thread, Which is not in the presentation layer
+* If you look at `Fragment/Activity/ViewModels` you should not encounter a block of code that is running on a separate thread and all the code blocks must run on the `UI thread`.
 
 ### `Structured concurrency in case of unit test`
 In the case of unit tests, We use the test dispatchers who enable us to achieve the concurrency synchronously by completing the execution of `SUT` before asserting a test case. 
