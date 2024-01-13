@@ -24,7 +24,10 @@
 
 ## `Defining dispatchers`
 
-In Kotlin coroutines, a dispatcher is an essential component that determines the thread or threads on which the coroutine runs. Dispatchers are used to specify the execution context for coroutines. Android developers often use coroutines along with dispatchers to handle asynchronous tasks in Android applications. Here are some commonly used dispatchers in Kotlin coroutines for Android:
+* In Kotlin coroutines, a dispatcher is an essential component that determines the thread or threads on which the coroutine runs. 
+* _**Basically `dispatchers` help to dispatch the work on a specific thread like UI-thread or background thread**_ 
+* Dispatchers are used to specify the execution context for coroutines. 
+* Android developers often use coroutines along with dispatchers to handle asynchronous tasks in Android applications. Here are some commonly used dispatchers in Kotlin coroutines for Android:
 
 1. **Default Dispatcher (`Dispatchers.Default`):**
    - This dispatcher is optimized for CPU-intensive work.
