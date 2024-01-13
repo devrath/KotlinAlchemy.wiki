@@ -125,6 +125,13 @@ In Kotlin coroutines, `Dispatcher.Default` and `Dispatcher.IO` serve different p
    ```
 
 ## `Difference between Dispatchers.Main and Dispatcher.Main.immidiate`
+The difference is minor and both constructs allow the flow to run on the `UI thread` but below is the distinction between them
+#### `Dispatchers.Main`
+* It is similar to `Handler(Looper.getLooper()).post(...)`
+* Here it adds the UI runnable or task to the message queue, So that only the tasks that are added prior are executed and only then the next task that we add is execute
+#### `Dispatchers.Main.immidiate`
+* It is similar to `Activity.runOnUiThread(...)`
+* Here it immediately runs the tasks even though there were earlier tasks that were not yet complete.
 
 
 ## `Summary`
