@@ -18,7 +18,7 @@ class SimpleStructuredConcurrencyDemoVm @Inject constructor( ) : ViewModel() {
     // Create a root co-routine scope
     private val rootScope =  CoroutineScope(Dispatchers.Default)
 
-    fun startAsync() {
+    fun startNestedIndependentCoroutines() {
         // Launch a co-routine within the scope
         rootScope.launch {
             println("Start outer coroutine")
@@ -33,46 +33,72 @@ class SimpleStructuredConcurrencyDemoVm @Inject constructor( ) : ViewModel() {
                 println("End inner coroutine")
             }
 
-            delay(1000) // Observe we have kept outer delay lesser than inner delay
+            delay(5000) // Observe we have kept outer delay lesser than inner delay
 
             println("End outer coroutine")
         }
     }
 
-    fun startSync() {
+    fun startNestedLinkedCoroutines() {
         // Launch a co-routine within the scope
         rootScope.launch {
             println("Start outer coroutine")
 
-            // Create a nested co-routine scope
-            val nestedScope =  CoroutineScope(Dispatchers.Default)
-
             // Launch a new co-routine within the nested scope
-            nestedScope.launch {
+            launch {
                 println("Start inner coroutine")
                 delay(10000) // Observe we keep delay longer here than the outer delay
                 println("End inner coroutine")
             }
 
-            delay(1000) // Observe we have kept outer delay lesser than inner delay
+            delay(5000) // Observe we have kept the outer delay lesser than inner delay
+
+            println("End outer coroutine")
+        }
+    }
+
+    fun startNestedChildrenCoroutines() {
+        // Launch a co-routine within the scope
+        rootScope.launch {
+            println("Start outer coroutine")
+
+            // Launch a new co-routine within the nested scope
+            launch {
+                println("Start inner coroutine-1")
+                delay(10000) // Observe we keep delay longer here than the outer delay
+                println("End inner coroutine-1")
+            }.join()
+
+            launch {
+                println("Start inner coroutine-2")
+                delay(10000) // Observe we keep delay longer here than the outer delay
+                println("End inner coroutine-2")
+            }.join()
 
             println("End outer coroutine")
         }
     }
 
     fun cancel() {
+        println("User invokes cancel")
         rootScope.cancel(cause = CancellationException("Cancelled explicitly by user"))
     }
+
 
 }
 ```
 
 #### `Observations`
-* The two co-routines are started one after another, But the Inner co-routine is started in the outer-coroutine scope for the inner coroutine, We have a different scope.
-  * Now if we cancel the scope of an outer co-routine, Only the outer co-routine is canceled.
-  * The inner co-routine continues to completion
-  
-
-
-
-
+* `startNestedIndependentCoroutines()`
+  * We have started 2 coroutines here one was an outer-scoped co-routine and another was launched from an outer co-routine scope.
+  * But here we pass a different scope to the inner coroutine.
+  * We have placed a delay in the outer co-routine scope just for our demo.
+  * When we cancel the outer scope here before the delay of outer scope is complete, Only the outer coroutine is canceled. 
+  * The inner co-routine continues to completion.
+* `startNestedLinkedCoroutines()`  
+  * Conditions are the same as `startNestedIndependentCoroutines` but the context of both outer and inner co-routine is the same.
+  * if we cancel the outer scope, both outer and inner co-routines are canceled
+* `startNestedChildrenCoroutines()`
+  * Here we used `join`, we can see the synchronous communication.
+  * It indicates the outer scope is started and the next in the inner `coroutine-1` is started and continuous to completion and only then the next inner co-routine is started and continuous to completion.
+  * Finally the outer co-routine is completed.
