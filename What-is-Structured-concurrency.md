@@ -1,5 +1,6 @@
 ### `Basic meaning of concurrency`
-Structured concurrency is a way of executing the concurrent code so that proper management of resources and the flow of control is done.
+* Structured concurrency is a way of executing the concurrent code so that proper management of resources and the flow of control is done.
+* _**Ability to pause the code execution and wait for all the concurrent flows to complete which can be traced to a specific ancestor to complete**_
 
 ### `In the context of co-routines`
 In co-routines, provides some rules for managing the concurrency and execution of concurrent tasks in a controlled and disciplined manner.
@@ -10,7 +11,8 @@ In traditional concurrency models such as `threads` or `callback-based` systems,
 ### `Basic Idea`
 Create a scope and launch the co-routines within the scope so that when the scope is canceled, all the co-routines in it are canceled.
 
-_**Ability to pause the code execution and wait for all the concurrent flows to complete which can be traced to a specific ancestor to complete**_
+### `Structured concurrency in case of unit test`
+In the case of unit tests, We use the test dispatchers who enable us to achieve the concurrency synchronously by completing the execution of `SUT` before asserting a test case. 
 
 ### `Code`
 ```kotlin
