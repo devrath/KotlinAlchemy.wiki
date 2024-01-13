@@ -101,8 +101,9 @@ In Kotlin coroutines, `Dispatcher.Default` and `Dispatcher.IO` serve different p
 1. **`Dispatcher.Default`:**
    - Optimized for CPU-intensive tasks.
    - Uses a shared pool of threads.
-   - Suitable for tasks that are computationally expensive, such as sorting algorithms or mathematical computations.
+   - Suitable for computationally expensive tasks, such as sorting algorithms or mathematical computations.
    - Not ideal for long-running or blocking I/O operations.
+   - Tasks that take a larger number of CPU cycles.
 
    ```kotlin
    // Example usage
@@ -116,6 +117,7 @@ In Kotlin coroutines, `Dispatcher.Default` and `Dispatcher.IO` serve different p
    - Uses a larger pool of threads compared to `Default`.
    - Suitable for tasks that involve waiting for external resources, like reading from or writing to a database, making network requests, etc.
    - Ideally used for non-blocking I/O operations.
+   - Tasks for usually waiting.
 
    ```kotlin
    // Example usage
