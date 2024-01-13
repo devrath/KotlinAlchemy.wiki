@@ -8,6 +8,8 @@
 | [`Quick Reference`](https://github.com/devrath/KotlinAlchemy/wiki/Coroutines:-Types-of-dispatchers#quick-reference) |
 | [`Defining dispatchers`](https://github.com/devrath/KotlinAlchemy/wiki/Coroutines:-Types-of-dispatchers#defining-dispatchers) |
 | [`Difference between Dispatchers.DEFAULT and Dispatcher.IO`](https://github.com/devrath/KotlinAlchemy/wiki/Coroutines:-Types-of-dispatchers#difference-between-dispatchersdefault-and-dispatcherio) |
+| [`Difference between Dispatchers.Main and Dispatcher.Main.immidiate`]() |
+| [`Summary`]() |
 
 </div>
 
@@ -122,6 +124,10 @@ In Kotlin coroutines, `Dispatcher.Default` and `Dispatcher.IO` serve different p
    }
    ```
 
+## `Difference between Dispatchers.Main and Dispatcher.Main.immidiate`
+
+
+## `Summary`
 In summary, if you have a task that is mainly CPU-bound or computationally expensive, you might choose `Dispatcher.Default`. On the other hand, if your task involves I/O operations, such as reading or writing to files, making network requests, or database operations, then `Dispatcher.IO` is more appropriate.
 
 It's important to select the right dispatcher based on the nature of your coroutine's work to achieve optimal performance and responsiveness in your application. Additionally, consider using `Dispatcher.Main` for UI-related tasks when updating the user interface from a coroutine.
