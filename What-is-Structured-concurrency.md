@@ -29,6 +29,7 @@ Create a scope and launch the co-routines within the scope so that when the scop
 * The presentation layer should only run on the `UI thread`
 * Any other long-running task must be offloaded to a separate thread, Which is not in the presentation layer
 * If you look at `Fragment/Activity/ViewModels` you should not encounter a block of code that is running on a separate thread and all the code blocks must run on the `UI thread`.
+* _**So where to use the concurrency:**_ We shall use it by encapsulating in a `use-case` class
 
 ### `Structured concurrency in case of unit test`
 In the case of unit tests, We use the test dispatchers who enable us to achieve the concurrency synchronously by completing the execution of `SUT` before asserting a test case. 
