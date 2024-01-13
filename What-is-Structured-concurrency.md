@@ -10,6 +10,7 @@ In traditional concurrency models such as `threads` or `callback-based` systems,
 ### `Basic Idea`
 Create a scope and launch the co-routines within the scope so that when the scope is canceled, all the co-routines in it are canceled.
 
+_**Ability to pause the code execution and wait for all the concurrent flows to complete which can be traced to a specific ancestor to complete**_
 
 ### `Code`
 ```kotlin
