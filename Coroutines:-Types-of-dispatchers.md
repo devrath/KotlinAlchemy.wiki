@@ -8,8 +8,8 @@
 | [`Quick Reference`](https://github.com/devrath/KotlinAlchemy/wiki/Coroutines:-Types-of-dispatchers#quick-reference) |
 | [`Defining dispatchers`](https://github.com/devrath/KotlinAlchemy/wiki/Coroutines:-Types-of-dispatchers#defining-dispatchers) |
 | [`Difference between Dispatchers.DEFAULT and Dispatcher.IO`](https://github.com/devrath/KotlinAlchemy/wiki/Coroutines:-Types-of-dispatchers#difference-between-dispatchersdefault-and-dispatcherio) |
-| [`Difference between Dispatchers.Main and Dispatcher.Main.immidiate`]() |
-| [`Summary`]() |
+| [`Difference between Dispatchers.Main and Dispatcher.Main.immidiate`](https://github.com/devrath/KotlinAlchemy/wiki/Coroutines:-Types-of-dispatchers#difference-between-dispatchersmain-and-dispatchermainimmidiate) |
+| [`Summary`](https://github.com/devrath/KotlinAlchemy/wiki/Coroutines:-Types-of-dispatchers#summary) |
 
 </div>
 
