@@ -13,19 +13,21 @@ class DispatchersDemoVm @Inject constructor( ) : ViewModel() {
         }
 
         viewModelScope.launch {
-            println("View-model-scope executes on Executes on thread -> ${Thread.currentThread().name}")
+            println("View-model-scope executes onExecutes on thread -> ${Thread.currentThread().name}")
         }
 
         viewModelScope.launch(Dispatchers.Default) {
-            println("View-model-scope + Default, executes on Executes on thread -> ${Thread.currentThread().name}")
+            println("View-model-scope + Default, executes onExecutes on thread -> ${Thread.currentThread().name}")
         }
 
         viewModelScope.launch(Dispatchers.IO) {
-            println("View-model-scope + IO, executes on Executes on thread -> ${Thread.currentThread().name}")
+            println("View-model-scope + IO, executes onExecutes on thread -> ${Thread.currentThread().name}")
         }
 
-        viewModelScope.launch(Dispatchers.Unconfined) {
-            println("View-model-scope + Unconfined, executes on Executes on thread -> ${Thread.currentThread().name}")
+        rootScope.launch {
+            viewModelScope.launch(Dispatchers.Unconfined) {
+                println("View-model-scope + Unconfined, executes onExecutes on thread -> ${Thread.currentThread().name}")
+            }
         }
 
     }
@@ -35,8 +37,8 @@ class DispatchersDemoVm @Inject constructor( ) : ViewModel() {
 #### **Out-put**
 ```kotlin
 Empty co-routine-context Executes on thread -> DefaultDispatcher-worker-1
-View-model-scope executes on Executes on thread -> main
-View-model-scope + Default, executes on Executes on thread -> DefaultDispatcher-worker-1
-View-model-scope + IO, executes on Executes on thread -> DefaultDispatcher-worker-1
-View-model-scope + Unconfined, executes on Executes on thread -> main
+View-model-scope executes onExecutes on thread -> main
+View-model-scope + Default, executes onExecutes on thread -> DefaultDispatcher-worker-1
+View-model-scope + IO, executes onExecutes on thread -> DefaultDispatcher-worker-2
+View-model-scope + Unconfined, executes onExecutes on thread -> DefaultDispatcher-worker-1
 ```
