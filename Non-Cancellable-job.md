@@ -5,6 +5,13 @@
 * Now the user invokes cancel of root scope.
 * In this scenario, We want the complete execution of all co-routines in the root scope or none should be executed in the root scope, In such scenarios, We can use a `non-cancellable` job.
 
+## `Better way to add the non-cancellable block`
+```kotlin
+withContext(NonCancellable){
+ ...
+}
+```
+
 ## `Code`
 ```kotlin
 class NonCancellableDemoVm @Inject constructor( ) : ViewModel() {
