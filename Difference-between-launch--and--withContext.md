@@ -2,7 +2,7 @@
 * Sometimes, We launch a new `co-routine` and sometimes we use `withContext`, There is a bit of difference between the two.
 
 
-** `output` **
+**output**
 ```kotlin
 <--------------------------------------------->
 Scope: StandaloneCoroutine{Active}@5c4cf40 
@@ -24,7 +24,7 @@ Job: UndispatchedCoroutine{Active}@cc197be
 <--------------------------------------------->
 ```
 
-** `code` **
+**code**
 ```kotlin
 class LaunchAndWithContextDemoVm @Inject constructor( ) : ViewModel() {
 
