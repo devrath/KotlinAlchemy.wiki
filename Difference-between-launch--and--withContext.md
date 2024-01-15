@@ -1,11 +1,10 @@
 ## `Background`
 * Sometimes, We launch a new `co-routine` and sometimes we use `withContext`, There is a bit of difference between the two.
 
-
 ## `Observations`
 * `Scope` and `job` are almost the same 
 * Providing a `different context` or using `withContext` in both the scenarios the `scope` and `job` are newly spawned.
-
+* Important to notice is launching a coroutine using `launch` returns a `job` but `withContext` does not return a job --> Meaning `withContext` is still under the umbrella of its immediate parent co-routine. 
 
 **output**
 ```kotlin
