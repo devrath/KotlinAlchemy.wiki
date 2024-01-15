@@ -6,6 +6,7 @@
 * Providing a `different context` or using `withContext` in both the scenarios the `scope` and `job` are newly spawned.
 * Important to notice is launching a coroutine using `launch` returns a `job` but `withContext` does not return a job --> Meaning `withContext` is still under the umbrella of its immediate parent co-routine. 
 * Point to note that `withContext` returns a result instead of a job but internally it uses a job.
+* The `withContext` function itself **doesn't launch a new coroutine**. Instead, it is a `suspending function` that `switches` the `coroutine context` for the specified block.
 
 **output**
 ```kotlin
