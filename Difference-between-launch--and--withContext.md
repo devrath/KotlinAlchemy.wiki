@@ -5,6 +5,7 @@
 * `Scope` and `job` are almost the same 
 * Providing a `different context` or using `withContext` in both the scenarios the `scope` and `job` are newly spawned.
 * Important to notice is launching a coroutine using `launch` returns a `job` but `withContext` does not return a job --> Meaning `withContext` is still under the umbrella of its immediate parent co-routine. 
+* Point to note that `withContext` returns a result instead of a job but internally it uses a job.
 
 **output**
 ```kotlin
@@ -26,6 +27,7 @@ Name: Child-nested-Coroutine
 Context: [CoroutineName(Child-nested-Coroutine), kotlinx.coroutines.UndispatchedMarker@9f7cd05, UndispatchedCoroutine{Active}@cc197be, Dispatchers.Main]
 Job: UndispatchedCoroutine{Active}@cc197be
 <--------------------------------------------->
+Returned value 100
 ```
 
 **code**
@@ -45,9 +47,11 @@ class LaunchAndWithContextDemoVm @Inject constructor( ) : ViewModel() {
         printCoroutineScopeInfo()
         childScope.launch {
             printCoroutineScopeInfo()
-            withContext(Dispatchers.Main + CoroutineName("Child-nested-Coroutine")){
+             val result = withContext(Dispatchers.Main + CoroutineName("Child-nested-Coroutine")){
                 printCoroutineScopeInfo()
+                100
             }
+            println("Returned value $result")
         }
     }
 
