@@ -8,8 +8,9 @@
 
 #### `Observation`
 * We have all co-routines launched in the same scope
-* When we cancel the scope call the coroutines are cancelled
-* 
+* Note that `grand-Parent` , `parent-1` , `parent-2` launched and completed, They did not wait for the left co-routines to complete.
+* When we click cancel, `exception` is caught and then `invokeOnCompletion` is triggered.
+* Also the exception occurs inside the scope and not outside.
 
 #### `Output`
 ```kotlin
