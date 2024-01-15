@@ -8,9 +8,10 @@
 
 #### `Observation`
 * We have all co-routines launched in the same scope
-* Note that `grand-Parent` , `parent-1` , `parent-2` launched and completed, They did not wait for the left co-routines to complete.
-* When we click cancel, `exception` is caught and then `invokeOnCompletion` is triggered.
+* Note that `grand-Parent`, `parent-1`, and `parent-2` launched and completed, They did not wait for the left co-routines to complete.
+* When we click cancel, `exception` is caught, and then `invokeOnCompletion` is triggered.
 * Also the exception occurs inside the scope and not outside.
+* 🚨🚨 Also I observed when you use `launch`, You cannot make the parents wait for the children to complete. If that behaviour is needed, We need to use async and await 🚨 🚨  
 
 #### `Output`
 ```kotlin
