@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="https://github.com/devrath/DroidCoroutinesUsecases/blob/main/documentation/images/coroutine_jobs.gif">
-</p>
-
 ### Defining the coroutine job
 * A coroutine returns a Job
 * Using the Job we can create control the coroutine like stopping it, So a Job on a coroutine is a handle to the coroutine.
