@@ -1,7 +1,7 @@
 ![1_em1BIBosLwpbUQZZUEXgaw](https://github.com/devrath/KotlinAlchemy/assets/1456191/8aacb4ba-8aea-4b6d-ae7a-2dbdccdae184)
 
 
-## `UseCase-1`: Without an Exception handler, One of the children throws an exception
+### `UseCase-1`: Without an Exception handler, One of the children throws an exception
 ##### `Observation`
 * Entire Program crashes with the exception
 * Also note Exception is propagated from children to parent
