@@ -1,11 +1,6 @@
 ## `What is the significance of using async and await`
 Basically `Async` is used to compute the code asynchronously and `Await` is used to return the result of that computation. They are called in suspending function.
 
-
-In Kotlin, coroutines are used to write asynchronous code in a more sequential and readable manner. `async` and `await` are keywords often associated with coroutines, but it's important to note that they are not used in the same way as in some other languages like JavaScript.
-
-In Kotlin coroutines, `async` is used to start a coroutine that computes a result asynchronously, and `await` is used to retrieve the result of that computation. However, they are typically used in conjunction with `launch` and `suspend` functions.
-
 Here's a brief explanation of when to use `async` and `await` in Android Kotlin coroutines:
 
 1. **Use `async` when you want to perform concurrent tasks:**
