@@ -11,6 +11,9 @@ Use join() sparingly. Only use join() when you need to wait for the completion o
 ## `Await()`
 * Using await, We can return the result of the suspending function which is not possible using Join()
 
+### `Best practices for using Await`
+Use await, when you want multiple blocks of code to execute parallel and return the result for them 
+
 ## `Kotlin coroutine join() vs await`
 The join() and await() functions are both suspending functions that allow you to wait for the completion of a coroutine before continuing. However, there are some key differences between the two functions.
 
