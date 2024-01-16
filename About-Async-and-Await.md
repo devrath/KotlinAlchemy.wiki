@@ -37,3 +37,42 @@ Here's a brief explanation of when to use `async` and `await` in Android Kotlin 
 
 Remember that coroutines are generally used to handle asynchronous operations in a more structured and readable way, making the code easier to reason about. Always be mindful of the coroutine context, and try to avoid blocking operations within coroutines whenever possible.
 
+## `More simpler terms`
+It helps to concurrently run multiple tasks and get the result from all the tasks
+
+## `Demo`
+**code**
+```kotlin
+class UsingAsyncAwaitDemoVm @Inject constructor( ) : ViewModel() {
+
+    private val scopeJob = Job()
+
+    private val ourScope =  CoroutineScope(scopeJob + Dispatchers.Default)
+
+    fun demo() {
+        try {
+            ourScope.launch(CoroutineName("GrandParent")) {
+
+                val endResult = (1..15).toList().map { inputValue ->
+                    async {
+                        delay(100)
+                        inputValue
+                    }
+                }.awaitAll().sum()
+                println("Final Result:-> $endResult")
+            }
+        }catch (ex:Exception){
+            println("Exception caught outside GrandParent scope")
+        }
+    }
+
+    fun rootCancel() {
+        scopeJob?.cancel()
+    }
+
+}
+```
+**Output**
+```kotlin
+Final Result:-> 120
+```
