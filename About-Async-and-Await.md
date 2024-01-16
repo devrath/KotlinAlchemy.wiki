@@ -1,3 +1,7 @@
+## `Why not use launch with join combo to achieve this`
+* Since the `launch+join` combo does not return a result, We would need to share the state between the coroutines which would cause issues when multiple co-routines would share the state and cause issues.
+* Bugs caused by shared mutable state would result in bugs that are hard to fix.
+
 ## `What is the significance of using async and await`
 Basically `Async` is used to compute the code asynchronously and `Await` is used to return the result of that computation. They are called in suspending function.
 
