@@ -234,3 +234,84 @@ class UsingLaunchExceptionHandleDemoVm @Inject constructor( ) : ViewModel() {
     // <----------------------->   Try to catch on external catch   <------------>
 }
 ```
+
+### `UseCase-4`: Using the exception handler
+##### `Observation`
+* Program will not crash but onCompletion blocks of corresponding coroutine is triggered from parent to child
+##### `Output`
+```kotlin
+Parent throws exception Parent job is Cancelling
+Caught an exception: java.lang.RuntimeException: Child-2 throws exception
+Child-1 throws exception Child-2 throws exception
+Child-1 throws exception(Normal catch) Parent job is Cancelling
+Child-1 throws exception Parent job is Cancelling
+```
+##### `Code`
+```kotlin
+class UsingLaunchExceptionHandleDemoVm @Inject constructor( ) : ViewModel() {
+
+    private val scopeJob = Job()
+
+    private val ourScope =  CoroutineScope(scopeJob + Dispatchers.Default)
+
+    
+    // <----------------------->   Using Exception Handler   <------------------->
+    fun demo4() {
+
+        val handler = CoroutineExceptionHandler { _, exception ->
+            println("Caught an exception: $exception")
+        }
+
+        ourScope.launch(CoroutineName("Parent")) {
+            try {
+                ourScope.launch(CoroutineName("Child-1")) {
+                    try {
+                        delay(10000)
+                    }catch (ex : Exception){
+                        println("Child-1 throws exception(Normal catch) ${ex.localizedMessage}")
+                    }
+                }.invokeOnCompletion { throwable ->
+                    if(throwable!=null){
+                        // Exception thrown
+                        println("Child-1 throws exception ${throwable.localizedMessage}")
+                    }else{
+                        // Normal completion of coroutine
+                        println("Child-1 is complete")
+                    }
+                }
+                try {
+                    ourScope.launch(CoroutineName("Child-2") + handler) {
+                        throw RuntimeException("Child-2 throws exception")
+                        delay(10000)
+                    }.invokeOnCompletion{ throwable ->
+                        if(throwable!=null){
+                            // Exception thrown
+                            println("Child-1 throws exception ${throwable.localizedMessage}")
+                        }else{
+                            // Normal completion of coroutine
+                            println("Child-2 is complete")
+                        }
+                    }
+                }catch (ex : Exception){
+                    println("Child-2 throws exception(Outer normal catch) ${ex.localizedMessage}")
+                }
+            }catch (ex : Exception){
+                println("Parent throws exception(Normal catch) ${ex.localizedMessage}")
+            }
+
+            // Outer delay
+            delay(15000)
+        }.invokeOnCompletion{ throwable ->
+            if(throwable!=null){
+                // Exception thrown
+                println("Parent throws exception ${throwable.localizedMessage}")
+            }else{
+                // Normal completion of coroutine
+                println("Parent is complete")
+            }
+        }
+
+    }
+    // <----------------------->   Using Exception Handler   <------------------->
+}
+```
