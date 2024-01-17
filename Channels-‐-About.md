@@ -2,9 +2,16 @@
 * Channels are used for asynchronous communication between the coroutines.
 * Channel can be imagined as a pipe where you can add the data from one end and get the data from another end.
 * Channels are lower level to flows and flows are built on top of channels.
+* We can send values to channels and we can retrieve values from channels.
+* We can send and receive more than one value from channels.
+* `Channels` are blocking, meaning when one item sent to the channel is received from another end, THe send call is blocked until it is received from the other end. conversely, the receive call blocks until the send call is sent to the channel.
 
 ## `Why channels?`
-* 
+* We already know that, when we use an `async` co-routine builder, It returns a `deferred` object. So we communicated between 2 co-routines.
+* This is very limited Because we call an `async` block and wait for it to return a piece of data. It's just a `1-to-1` mechanism.
+* Channels are a more generalized way of communication where we can not only do `1-to-1`, `1-to-n`, `n-to-1`, and `n-to-n` communication patterns.
+
+
 
 ## `How data are sent and received`
 * Elements in the channel are processed in the same order as they arrive in.
