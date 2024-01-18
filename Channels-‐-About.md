@@ -35,3 +35,6 @@
 
 ## `Good use case to use Channels`
 * If there is a single subscriber and you want the events to be processed only once, the channels can be a good example
+* Consider a chat application
+  * Consider a chat application, Where we `send/receive` messages back and forth from user to server and from server back to user. We can use 2 different channels to perform this operation thus making your code more readable and maintainable by separating concerns.
+  * Channels help in explicit communication between 2 parts of the application without explicit callbacks and threading.
