@@ -5,6 +5,8 @@
 * Here basically there is one producer and multiple consumers.
 * Note in the output when the consumer is consuming an emission or if it's suspended, another consumer receives the emission.
 * Also you can observe all the consumers share the emissions meaning an emission received by one consumer is not received in another emission.
+* We call it `Fan-Out` approach
+<img width="709" alt="Screenshot 2024-01-18 at 3 19 58 PM" src="https://github.com/devrath/KotlinAlchemy/assets/1456191/ef52dc67-c1c7-4a05-87ad-c8c1944531f9">
 
 **output**
 ```kotlin
@@ -57,7 +59,10 @@ Consumer-3 <-> (1-n) : ----> 9
 ```
 
 # `N-1 --> Communicaton`
-
+* Here there are multiple producers and just one consumer. 
+* They use one channel for their mode of communication.
+* We call it `Fan-In` approach
+<img width="789" alt="Screenshot 2024-01-18 at 3 17 27 PM" src="https://github.com/devrath/KotlinAlchemy/assets/1456191/72bbc275-c8f4-44bb-879d-65b9827bf884">
 
 **Output**
 ```kotlin
