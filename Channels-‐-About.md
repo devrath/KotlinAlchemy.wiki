@@ -1,3 +1,5 @@
+<div align="center">
+
 | `𝙲𝙾𝙽𝚃𝙴𝙽𝚃𝚂` |
 | ---------- |
 | [`What are kotlin channels`]() |
@@ -6,6 +8,7 @@
 | [`Channels are hot`]() |
 | [`How data are sent and received`]() |
 
+</div>
 
 ## `What are kotlin channels`
 * Channels are used for asynchronous communication between the coroutines.
