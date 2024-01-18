@@ -17,6 +17,8 @@
 * We need to collect a flow in a co-routine, THe co-routine has a `job` reference that is used to handle the coroutine
 * When we cancel the job, THe flow associated with the subscriber is canceled 
 * As we already know if there are no subscribers the flow will not be in an active state.
+* **Important** to note that in channels when u cancel the Channel all the subscribers are cancelled but in flows, When you cancel a consumer the other consumers might not cancel and continue to execute.
+
 ```kotlin
  private val input = listOf(1,2,3,4,5,6,7,8,9).asFlow()
     private var jobIp : Job? = null
