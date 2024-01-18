@@ -4,7 +4,7 @@
 
 | `Contents` |
 | ---------- |
-| [`1-N --> Communicaton - Fan-Out approach`]() |
+| [`1-N --> Communicaton - Fan-Out approach`](https://github.com/devrath/KotlinAlchemy/wiki/End-to-end-communication-types-in-channels#1-n----communicaton) |
 | [`N-1 --> Communicaton - Fan-In approach`]() |
 | [`N-N --> Communication - Load balancers`) |
 
@@ -116,3 +116,5 @@ Consumer <-> (N-1) : ----> FromProducer-1 2
         }
     }
 ```
+
+# `N-N --> Communication - Load balancers`
