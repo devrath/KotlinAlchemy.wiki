@@ -2,11 +2,11 @@
 
 | `𝙲𝙾𝙽𝚃𝙴𝙽𝚃𝚂` |
 | ---------- |
-| [`What are kotlin channels`]() |
-| [`Why channels?`]() |
-| [`How data are sent and received`]() |
-| [`Channels are hot`]() |
-| [`How data are sent and received`]() |
+| [`What are kotlin channels`](https://github.com/devrath/KotlinAlchemy/wiki/Channels-%E2%80%90-About#what-are-kotlin-channels) |
+| [`Why channels?`](https://github.com/devrath/KotlinAlchemy/wiki/Channels-%E2%80%90-About#why-channels) |
+| [`How data are sent and received`](https://github.com/devrath/KotlinAlchemy/wiki/Channels-%E2%80%90-About#how-data-are-sent-and-received) |
+| [`Channels are hot`](https://github.com/devrath/KotlinAlchemy/wiki/Channels-%E2%80%90-About#channels-are-hot-) |
+| [`Good use case to use Channels`](https://github.com/devrath/KotlinAlchemy/wiki/Channels-%E2%80%90-About#good-use-case-to-use-channels) |
 
 </div>
 
