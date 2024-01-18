@@ -118,3 +118,4 @@ Consumer <-> (N-1) : ----> FromProducer-1 2
 ```
 
 # `N-N --> Communication - Load balancers`
+<img width="882" alt="Screenshot 2024-01-18 at 3 26 12 PM" src="https://github.com/devrath/KotlinAlchemy/assets/1456191/1825e9fd-fa1d-4b12-9a70-4c43300cf958">
