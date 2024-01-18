@@ -6,7 +6,7 @@
 | ---------- |
 | [`1-N --> Communicaton - Fan-Out approach`](https://github.com/devrath/KotlinAlchemy/wiki/End-to-end-communication-types-in-channels#1-n----communicaton) |
 | [`N-1 --> Communicaton - Fan-In approach`]() |
-| [`N-N --> Communication - Load balancers`) |
+| [`N-N --> Communication - Load balancers`](https://github.com/devrath/KotlinAlchemy/wiki/End-to-end-communication-types-in-channels#n-n----communication---load-balancers) |
 
 </div>
 
