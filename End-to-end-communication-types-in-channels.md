@@ -1,5 +1,15 @@
 ![1_ZOk_FRAP6q93CZrMQRnKvQ](https://github.com/devrath/KotlinAlchemy/assets/1456191/1ac2f977-3b9e-4059-9a9f-b5aea71922ba)
 
+<div align="center">
+
+| `Contents` |
+| ---------- |
+| [`1-N --> Communicaton - Fan-Out approach`]() |
+| [`N-1 --> Communicaton - Fan-In approach`]() |
+| [`N-N --> Communication - Load balancers`) |
+
+</div>
+
 
 # `1-N --> Communicaton`
 * Here basically there is one producer and multiple consumers.
