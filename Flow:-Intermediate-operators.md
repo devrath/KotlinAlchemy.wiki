@@ -8,6 +8,8 @@
 | [`Difference between Filter and Take`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Flow:-Intermediate-operators#difference-between-filter-and-take) |
 | [`Drop`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Flow:-Intermediate-operators#drop) |
 | [`Transform`](https://github.com/devrath/KotlinAlchemy/wiki/Flow:-Intermediate-operators#transform) |
+| [`Debounce`]() |
+
 
 </div>
 
@@ -200,4 +202,19 @@ fun transformOperator() {
             }
         }
 }
+```
+
+# `Debounce`
+#### `Observation`
+* 
+     
+
+#### `Output`
+```kotlin
+
+```
+
+#### `Code`
+```kotlin
+
 ```
