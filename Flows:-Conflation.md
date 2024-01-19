@@ -2,6 +2,9 @@
 * We use the conflation when it is not necessary for all the emissions from the flow to be collected.
 * It gets the most recent elements and ignores the other elements.
 
+**Observation**
+* Note `0` and `4` are printed `0` was first and `4` was the latest, no other elements since we used `take-operator`
+
 **code**
 ```kotlin
    private val conflatingDemoFlow = flow {
@@ -24,9 +27,6 @@
         println("Time Taken:-> $time")
     }
 ```
-
-**Observation**
-* Note `0` and `4` is printed `0` was first and `4` was latest, no other elements since we used `take-operator`
 
 **output**
 ```kotlin
