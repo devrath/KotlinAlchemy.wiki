@@ -206,15 +206,7 @@ fun transformOperator() {
 
 # `Debounce`
 #### `Observation`
-* 
-     
-
-#### `Output`
-```kotlin
-
-```
-
-#### `Code`
-```kotlin
-
-```
+* Using this operator we can discard the emissions in a certain period frame.
+* Some emissions will be lost from this time frame
+* This is helpful to drop some duplicate emissions from the period frame.
+* One example is when the mouse is moving and a lot of emissions might be sent from the position coordinates of the mouse, and we might be interested in certain coordinates in it.
