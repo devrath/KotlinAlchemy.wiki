@@ -170,3 +170,33 @@ Received value: -->3
 Received value: -->4
 Received value: -->5
 ```
+
+# `Transform`
+#### `Observation`
+* We can transform the data apply some predicate conditions and emit the new value,
+* We can also emit multiple emissions
+* This is basically applying a collection of operators together and emitting the emission downstream
+     
+
+#### `Output`
+```kotlin
+Received value: -->2
+Received value: -->4
+```
+
+#### `Code`
+```kotlin
+fun transformOperator() {
+        val scope = CoroutineScope(EmptyCoroutineContext)
+        scope.launch {
+            flowOfIntegers.transform {
+                if((it%2)==0){
+                    // Elements that are divisible by 2
+                    emit(it)
+                }
+            }.collect{
+                println("Received value: -->$it")
+            }
+        }
+}
+```
