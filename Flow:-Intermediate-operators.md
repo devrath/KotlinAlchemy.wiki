@@ -9,7 +9,7 @@
 | [`Drop`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Flow:-Intermediate-operators#drop) |
 
 </div>
-
+* **`These intermediate operators are also called transform operators`**
 * **`These operators are executed for every emission of the flow`**
 * **`It returns a new and transformed flow`**
 
