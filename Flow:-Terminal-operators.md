@@ -8,7 +8,6 @@
 | [`ToList And ToSet`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Flow:-Terminal-operators#tolist-and-toset) |
 | [`LaunchIn`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Flow:-Terminal-operators#launchin) |
 | [`Differences between Launch and LaunchIn`](https://github.com/devrath/DroidAndroidKotlinWiki/wiki/Flow:-Terminal-operators#differences-between-launch-and-launchin) |
-| [`Transform`](https://github.com/devrath/KotlinAlchemy/wiki/Flow:-Terminal-operators#transform) |
 
 </div>
 
@@ -243,35 +242,5 @@ fun launchIn() {
                 .launchIn(scope)
         }
 
-}
-```
-
-# `Transform`
-#### `Observation`
-* We can transform the data apply some predicate conditions and emit the new value,
-* We can also emit multiple emissions
-* This is basically applying a collection of operators together and emitting the emission downstream
-     
-
-#### `Output`
-```kotlin
-Received value: -->2
-Received value: -->4
-```
-
-#### `Code`
-```kotlin
-fun transformOperator() {
-        val scope = CoroutineScope(EmptyCoroutineContext)
-        scope.launch {
-            flowOfIntegers.transform {
-                if((it%2)==0){
-                    // Elements that are divisible by 2
-                    emit(it)
-                }
-            }.collect{
-                println("Received value: -->$it")
-            }
-        }
 }
 ```
