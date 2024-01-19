@@ -3,10 +3,11 @@
 * Immediately another emission is sent
 * So now the first emission is canceled in between and the new emission is received and starts processing 
 
-**Observation**
+#### Observation
+
 Note in the output 3 emissions have taken place, those 3 emissions are in process but only the latest which is the last one is completely processed
 
-**Output**
+#### Output
 ```kotlin
 Emission -> 0
 Emission -> 1
@@ -17,7 +18,7 @@ Processing emission -> 2
 Processed emission -> 2
 ```
 
-**Code**
+#### Code
 ```kotlin
     private val collectLatestDemoFlow = flow {
         // Make 10 emissions in iteration
