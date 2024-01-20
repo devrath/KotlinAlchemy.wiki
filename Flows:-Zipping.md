@@ -1,5 +1,6 @@
 ## `Where ZIP operator can be useful`
-It is useful when you can combine 2 flows of emissions into one emission just like a zip sales the two paths to one
+* It is useful when you can combine 2 flows of emissions into one emission just like a zip sales the two paths to one
+* ZIP collect triggers when both values change
 
 #### `Output`
 ```kotlin
