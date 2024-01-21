@@ -8,3 +8,5 @@
 * Shared flow emits a `current state` and `new state` to the subscribers.
 * `Shared-flow` never completes and remains active. Even though all the subscribers go away, The `Shared Flow` remains active.
 
+# `State Flow`
+* State Flow is a version of Shared Flow
