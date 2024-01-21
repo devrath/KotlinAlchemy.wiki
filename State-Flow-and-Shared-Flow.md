@@ -9,4 +9,12 @@
 * `Shared-flow` never completes and remains active. Even though all the subscribers go away, The `Shared Flow` remains active.
 
 # `State Flow`
-* State Flow is a version of Shared Flow
+* State Flow is a version of Shared Flow.
+* It has a single immutable value. 
+* It emits current and new states to the subscribers.
+* It never completes
+* It has a value property and we can retrieve the current value by using that value property.
+
+# `State Flow is similar to LiveData`
+* It acts as a data holder and observable
+* `LiveData` is bound to the UI and the Android but the `StateFlow` is `platform independent`.
