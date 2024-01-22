@@ -1,3 +1,15 @@
+<div align="center">
+
+| `Contents` |
+| ---------- |
+| [What is coroutine]() |
+| [How co-routine works]() |
+| [Why do we need the coroutine scope]() |
+| [What is meant by launching a coroutine]() |
+| [Why the coroutine scope was created]() |
+
+</div>
+
 # `What is coroutine`
 * Co-routines allow functions to `yield` control, Meaning functions can co-operate
 * Co-routines can be suspended and re-run from that point at a later stage. The Important thing to observe here is that we will not rely on threading to achieve this.
@@ -10,7 +22,7 @@
 * In a program we call also as `main function` -> This main function is the entry part of your program and **`part of the main routine`**
 * Now the program gets bigger and bigger and so does the number of functions and number of calls to other functions.
 * Now say you call another function from the **`main-routine`** we call it as `sub-routine`. So a `sub routine` is just another routine nested in a routine
-* The android os stack all these routines in a `stack`,  A construct that keeps track of what’s currently running and how the current routine has been called. when the subroutine is finished, that routine is popped off the stack and the control is passed back to the routine that is called that stack -> finally if the stack is empty and there are no more routines the program finishes 
+* The Android OS stack all these routines in a `stack`,  A construct that keeps track of what’s currently running and how the current routine has been called. when the subroutine is finished, that routine is popped off the stack and the control is passed back to the routine that is called that stack -> finally if the stack is empty and there are no more routines the program finishes 
 * A subroutine is a blocking call and a coroutine is a non-blocking call. so a nonblocking call saying coroutine can run in parallel 
 
 ```kotlin
@@ -59,5 +71,5 @@ public fun CoroutineScope.launch(
 
 # `Why the coroutine scope was created`
 * Actually in earlier versions of coroutine API's, There were problems like, Say the main coroutine finishes the child coroutines might not have finished, and used to create a lot of problems in handling them.
-* So the coroutine APIs was improved to have the context of the previous lifecycle of a parent using coroutine context.
+* So the coroutine APIs were improved to have the context of the previous lifecycle of a parent using coroutine context.
 
