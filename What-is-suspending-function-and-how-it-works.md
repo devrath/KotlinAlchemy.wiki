@@ -5,6 +5,7 @@
 # Suspending function is simpler terms
 * `Suspending functions` offer a promise that the function will not be blocking the calling thread(main-thread)
 * `Suspending functions` **might be** or  **might not be** blocking - So remember just calling a suspend function does not mean that it's always long-running.
+* `Suspend functions can only be called from another suspend function or a coroutine-builder
 
 # Suspending and non-suspending functions
 * We understand that coroutines rely on the concept of `suspending code` and `suspending functions`.
