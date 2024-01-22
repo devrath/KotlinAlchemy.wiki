@@ -2,6 +2,10 @@
   <img width=600 height=400 src="https://github.com/devrath/DroidCoroutinesUsecases/blob/main/documentation/images/suspending_functions.png">
 </p>
 
+# Suspending function is simpler terms
+* `Suspending functions` offer a promise that the function will not be blocking
+* `Suspending functions` **might be** or  **might not be** blocking - So remember just calling a suspend function does not mean that it's always long-running.
+
 # Suspending and non-suspending functions
 * We understand that coroutines rely on the concept of `suspending code` and `suspending functions`.
 * `Suspending Code` -> This unlike the regular code, the system has the ability to pause its execution and continue it later on.
