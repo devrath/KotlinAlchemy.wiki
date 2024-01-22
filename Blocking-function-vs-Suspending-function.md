@@ -6,8 +6,11 @@
 # `Suspending Function`
 * Suspending functions are those, whose execution will not block the execution of the main function.
 * Other tasks can be executed until the blocking function is complete.
-* The Suspending function will not block the thread on which it is executing.
+* The Suspending function will not block the thread it executes.
 * _**NOTE:**_ A suspending function can only be called from a co-routine 
+#### `If the suspending function can only be called from another suspending function, How can the first suspending be called? 🤔`
+* We need to use the co-routine builder for this 
+
 
 <div align="center"><h2>Summary</h2></div>
 
