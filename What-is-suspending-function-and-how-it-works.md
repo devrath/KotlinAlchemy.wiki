@@ -5,7 +5,7 @@
 # `Suspending function is simpler terms`
 * `Suspending functions` offer a promise that the function will not be blocking the calling thread(main-thread)
 * `Suspending functions` **might be** or  **might not be** blocking - So remember just calling a suspend function does not mean that it's always long-running.
-* `Suspend functions can only be called from another suspend function or a coroutine-builder
+* `Suspend functions` can only be called from another suspend function or a coroutine-builder
 
 # `What is delay()`
 * It is also a suspending function that suspends the execution for the time duration passed into it.
