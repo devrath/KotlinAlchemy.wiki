@@ -7,7 +7,7 @@
 | [Why do we need the coroutine scope](https://github.com/devrath/KotlinAlchemy/wiki/What-is-Coroutine-and-How-it-works#why-do-we-need-the-coroutine-scope) |
 | [What is meant by launching a coroutine](https://github.com/devrath/KotlinAlchemy/wiki/What-is-Coroutine-and-How-it-works#what-is-meant-by-launching-a-coroutine) |
 | [Why the coroutine scope was created](https://github.com/devrath/KotlinAlchemy/wiki/What-is-Coroutine-and-How-it-works#why-the-coroutine-scope-was-created) |
-| [Different co-routine builders]() |
+| [Different co-routine builders](https://github.com/devrath/KotlinAlchemy/wiki/What-is-Coroutine-and-How-it-works#different-co-routine-builders) |
 
 </div>
 
@@ -75,4 +75,45 @@ public fun CoroutineScope.launch(
 * So the coroutine APIs were improved to have the context of the previous lifecycle of a parent using coroutine context.
 
 # `Different co-routine builders`
+There are several coroutine builders provided by the Kotlin Coroutine library that you can use in Android development. Here are some of the most commonly used coroutine builders:
+* `launch`
+* `async`
+* `runBlocking`
+* `withContext`
 
+1. **launch:**
+   - Used for starting a new coroutine without returning any result.
+
+   ```kotlin
+   CoroutineScope(Dispatchers.Main).launch {
+       // Coroutine code
+   }
+   ```
+
+2. **async:**
+   - Used for starting a coroutine that computes a result. It returns a `Deferred` object that can be used to obtain the result.
+
+   ```kotlin
+   val deferredResult: Deferred<ResultType> = CoroutineScope(Dispatchers.IO).async {
+       // Coroutine code with a result
+       return@async result
+   }
+   ```
+
+3. **runBlocking:**
+   - Used to start a coroutine from a non-suspending context. It blocks the current thread until the coroutine inside it completes.
+
+   ```kotlin
+   runBlocking {
+       // Coroutine code
+   }
+   ```
+
+4. **withContext:**
+   - Used for changing the coroutine context during its execution. It is often used to switch between different dispatchers.
+
+   ```kotlin
+   withContext(Dispatchers.IO) {
+       // Coroutine code in a different dispatcher
+   }
+   ```
