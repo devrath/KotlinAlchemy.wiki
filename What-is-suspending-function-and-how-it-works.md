@@ -3,12 +3,12 @@
 </p>
 
 # Suspending function is simpler terms
-* `Suspending functions` offer a promise that the function will not be blocking
+* `Suspending functions` offer a promise that the function will not be blocking the calling thread(main-thread)
 * `Suspending functions` **might be** or  **might not be** blocking - So remember just calling a suspend function does not mean that it's always long-running.
 
 # Suspending and non-suspending functions
 * We understand that coroutines rely on the concept of `suspending code` and `suspending functions`.
-* `Suspending Code` -> This unlike the regular code, the system has the ability to pause its execution and continue it later on.
+* `Suspending Code` -> This unlike the regular code, the system can pause its execution and continue it later on.
 * System differentiates between `suspend function` and `regular function` based on the `suspend keyword`.
 * Calling a regular function from a to `suspend function` is that unlike the `regular function`, the `suspend function` had to be wrapped in a `launch block` because that is how the coroutines API are built.
 * Unlike the threads where we call `thread.sleep()` to delay the execution, in the coroutines we call `delay()`. 
