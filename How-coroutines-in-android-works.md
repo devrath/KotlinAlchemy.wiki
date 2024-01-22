@@ -1,6 +1,10 @@
-<p align="center">
-  <img src="https://github.com/devrath/DroidCoroutinesUsecases/blob/main/documentation/images/coroutines_android.png">
-</p>
+# `What is coroutine`
+* Co-routines allow functions to `yield` control, Meaning functions can co-operate
+* Co-routines can be suspended and re-run from that point at a later stage. The Important thing to observe here is that we will not rely on threading to achieve this.
+* Co-routines provide the context in suspend functions that can be run. When the suspend function is run, We need some extra information and that extra information is provided by the co-routine.  
+* The context is created when we create a coroutine builder.
+
+# `How co-routine works`
 
 * Every time you launch the process -> In our scenario launching the application. Android OS creates something called **`main routine`**
 * In a program we call also as `main function` -> This main function is the entry part of your program and **`part of the main routine`**
@@ -24,11 +28,11 @@ fun main() {
 * But using a co-routine still we are able to run easily
 * This is because coroutines manage the existing threads instead of creating a new one 
 
-### Why do we need the coroutine scope
+# `Why do we need the coroutine scope`
 * We need the `coroutine scope` to launch coroutines because the coroutines are just background mechanisms that don't care about the life cycle of the starting point
-* Now suppose we close the application before coroutine completes without scope we will not have to control of the coroutines that we launch in the background.
+* Now suppose we close the application before the coroutine completes without scope we will not have to control of the coroutines that we launch in the background.
 
-### What is meant by launching a coroutine
+# `What is meant by launching a coroutine`
 * We need a coroutine builder to launch a coroutine.
 * The coroutine library has several coroutine builders that are used to launch a coroutine.
 
@@ -43,17 +47,17 @@ public fun CoroutineScope.launch(
 ![0_zfczumO5AsG80pyj](https://github.com/devrath/KotlinAlchemy/assets/1456191/1eb641c5-b711-4455-ac56-537397626ca2)
 
 
-* First two parameters are optional.
+* The first two parameters are optional.
 * The third one needs a suspend function which is compulsory.
   * **`CoroutineContext`**-> It is the contextual dataset information about the current coroutine, This can contain information like `job` and `dispatcher`, since noting is specified we mention `EmptyCoroutineContext`. So whatever the context the coroutine specifies the current coroutine uses it.
-  * **`CoroutineStart`**-> It is the mode in which coroutine starts
+  * **`CoroutineStart`**-> It is the mode in which the coroutine starts
      * `DEFAULT` -> It schedules the coroutine for the execution based on the context it is passed. 
      * `LAZY` -> Starts the coroutine lazily. 
      * `ATOMIC` -> It is the same as default but it cannot be canceled before it starts.
      * `UNDISPATCHED` -> Runs the coroutine until the first suspension point.
-  * **`suspend CoroutineScope.()`**-> It is a lamda where we need to pass the code that we want to execute and it's suspended because we can nest multiple coroutines in as children.
+  * ** `suspend CoroutineScope.()`**-> It is a lambda where we need to pass the code that we want to execute and it's suspended because we can nest multiple coroutines in as children.
 
-### Why the coroutine scope was created
-* Actually in earlier versions of coroutine API's, There were problems like, Say the main coroutine finishes the child coroutines might not have finished and used to create a lot of problem in handling them.
-* So the coroutine API's was improved to have the context of the previous lifecycle of a parent using coroutine context.
+# `Why the coroutine scope was created`
+* Actually in earlier versions of coroutine API's, There were problems like, Say the main coroutine finishes the child coroutines might not have finished, and used to create a lot of problems in handling them.
+* So the coroutine APIs was improved to have the context of the previous lifecycle of a parent using coroutine context.
 
