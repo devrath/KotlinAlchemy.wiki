@@ -74,6 +74,13 @@ public fun CoroutineScope.launch(
 * Actually in earlier versions of coroutine API's, There were problems like, Say the main coroutine finishes the child coroutines might not have finished, and used to create a lot of problems in handling them.
 * So the coroutine APIs were improved to have the context of the previous lifecycle of a parent using coroutine context.
 
+
+# `What is co-routine builder`
+![1b28e3fcf85cc79b1c23f434479b86c3-ht](https://github.com/devrath/KotlinAlchemy/assets/1456191/b2b89a6b-3c96-4f22-99be-c696a5be46ae)
+* The `co-routine builder` is like a `bridge` between `suspending` and `non-suspending` functions.
+* Co-routine builder can run suspending functions.
+* Co-routine build can run normal functions.
+
 # `Different co-routine builders`
 There are several coroutine builders provided by the Kotlin Coroutine library that you can use in Android development. Here are some of the most commonly used coroutine builders:
 * `launch`
