@@ -7,6 +7,7 @@
 | [Why do we need the coroutine scope](https://github.com/devrath/KotlinAlchemy/wiki/What-is-Coroutine-and-How-it-works#why-do-we-need-the-coroutine-scope) |
 | [What is meant by launching a coroutine](https://github.com/devrath/KotlinAlchemy/wiki/What-is-Coroutine-and-How-it-works#what-is-meant-by-launching-a-coroutine) |
 | [Why the coroutine scope was created](https://github.com/devrath/KotlinAlchemy/wiki/What-is-Coroutine-and-How-it-works#why-the-coroutine-scope-was-created) |
+| [What are co-routine builders](https://github.com/devrath/KotlinAlchemy/wiki/What-is-Coroutine-and-How-it-works#what-is-co-routine-builder) |
 | [Different co-routine builders](https://github.com/devrath/KotlinAlchemy/wiki/What-is-Coroutine-and-How-it-works#different-co-routine-builders) |
 
 </div>
