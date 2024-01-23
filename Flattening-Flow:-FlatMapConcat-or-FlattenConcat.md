@@ -1,8 +1,11 @@
 ## `When to use flattenConcat`
 _**When there is a flow of flows and we want the value from the inner flow, We can use the `flattenConcat` operator**_
 
+## `What is FlatMapConcat`
 Also the `flatMapConcat` is a combination of `map + flattenConcat`
 
+## `Thread on which it is used`
+Observe it uses a same co-routine to run synchronously one after another
 ----
 
 #### `Without flattening`
