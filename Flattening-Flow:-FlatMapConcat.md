@@ -1,0 +1,116 @@
+
+
+
+
+#### `Without flattening`
+**Output**
+```kotlin
+kotlinx.coroutines.flow.SafeFlow@2836a3c
+kotlinx.coroutines.flow.SafeFlow@2bab3c5
+kotlinx.coroutines.flow.SafeFlow@ba2c11a
+kotlinx.coroutines.flow.SafeFlow@f3e544b
+kotlinx.coroutines.flow.SafeFlow@83aee28
+```
+**Code**
+```kotlin
+class FlattenFlowsDemoVm @Inject constructor(
+    @ApplicationContext private val context: Context,
+) : ViewModel() {
+
+    private val rootScope = CoroutineScope(context = Dispatchers.IO)
+
+    /**
+     * Flow of integers
+     */
+    fun generateIntegers() = flow {
+        repeat(100){
+            delay(1000)
+            emit(it)
+        }
+    }
+
+
+    /**
+     * Generate a flow of strings
+     */
+    fun generateFlowOfStrings(value : Int) = flow {
+        val content = "Current string no -->$value"
+        println("<Emitted> -->$value")
+        emit(content)
+    }
+
+
+    fun flatMapConcatDemo() = rootScope.launch(CoroutineName("FlatMapConcatDemo")){
+
+       val result : Flow<Flow<String>> = generateIntegers()
+           .take(5)
+           .map {
+               generateFlowOfStrings(it)
+           }
+
+        result.collect{
+            println(it)
+        }
+    }
+    
+}
+```
+
+#### `With flattening`
+**Output**
+```kotlin
+<Emitted> -->0
+Current string no -->0
+<Emitted> -->1
+Current string no -->1
+<Emitted> -->2
+Current string no -->2
+<Emitted> -->3
+Current string no -->3
+<Emitted> -->4
+Current string no -->4
+```
+**Code**
+```kotlin
+class FlattenFlowsDemoVm @Inject constructor(
+    @ApplicationContext private val context: Context,
+) : ViewModel() {
+
+    private val rootScope = CoroutineScope(context = Dispatchers.IO)
+
+    /**
+     * Flow of integers
+     */
+    fun generateIntegers() = flow {
+        repeat(100){
+            delay(1000)
+            emit(it)
+        }
+    }
+
+
+    /**
+     * Generate a flow of strings
+     */
+    fun generateFlowOfStrings(value : Int) = flow {
+        val content = "Current string no -->$value"
+        println("<Emitted> -->$value")
+        emit(content)
+    }
+
+
+    fun flattenConcat() = rootScope.launch(CoroutineName("FlatMapConcatDemo")){
+
+       val result : Flow<Flow<String>> = generateIntegers()
+           .take(5)
+           .map {
+               generateFlowOfStrings(it)
+           }
+
+        result.flattenConcat().collect{
+            println(it)
+        }
+    }
+
+}
+```
