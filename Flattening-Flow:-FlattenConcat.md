@@ -63,15 +63,15 @@ class FlattenFlowsDemoVm @Inject constructor(
 **Output**
 ```kotlin
 <Emitted> -->0
-Current string no -->0
+Current string no -->0 at the threadDefaultDispatcher-worker-1
 <Emitted> -->1
-Current string no -->1
+Current string no -->1 at the threadDefaultDispatcher-worker-1
 <Emitted> -->2
-Current string no -->2
+Current string no -->2 at the threadDefaultDispatcher-worker-1
 <Emitted> -->3
-Current string no -->3
+Current string no -->3 at the threadDefaultDispatcher-worker-1
 <Emitted> -->4
-Current string no -->4
+Current string no -->4 at the threadDefaultDispatcher-worker-1
 ```
 **Code**
 ```kotlin
@@ -96,15 +96,16 @@ class FlattenFlowsDemoVm @Inject constructor(
      * Generate a flow of strings
      */
     fun generateFlowOfStrings(value : Int) = flow {
-        val content = "Current string no -->$value"
+        val content = "Current string no -->$value at the thread${Thread.currentThread().name}"
         println("<Emitted> -->$value")
         emit(content)
     }
 
 
-    fun flattenConcat() = rootScope.launch(CoroutineName("FlatMapConcatDemo")){
+    fun flatMapConcat() = rootScope.launch(CoroutineName("FlatMapConcatDemo")){
 
-       val result : Flow<Flow<String>> = generateIntegers()
+       // Way-1
+       /* val result : Flow<Flow<String>> = generateIntegers()
            .take(5)
            .map {
                generateFlowOfStrings(it)
@@ -112,7 +113,18 @@ class FlattenFlowsDemoVm @Inject constructor(
 
         result.flattenConcat().collect{
             println(it)
-        }
+        }*/
+
+
+        //Way-2
+        generateIntegers()
+            .take(5)
+            .flatMapConcat {
+                generateFlowOfStrings(it)
+            }.collect{
+                println(it)
+            }
+
     }
 
 }
