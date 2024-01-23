@@ -1,6 +1,7 @@
+## `When to use flattenConcat`
+_**When there is a flow of flows and we want the value from the inner flow, We can use the `flattenConcat` operator**_
 
-
-
+----
 
 #### `Without flattening`
 **Output**
