@@ -5,6 +5,22 @@
 If you want to Inherit a class, You need to mark it as `open` indicating that it can be inherited explicitly
 ### `3`. `Will have a primary constructor`
 This primary constructor is used to create an instance
+``kotlin
+fun primaryConstructorDemo() {
+        val science = Science()
+        val history = History()
+        // val maths = Maths() // Cannot access '<init>': it is private in 'Maths'
+    }
+    
+    // Class with default constructor(way 1)
+    class Science()
+    // Class with default constructor(way 2)
+    class History constructor()
+    // Class with private constructor
+    class Maths private constructor()
+    // Class with protected constructor constructor
+    class Computers protected constructor()
+```
 ### `4`. `Might have secondary constructors`
 ### `5`. No need to use the `new` keyword to create an object of the class like we do in Java
 ### `6`. `Classes can be abstract like in other languages`
