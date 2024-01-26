@@ -1,6 +1,10 @@
-# `Summary`
-* Helps reduce boilerplate code 
-* Data classes are concise and designed for cases where the primary purpose is to hold and represent data.
+# `Choosing b/w Data & Normal Classes`
+
+- **Use Data Classes:** When you have a class primarily meant to hold data, and you want to benefit from the automatically generated methods. Data classes are particularly useful for model classes, DTOs (Data Transfer Objects), and similar scenarios.
+
+- **Use Normal Classes:** When you need more control over the behavior of your class or when you require mutable properties.
+
+_**In Android development, both data classes and normal classes have their places, and the choice depends on the specific requirements of your application.**_
 
 # `Key differences b/w normal & data class`
 
