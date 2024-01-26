@@ -2,17 +2,17 @@
 * Helps reduce boilerplate code 
 * Data classes are concise and designed for cases where the primary purpose is to hold and represent data.
 
-# `Key differences between a normal class and a data class`
+# `Key differences b/w normal class & data class`
 
 <div align="center">
 
 | `Differences` |
 | ------------ |
-| [Default Methods]() |
-| [Comparing two instances]() |
-| [Component Functions]() |
-| [Copy Method]() |
-| [No-arg Constructor]() |
+| [Default Methods](https://github.com/devrath/KotlinAlchemy/wiki/Kotlin:-Class-vs-DataClass#default-methods) |
+| [Comparing two instances](https://github.com/devrath/KotlinAlchemy/wiki/Kotlin:-Class-vs-DataClass#comparing-two-instances) |
+| [Component Functions](https://github.com/devrath/KotlinAlchemy/wiki/Kotlin:-Class-vs-DataClass#component-functions) |
+| [Copy Method](https://github.com/devrath/KotlinAlchemy/wiki/Kotlin:-Class-vs-DataClass#copy-method) |
+| [No-arg Constructor](https://github.com/devrath/KotlinAlchemy/wiki/Kotlin:-Class-vs-DataClass#no-arg-constructor) |
 
 </div>
 
