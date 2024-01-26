@@ -1,44 +1,134 @@
-In Kotlin, a data class is a special class that is specifically designed to hold data. It automatically generates several standard methods such as `toString()`, `equals()`, `hashCode()`, and `copy()`. This makes data classes concise and helps reduce boilerplate code when you need a class primarily for storing and representing data.
+# `Summary`
+* Helps reduce boilerplate code 
+* Data classes are concise and designed for cases where the primary purpose is to hold and represent data.
 
-Here are some key differences between a normal class and a data class in Kotlin:
+# `Key differences between a normal class and a data class`
 
-1. **Default Methods**: Data classes automatically generate some commonly used methods (mentioned above) for you, whereas in a normal class, you would need to manually implement these methods.
+<div align="center">
 
-   ```kotlin
+| `Differences` |
+| ------------ |
+| [Default Methods]() |
+| [Comparing two instances]() |
+| [Component Functions]() |
+| [Copy Method]() |
+| [No-arg Constructor]() |
+
+</div>
+
+
+
+
+## **`Default Methods`**
+#### `Data classes`: 
+They automatically generate some commonly used methods like `toString()`, `equals()`, `hashCode()`, and `copy()` for you, whereas in a normal class, you would need to manually implement these methods.
+
+#### `Normal classes`: 
+You would need to implement these methods manually.
+
+## **`Comparing two instances`**
+#### `Data classes`: 
+Comparing two instances based on the data it holds is simple
+
+```kotlin
    data class Person(val name: String, val age: Int)
 
    val person1 = Person("John", 25)
    val person2 = Person("John", 25)
 
    println(person1 == person2) // true (equals() is automatically generated)
-   ```
+```
 
-2. **Component Functions**: Data classes automatically provide component functions for properties, which can be useful in certain scenarios, like destructuring declarations.
+#### `Normal classes`: 
+Here we need to implement our own custom `comparator` or using `equals` to achieve the same
 
-   ```kotlin
+**Using equals**
+```kotlin
+class PersonNormalClass(var name: String, var age: Int) {
+    // Override the equals method for custom comparison
+    override fun equals(other: Any?): Boolean {
+        if (this === other) return true
+        if (other == null || javaClass != other.javaClass) return false
+
+        // Check for equality based on name and age
+        val otherPerson = other as PersonNormalClass
+        return name == otherPerson.name && age == otherPerson.age
+    }
+
+    // Override the hashCode method to be consistent with the equals method
+    override fun hashCode(): Int {
+        var result = name.hashCode()
+        result = 31 * result + age
+        return result
+    }
+}
+
+fun main() {
+    // Create two instances of PersonNormalClass
+    val person1 = PersonNormalClass("John", 25)
+    val person2 = PersonNormalClass("John", 25)
+
+    // Compare instances using equals method
+    val areEqual = person1 == person2
+    println("Are the instances equal: $areEqual")
+}
+
+```
+
+**Using comparator**
+```kotlin
+import java.util.Comparator
+
+class PersonComparator : Comparator<PersonNormalClass> {
+    override fun compare(person1: PersonNormalClass, person2: PersonNormalClass): Int {
+        // Compare based on name and then age
+        val nameComparison = person1.name.compareTo(person2.name)
+        if (nameComparison != 0) {
+            return nameComparison
+        }
+        return Integer.compare(person1.age, person2.age)
+    }
+}
+
+fun main() {
+    // Create two instances of PersonNormalClass
+    val person1 = PersonNormalClass("John", 25)
+    val person2 = PersonNormalClass("John", 25)
+
+    // Use the Comparator to compare instances
+    val comparator = PersonComparator()
+    val comparisonResult = comparator.compare(person1, person2)
+
+    // Print the result of the comparison
+    println("Comparison result: $comparisonResult")
+}
+```
+
+## **Component Functions**
+#### `Data classes`: 
+Automatically provide component functions for properties, which can be useful in certain scenarios, like destructuring declarations.
+```kotlin
    val (name, age) = person1 // Destructuring declaration using component functions
-   ```
+```
+#### `Normal classes`: 
+There is no such feature using normal class
 
-3. **Copy Method**: Data classes provide a `copy` method, which allows you to create a copy of an instance with some properties changed.
-
-   ```kotlin
+## **Copy Method** 
+#### `Data classes`:  
+Provide a `copy` method, which allows you to create a copy of an instance with some properties changed.
+```kotlin
    val modifiedPerson = person1.copy(age = 30)
-   ```
+```
+#### `Normal classes`: 
+Such a feature is not there
 
-4. **Immutability by Default**: Data classes make properties immutable by default, making them suitable for representing immutable data.
 
-   ```kotlin
-   data class Point(val x: Int, val y: Int)
-   ```
+## **No-arg Constructor**
 
-   Here, `x` and `y` are automatically `val` (immutable).
-
-5. **Inherited Methods**: Data classes automatically inherit methods from the `Any` class (the root of the Kotlin type hierarchy), including `toString()` and `hashCode()`.
-
-6. **No-arg Constructor**: Data classes automatically generate a no-arg constructor if all the properties have default values.
-
-   ```kotlin
+#### `Data classes`:  
+Data classes automatically generate a no-arg constructor if all the properties have default values.
+```kotlin
    data class Student(val name: String = "", val age: Int = 0)
-   ```
-
-In summary, while a normal class requires manual implementation of commonly used methods, a data class in Kotlin provides them automatically. Data classes are concise and designed for cases where the primary purpose is to hold and represent data.
+```
+#### `Normal classes`: 
+This is not possible and you need to manually create it 
