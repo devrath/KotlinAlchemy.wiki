@@ -6,7 +6,7 @@ If you want to Inherit a class, You need to mark it as `open` indicating that it
 ### `3`. `Will have a primary constructor`
 This primary constructor is used to create an instance
 ```kotlin
-fun primaryConstructorDemo() {
+    fun primaryConstructorDemo() {
         val science = Science()
         val history = History()
         // val maths = Maths() // Cannot access '<init>': it is private in 'Maths'
