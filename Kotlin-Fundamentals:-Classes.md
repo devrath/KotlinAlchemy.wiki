@@ -21,12 +21,14 @@ fun primaryConstructorDemo() {
     // Class with protected constructor constructor
     class Computers protected constructor()
 ```
+
 ### `4`. `Might have secondary constructors`
 ### `5`. No need to use the `new` keyword to create an object of the class like we do in Java
 ### `6`. `Classes can be abstract like in other languages`
 ### `7`. `They may have properties and methods`
 ### `8`. `Properties of the class are private by default`
 We can mark it as `val` or `var` thus it becomes public
+
 ```kotlin
     class Person(name: String)
     class Student(val name: String)
