@@ -22,7 +22,17 @@ This primary constructor is used to create an instance
     class Computers protected constructor()
 ```
 
-### `4`. `Might have secondary constructors`
+### `4`. `Might have multiple constructors`
+When using a `secondary` or `ternary` constructor etc we should call the primary constructor if the primary constructor has variables.
+```kotlin
+    fun secondaryConstructorDemo(){
+        val mechanical = Mechanical(name = "CustomName", noOfPages = 10)
+    }
+
+    class Mechanical(val name:String){
+        constructor(name: String, noOfPages:Int) : this(name)
+    }
+```
 ### `5`. No need to use the `new` keyword to create an object of the class like we do in Java
 ### `6`. `Classes can be abstract like in other languages`
 ### `7`. `They may have properties and methods`
