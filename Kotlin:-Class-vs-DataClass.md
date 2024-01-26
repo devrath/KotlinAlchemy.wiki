@@ -2,7 +2,7 @@
 * Helps reduce boilerplate code 
 * Data classes are concise and designed for cases where the primary purpose is to hold and represent data.
 
-# `Key differences b/w normal class & data class`
+# `Key differences b/w normal & data class`
 
 <div align="center">
 
