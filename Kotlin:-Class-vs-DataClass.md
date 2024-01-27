@@ -1,3 +1,13 @@
+<div align="center">
+
+| `Differences` |
+| ------------ |
+| [Choosing b/w Data & Normal Classes]() |
+| [Key differences b/w normal & data class]() |
+| [In Data class - Shallow Copy vs Deep Copy]() |
+
+</div>
+
 # `Choosing b/w Data & Normal Classes`
 
 - **Use Data Classes:** When you have a class primarily meant to hold data, and you want to benefit from the automatically generated methods. Data classes are particularly useful for model classes, DTOs (Data Transfer Objects), and similar scenarios.
@@ -136,3 +146,6 @@ Data classes automatically generate a no-arg constructor if all the properties h
 ```
 #### `Normal classes`: 
 This is not possible and you need to manually create it 
+
+
+# `In Data class - Shallow Copy vs Deep Copy`
