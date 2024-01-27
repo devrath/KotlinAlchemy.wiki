@@ -156,3 +156,25 @@ This is not possible and you need to manually create it
 
 #### `Deep Copy`
 * The newly created object not only is a new reference but the nested levels of the objects will also be the new references.
+
+#### `What kotlin's copy() provides, Is it shallow or deep copy`
+* Kotlin's `copy()` provides the `shallow` `copy()`
+* If you need `deep` `copy()`, You need to implement it manually
+
+#### `Example of shallow copy() in kotlin`
+In this example, modifying `person1.address.street` would also affect `person2.address.street` because they refer to the same Address object. If you need a deep copy, you'd have to manually create a new Address object during the copy process.
+```kotlin
+data class Address(val street: String, val city: String)
+
+data class Person(val name: String, val age: Int, val address: Address)
+
+fun main() {
+    val address = Address("Main St", "Cityville")
+    val person1 = Person("Alice", 25, address)
+    val person2 = person1.copy()
+
+    // Both person1 and person2 will share the same Address object
+    println(person1)
+    println(person2)
+}
+``` 
