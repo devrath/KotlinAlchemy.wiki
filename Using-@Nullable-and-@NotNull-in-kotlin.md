@@ -24,8 +24,9 @@ _**Consider accessing in kotlin**_
 ```kotlin
 fun nullableNotNull() {
         val superHero = SuperHero()
-        val heroName : String = superHero.name
+        val heroName : String? = superHero.name
         println(heroName)
+        //superHero.setName(null)
 }
 ```
 _**Output**_
@@ -44,15 +45,20 @@ public class SuperHero {
         return name;
     }
 
-    public void setName(String name) {
+    public void setName(@NotNull String name) {
         this.name = name;
     }
 
 }
 ```
-It will give an error
+
+**Accessing a null will point to the error** 
 ```kotlin
 Type mismatch.
 Required: String
 Found: String?
+```
+**Setting the null value** 
+```kotlin
+Null can not be a value of a non-null type String
 ```
