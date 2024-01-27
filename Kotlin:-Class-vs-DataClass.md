@@ -2,9 +2,9 @@
 
 | `Differences` |
 | ------------ |
-| [Choosing b/w Data & Normal Classes]() |
-| [Key differences b/w normal & data class]() |
-| [In Data class - Shallow Copy vs Deep Copy]() |
+| [Choosing b/w Data & Normal Classes](https://github.com/devrath/KotlinAlchemy/wiki/Kotlin:-Class-vs-DataClass#choosing-bw-data--normal-classes) |
+| [Key differences b/w normal & data class](https://github.com/devrath/KotlinAlchemy/wiki/Kotlin:-Class-vs-DataClass#key-differences-bw-normal--data-class) |
+| [In Data class - Shallow Copy vs Deep Copy](https://github.com/devrath/KotlinAlchemy/wiki/Kotlin:-Class-vs-DataClass#in-data-class---shallow-copy-vs-deep-copy) |
 
 </div>
 
