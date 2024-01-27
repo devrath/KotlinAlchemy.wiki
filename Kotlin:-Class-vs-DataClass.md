@@ -149,3 +149,10 @@ This is not possible and you need to manually create it
 
 
 # `In Data class - Shallow Copy vs Deep Copy`
+
+#### `Shallow Copy`
+* It creates a new object, But it does not create new objects that are contained within the object.
+* When there are nested level objects, The newly created object will reference the old references for the nested levels
+
+#### `Deep Copy`
+* The newly created object not only is a new reference but the nested levels of the objects will also be the new references.
