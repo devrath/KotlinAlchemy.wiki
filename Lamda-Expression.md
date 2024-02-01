@@ -33,7 +33,7 @@ val lamda = { a:Int , b:Int -> a+b }
 ```kotlin
 val lamda : (Int,Int) -> Int = { a,b -> a+b }
 ```
-## `Types of lambda expressions`
+## `Types of lamda expressions`
 ```kotlin
     // 1- With Parameters and Return Value
     fun type1() {
