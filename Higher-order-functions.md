@@ -3,6 +3,20 @@
 * We can even store the higher-order function in a variable and a data structure.
 * They enable functional programming concepts and allow you to write more concise and expressive code.
 
+## `What are literals in kotlin`
+#### `What is kotlin literals`
+Kotlin literal means a constant value assigned to a variable
+```kotlin
+val x = 10 // Integer literal
+val y = 13.8 // Double literal
+val z = "Hello" // String literal
+#### `What is function literals`
+* When we assign a function to a variable, It becomes a function literal
+* There are 2 types of function literal
+  * Lamda Expression
+  * Anonymous Expression
+
+
 ## `Passing function as parameter`
 **Define a caller in view**
 ```kotlin
