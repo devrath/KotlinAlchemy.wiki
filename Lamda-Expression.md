@@ -18,3 +18,10 @@ val printName = { println("Welcome to our world") }
 printName()
 printName.invoke()
 ```
+
+## `Syntax of lamda expression`
+```kotlin
+val lamda : (DataType1,DataType2) -> ReturnType = { variable1:DataType1, variable2:DataType2 -> methodBody  }
+```
+<img width="1189" alt="Screenshot 2024-02-01 at 3 16 53 PM" src="https://github.com/devrath/KotlinAlchemy/assets/1456191/bd0b5e5b-926e-444e-870e-daf535f7bda5">
+
