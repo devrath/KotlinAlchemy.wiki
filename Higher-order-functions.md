@@ -16,7 +16,7 @@ val z = "Hello" // String literal
 * When we assign a function to a variable, It becomes a function literal
 * There are 2 types of function literal
   * Lamda Expression
-  * Anonymous Expression
+  * Anonymous function
 
 
 ## `Passing function as parameter`
