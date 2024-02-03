@@ -5,7 +5,7 @@
 | [Choosing b/w Data & Normal Classes](https://github.com/devrath/KotlinAlchemy/wiki/Kotlin:-Class-vs-DataClass#choosing-bw-data--normal-classes) |
 | [Key differences b/w normal & data class](https://github.com/devrath/KotlinAlchemy/wiki/Kotlin:-Class-vs-DataClass#key-differences-bw-normal--data-class) |
 | [In Data class - Shallow Copy vs Deep Copy](https://github.com/devrath/KotlinAlchemy/wiki/Kotlin:-Class-vs-DataClass#in-data-class---shallow-copy-vs-deep-copy) |
-| [Data class, Why is it thread safe]() |
+| [Data class, Why is it thread safe](https://github.com/devrath/KotlinAlchemy/wiki/Kotlin:-Class-vs-DataClass#data-class-why-is-it-thread-safe) |
 
 </div>
 
@@ -180,4 +180,15 @@ fun main() {
 }
 ``` 
 
-# `Data class, Why is it thread safe`
+# `Data class, Why is it thread-safe`
+* A data class can be made immutable, which means that the fields of the class are closed for modification. 
+* If we try to modify the fields, an exception will be thrown. Immutable data classes are thread-safe since their content cannot be changed.
+* When all properties of a data class are declared as val, the instances of that class become immutable, meaning their values cannot be changed after instantiation.
+* Since the data held by these classes cannot be modified once created, there is no risk of data corruption or unexpected behavior when accessed by multiple threads concurrently.
+```kotlin
+data class Person(val name: String, val age: Int)
+```
+* In this case, an instance of the Person class, once created, cannot be modified. If you need to change a property's value, you have to create a new instance with the updated values. This immutability guarantees that the data remains consistent and predictable, making instances of the class thread-safe.
+* _**NOTE:**_ However, it's important to note that while immutable data classes provide thread safety for the data they encapsulate, the overall thread safety of your application still depends on how you handle concurrency in other parts of your code, especially when dealing with shared mutable state.
+
+
