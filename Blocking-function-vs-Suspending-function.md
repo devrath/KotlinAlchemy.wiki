@@ -5,7 +5,7 @@
 
 # `Suspending Function`
 * Suspending functions are those, whose execution will not block the execution of the main function.
-* Other tasks can be executed until the blocking function is complete.
+* Other tasks can be executed until the suspending function is complete.
 * The Suspending function will not block the thread it executes.
 * _**NOTE:**_ A suspending function can only be called from a co-routine 
 #### `If the suspending function can only be called from another suspending function, How can the first suspending be called? 🤔`
