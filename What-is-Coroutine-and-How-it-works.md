@@ -69,7 +69,7 @@ public fun CoroutineScope.launch(
      * `LAZY` -> Starts the coroutine lazily. 
      * `ATOMIC` -> It is the same as default but it cannot be canceled before it starts.
      * `UNDISPATCHED` -> Runs the coroutine until the first suspension point.
-  * ** `suspend CoroutineScope.()`**-> It is a lambda where we need to pass the code that we want to execute and it's suspended because we can nest multiple coroutines in as children.
+  * **`suspend CoroutineScope.()`**-> It is a lambda where we need to pass the code that we want to execute and it's suspended because we can nest multiple coroutines in as children.
 
 # `Why the coroutine scope was created`
 * Actually in earlier versions of coroutine API's, There were problems like, Say the main coroutine finishes the child coroutines might not have finished, and used to create a lot of problems in handling them.
