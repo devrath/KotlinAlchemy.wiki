@@ -1,18 +1,42 @@
-**Define a caller in view**
+### `Example:1`
+**Output**
 ```kotlin
-AppButton(text = "Passing Functions as parameter", onClick = {
-            // Here will will calculate the square of a number
-            val input = 5
-            // Call the functionality
-            val result = viewModel.performOperation(input) { input ->
-                input * input
-            }
-            println(result)
-})
+Result of Addition:-> 3
+Result of Multiplication:-> 1
 ```
-**Define the calling function in the view model**
+
+**Code**
 ```kotlin
-fun performOperation(input: Int, operation: (Int) -> Int): Int {
-        return operation(input)
+fun main(args: Array<String>) {
+
+    val input = listOf(1,1,1)
+
+    val resultAddition = performOperation(input,::addition)
+    println("Result of Addition:-> $resultAddition")
+
+    val resultMultiplication = performOperation(input,::multiplication)
+    println("Result of Multiplication:-> $resultMultiplication")
+
 }
-``` 
+
+fun performOperation(input : List<Int>,operation:(List<Int>) -> Int): Int {
+    return operation(input)
+}
+
+/**
+ * ****************** Operations ******************
+ */
+// ADDITION
+fun addition(input:List<Int>): Int {
+    return input.sum()
+}
+// MULTIPLICATION
+fun multiplication(input:List<Int>): Int {
+    var result = 1;
+    input.forEach { result *= it }
+    return result
+}
+/**
+ * ****************** Operations ******************
+ */
+```
