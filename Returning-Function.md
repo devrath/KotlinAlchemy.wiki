@@ -1,22 +1,23 @@
-**Define a caller in view**
+### `Example:1`
+**Output**
 ```kotlin
-AppButton(text = "Passing Functions as parameter", onClick = {
-            // We pass a operation here
-            val addFunction = viewModel.createCalculator("add")
-            // We use the operation passed above to pass values for it
-            val resultAdd = addFunction(5, 3) // Result is 8
-            println("Result (Add): $resultAdd")
-})
+Start of Main program
+PERFORM FUNCTIONALITY
+End of Functionality
+End of Main program
 ```
-**Define the calling function in the view model**
+**Code**
 ```kotlin
-fun createCalculator(operator: String): (Int, Int) -> Int {
-        return when (operator) {
-            "add" -> { a, b -> a + b }
-            "subtract" -> { a, b -> a - b }
-            "multiply" -> { a, b -> a * b }
-            "divide" -> { a, b -> if (b != 0) a / b else 0 }
-            else -> throw IllegalArgumentException("Unknown operator: $operator")
-        }
+fun main(args: Array<String>) {
+   println("Start of Main program")
+   displayResult {
+       println("End of Functionality")
+   }
+   println("End of Main program")
 }
-``` 
+
+fun displayResult(endFunction:()->Unit){
+    println("PERFORM FUNCTIONALITY")
+    endFunction()
+}
+```
