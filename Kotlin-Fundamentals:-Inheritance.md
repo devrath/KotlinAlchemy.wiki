@@ -1,6 +1,6 @@
 ![png (2)](https://github.com/devrath/KotlinAlchemy/assets/1456191/1b29a7dd-c9e8-4d63-b47e-654e9312fc2d)
 
-### `Possible combinations of interface in kotlin`
+## `Possible combinations of interface in kotlin`
 ```kotlin
 interface KotlinInterface {
     // ALLOWED
@@ -27,7 +27,7 @@ interface KotlinInterface {
 
 
 
-### `Does kotlin support multiple inheritance`
+## `Does kotlin support multiple inheritance`
 * _**No, Kotlin does not support multiple inheritance in the traditional sense**_, where a class can directly inherit from multiple classes. 
 * This is by design to avoid the complexities and issues associated with multiple inheritance, such as the diamond problem.
 
