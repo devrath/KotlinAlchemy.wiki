@@ -23,7 +23,6 @@ fun performOperation(input : List<Int>,operation:(List<Int>) -> Int): Int {
     return operation(input)
 }
 
-
 // * ****************** Operations ******************
 // ADDITION
 fun addition(input:List<Int>): Int {
