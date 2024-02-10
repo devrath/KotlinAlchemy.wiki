@@ -29,7 +29,7 @@ A function that takes `String` as a parameter and returns `Int`
   * When using the first function, We pass the second function as an argument.
 
 
-**`Contents`**
+# `More reading`
 * [`kotlin literals`](https://github.com/devrath/KotlinAlchemy/wiki/Literals-in-kotlin)
 * [`Lamda Expression`](https://github.com/devrath/KotlinAlchemy/wiki/Lamda-Expression)
 * [`Passing function as parameter`](https://github.com/devrath/KotlinAlchemy/wiki/Passing-function-as-parameter)
