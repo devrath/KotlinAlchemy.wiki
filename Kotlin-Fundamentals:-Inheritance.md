@@ -1,5 +1,32 @@
 ![png (2)](https://github.com/devrath/KotlinAlchemy/assets/1456191/1b29a7dd-c9e8-4d63-b47e-654e9312fc2d)
 
+# `Possible combinations of interface in kotlin`
+```kotlin
+interface KotlinInterface {
+    // ALLOWED
+    fun printData()
+
+    // NOT-ALLOWED:--> Function 'printData1' without body cannot be private
+    //private fun functionDisplay()
+
+    // ALLOWED:---> They will not be over-ridden the children class since it is private
+    private fun functionSinging(){
+        println("I am singing")
+    }
+
+    // NOT-ALLOWED:--> An interface may not have a constructor
+    //constructor()
+
+    // ALLOWED:--> Observe we have not initialized a value
+    var anotherProperty: Int
+
+    // NOT-ALLOWED:--> Interface properties are abstract by default, and the implementing class is responsible for providing concrete values for these properties.
+    var nextProperty: Int = 5
+}
+```
+
+
+
 # `Does kotlin support multiple inheritance`
 * _**No, Kotlin does not support multiple inheritance in the traditional sense**_, where a class can directly inherit from multiple classes. 
 * This is by design to avoid the complexities and issues associated with multiple inheritance, such as the diamond problem.
