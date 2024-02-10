@@ -23,9 +23,8 @@ fun performOperation(input : List<Int>,operation:(List<Int>) -> Int): Int {
     return operation(input)
 }
 
-/**
- * ****************** Operations ******************
- */
+
+// * ****************** Operations ******************
 // ADDITION
 fun addition(input:List<Int>): Int {
     return input.sum()
@@ -36,7 +35,5 @@ fun multiplication(input:List<Int>): Int {
     input.forEach { result *= it }
     return result
 }
-/**
- * ****************** Operations ******************
- */
+// * ****************** Operations ******************
 ```
