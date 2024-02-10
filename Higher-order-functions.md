@@ -4,7 +4,7 @@
 * They enable functional programming concepts and allow you to write more concise and expressive code.
 
 **`Contents`**
-* [kotlin literals](https://github.com/devrath/KotlinAlchemy/wiki/Literals-in-kotlin)
-* [Lamda Expression](https://github.com/devrath/KotlinAlchemy/wiki/Lamda-Expression)
+* [`kotlin literals`](https://github.com/devrath/KotlinAlchemy/wiki/Literals-in-kotlin)
+* [`Lamda Expression`](https://github.com/devrath/KotlinAlchemy/wiki/Lamda-Expression)
 * [`Passing function as parameter`](https://github.com/devrath/KotlinAlchemy/wiki/Passing-function-as-parameter)
 * [`Returning Function`](https://github.com/devrath/KotlinAlchemy/wiki/Returning-Function)
