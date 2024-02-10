@@ -1,4 +1,4 @@
-# Definition
+# `Definition`
 * Higher-order functions are the ones that take `functions` as parameters or return `function` as a result.  
 * We can even store the higher-order function in a variable and a data structure.
 * They enable functional programming concepts and allow you to write more concise and expressive code.
