@@ -32,5 +32,6 @@ A function that takes `String` as a parameter and returns `Int`
 # `More reading`
 * [`kotlin literals`](https://github.com/devrath/KotlinAlchemy/wiki/Literals-in-kotlin)
 * [`Lamda Expression`](https://github.com/devrath/KotlinAlchemy/wiki/Lamda-Expression)
-* [`Passing function as parameter`](https://github.com/devrath/KotlinAlchemy/wiki/Passing-function-as-parameter)
+* [`Passing a function as parameter`](https://github.com/devrath/KotlinAlchemy/wiki/Passing-function-as-parameter)
 * [`Returning Function`](https://github.com/devrath/KotlinAlchemy/wiki/Returning-Function)
+* [`Higher Order Functions: Examples`](https://github.com/devrath/KotlinAlchemy/wiki/Higher-Order-Functions:-Examples)
