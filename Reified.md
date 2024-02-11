@@ -22,4 +22,5 @@ inline fun <reified T : Any> newInstance() {
 }
 ```
 ### `Marking with reified keyword`
-_**When you mark your generic type with a reified keyword, You will be able to access it during the runtime.**_
+* _**When you mark your generic type with a reified keyword, You will be able to access it during the runtime.**_
+* _**When using the `refied keyword`, it is necessary to mark the function as `inline`, As it enables the substitution of inline keyword with code**_
