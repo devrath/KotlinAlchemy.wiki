@@ -80,6 +80,12 @@ class OuterClass {
 val innerInstance = OuterClass().InnerClass()
 innerInstance.accessOuterProperty()
 ```
+#### Why Inner class is useful
+* It can be useful in scenarios where the inner class is accessing some properties and implementation of the outer class.
+* Without an existing Outer class, THe inner class cannot exist.
+* Basically the inner class is tied to the outer class.
+* Using the inner class we can group and keep the related logics together.
+
 
 In summary:
 - **Nested class:** Doesn't have access to the outer class by default.
