@@ -11,3 +11,10 @@
 | [**`𝚁𝚎𝚙𝚕𝚒𝚌𝚊𝚝𝚒𝚗𝚐 𝚝𝚑𝚎 𝚎𝚗𝚞𝚖 𝚏𝚞𝚗𝚌𝚝𝚒𝚘𝚗𝚊𝚕𝚒𝚝𝚢 𝚞𝚜𝚒𝚗𝚐 𝚜𝚎𝚊𝚕𝚎𝚍 𝚌𝚕𝚊𝚜𝚜𝚎𝚜`**](https://github.com/devrath/KotlinAlchemy/wiki/Replicating-the-enum-functionality-using-sealed-classes) |
 
 </div>
+
+### `Summarizing the definition`
+* `Sealed classes` are collection of `instances` while the `enum` are the collection of `values`.
+* Usage of `when` expression with `enum`.
+* Limiting the hierarchy of classes.
+* Can create multiple instances of sub-types.
+
