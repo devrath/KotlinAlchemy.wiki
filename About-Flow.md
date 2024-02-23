@@ -14,7 +14,7 @@
 * Each subscriber has its flow but in channels, all the subscribers share the emissions.
 
 ## `Cancelling flow`
-* We need to collect a flow in a co-routine, THe co-routine has a `job` reference that is used to handle the coroutine
+* We need to collect a flow in a co-routine, The co-routine has a `job` reference that is used to handle the coroutine
 * When we cancel the job, THe flow associated with the subscriber is canceled 
 * As we already know if there are no subscribers the flow will not be in an active state.
 * **Important** to note that in channels when u cancel the Channel all the subscribers are cancelled but in flows, When you cancel a consumer the other consumers might not cancel and continue to execute.
