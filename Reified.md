@@ -29,3 +29,4 @@ inline fun <reified T : Any> newInstance() {
 ### `Summary`
 * **Problem**: When we use generics in kotlin and try to cast a Type in a function, The Type erasure happens and the compiler throws an error
 * **Solution**: We can just mark the left of the type `T` with `reified` and make that generic function inline so that the code is substituted at compile time so the appropriate type would be available.
+* **Usecase**: When we use Gson to convert to JSON, Say this conversion function we make as generic so that it works with any class 
