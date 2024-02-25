@@ -23,4 +23,9 @@ inline fun <reified T : Any> newInstance() {
 ```
 ### `Marking with reified keyword`
 * _**When you mark your generic type with a reified keyword, You will be able to access it during the runtime.**_
-* _**When using the `refied keyword`, it is necessary to mark the function as `inline`, As it enables the substitution of inline keyword with code**_
+* _**When using the `reified keyword`, it is necessary to mark the function as `inline`, As it enables the substitution of the inline keyword with code**_
+
+
+### `Summary`
+* **Problem**: When we use generics in kotlin and try to cast a Type in a function, The Type erasure happens and the compiler throws an error
+* **Solution**: We can just mark the left of the type `T` with `reified` and make that generic function inline so that the code is substituted at compile time so the appropriate type would be available.
