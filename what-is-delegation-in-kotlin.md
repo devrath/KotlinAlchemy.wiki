@@ -4,6 +4,7 @@ By using delegation, a class can reuse code from another class without directly 
 
 Here's a simple example to illustrate delegation in Kotlin:
 
+**Code**
 ```kotlin
 interface Printer {
     fun printMessage(message: String)
@@ -23,6 +24,11 @@ fun main() {
 
     decoratedPrinter.printMessage("Hello, Kotlin!")
 }
+```
+
+**Output**
+```kotlin
+BasicPrinter: Hello, Kotlin!
 ```
 
 In this example, `BasicPrinter` is a class that implements the `Printer` interface. `DecoratedPrinter` is another class that also implements the `Printer` interface but delegates the `printMessage` function to an instance of `Printer` passed in its constructor. This means that `DecoratedPrinter` does not contain the actual implementation of `printMessage` but relies on the delegated `Printer` instance to perform the printing.
