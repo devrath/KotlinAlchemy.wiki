@@ -6,8 +6,8 @@
 
 | `𝙲𝙾𝙽𝚃𝙴𝙽𝚃𝚂` |
 | ---------- |
-| [`Class Deligation`](https://github.com/devrath/KotlinAlchemy/wiki/Kotlin-Basic-Fundamentals) |
-| [`Property Deligation`](https://github.com/devrath/KotlinAlchemy/blob/main/README.md#kotlin-powers) |
+| [`Class Deligation`](https://github.com/devrath/KotlinAlchemy/wiki/what-is-delegation-in-kotlin#defining-class-delegation) |
+| [`Property Deligation`]() |
 
 </div>
 
@@ -77,5 +77,5 @@ class SchoolDemoTwo(
 ): Student by student
 ```
 
-
+## `Property delegation`
 
