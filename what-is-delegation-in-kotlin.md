@@ -1,13 +1,18 @@
+## Defining class deligation
 Delegation in kotlin means, Delegating the responsibility to other objects.
 
-**Output**
+#### `Observation`
+* Notice in the place without using the `by` delegation we can observe there is more boiler code present.
+* It is handled in Android by using the `by` keyword and as noticed, Significantly the boilerplate code is reduced.
+
+#### `Output`
 ```kotlin
 David is studying
 <--------------->
 David is studying
 ```
 
-**Code**
+#### `Code`
 ```kotlin
 fun main(args: Array<String>) {
 
