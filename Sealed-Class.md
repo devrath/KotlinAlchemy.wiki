@@ -13,8 +13,9 @@
 </div>
 
 ### `Summarizing the definition`
-* `Sealed classes` are collection of `instances` while the `enum` are the collection of `values`.
+* `Sealed classes` are a collection of `instances` while the `enum` is the collection of `values`.
 * Usage of `when` expression with `enum`.
 * Limiting the hierarchy of classes.
 * Can create multiple instances of sub-types.
+* sealed class is abstract by default
 
