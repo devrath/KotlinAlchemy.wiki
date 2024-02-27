@@ -2,6 +2,15 @@
   * [Class Deligation]()
   * [Property Deligation]()
 
+<div align="center">
+
+| `𝙲𝙾𝙽𝚃𝙴𝙽𝚃𝚂` |
+| ---------- |
+| [`Class Deligation`](https://github.com/devrath/KotlinAlchemy/wiki/Kotlin-Basic-Fundamentals) |
+| [`Property Deligation`](https://github.com/devrath/KotlinAlchemy/blob/main/README.md#kotlin-powers) |
+
+</div>
+
 
 ## `Defining class delegation`
 Delegation in kotlin means, Delegating the responsibility to other objects.
