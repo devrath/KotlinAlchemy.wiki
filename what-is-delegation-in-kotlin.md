@@ -1,4 +1,9 @@
-## Defining class deligation
+* `Contents`
+  * [Class Deligation]()
+  * [Property Deligation]()
+
+
+## `Defining class delegation`
 Delegation in kotlin means, Delegating the responsibility to other objects.
 
 #### `Observation`
