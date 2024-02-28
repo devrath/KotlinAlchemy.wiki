@@ -42,3 +42,26 @@ This is the result
 In this example, the `expensiveProperty` is only computed when it is first accessed. The lambda expression provided to `lazy` is the initializer for the property, and its result is cached and returned for subsequent accesses.
 
 This can be useful for scenarios where you want to avoid unnecessary computations, especially if the property might not be used during the entire lifecycle of the object.
+
+## `Thread safety modes`
+
+public enum class LazyThreadSafetyMode {
+
+    /**
+     * Locks are used to ensure that only a single thread can initialize the [Lazy] instance.
+     */
+    SYNCHRONIZED,
+
+    /**
+     * Initializer function can be called several times on concurrent access to uninitialized [Lazy] instance value,
+     * but only the first returned value will be used as the value of [Lazy] instance.
+     */
+    PUBLICATION,
+
+    /**
+     * No locks are used to synchronize an access to the [Lazy] instance value; if the instance is accessed from multiple threads, its behavior is undefined.
+     *
+     * This mode should not be used unless the [Lazy] instance is guaranteed never to be initialized from more than one thread.
+     */
+    NONE,
+}
