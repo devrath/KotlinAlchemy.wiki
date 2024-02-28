@@ -82,7 +82,8 @@ class SchoolDemoTwo(
 
 ## `Property delegation`
 
-## `Stop using base activity & use delegation`
+## [`Stop using base activity & use delegation`](Delegation Example: Log events onStart() and onResume()
+)
 * We used to use the `base-activity` to have some behavior for all our activities or some of the activities, For this kind of we needed the inheritance there.
 * Well there is an alternative way of using inheritance, Well it is called delegation.
 * Consider the use case
@@ -90,5 +91,6 @@ class SchoolDemoTwo(
   * Say now you have a functionality `functionality-2` that you want in some another activity --> You create another base activity and add that functionality. You again can use the base activity as a parent with children where you need.
   * Now if you want both `functionality-1` and `functionality-2` in some other scenario we might need a new base activity to be created
   * Use can use delegation to solve this.
+
 
 
