@@ -45,6 +45,7 @@ This can be useful for scenarios where you want to avoid unnecessary computation
 
 ## `Thread safety modes`
 
+```java
 public enum class LazyThreadSafetyMode {
 
     /**
@@ -59,9 +60,10 @@ public enum class LazyThreadSafetyMode {
     PUBLICATION,
 
     /**
-     * No locks are used to synchronize an access to the [Lazy] instance value; if the instance is accessed from multiple threads, its behavior is undefined.
+     * No locks are used to synchronize access to the [Lazy] instance value; if the instance is accessed from multiple threads, its behavior is undefined.
      *
      * This mode should not be used unless the [Lazy] instance is guaranteed never to be initialized from more than one thread.
      */
     NONE,
 }
+```java
