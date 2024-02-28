@@ -34,9 +34,6 @@
 | **API**             | Rich set of APIs for common operations                      | Limited set of APIs due to lazy evaluation                  |
 | **Examples**        | ```kotlin val list = mutableListOf(1, 2, 3)```               | ```kotlin val sequence = sequenceOf(1, 2, 3)```             |
 
-**Note:** This table provides a brief overview, and you can expand on each point in your README based on the specific details you want to highlight. Adjust and add information as necessary for your project documentation.
-
-
 ## `Performance comparison on collection and sequence`
 * Whether you use `collection` or `sequence`, The order of operators matters.
 * When used with small data `collections` or `sequences` does not matter.
