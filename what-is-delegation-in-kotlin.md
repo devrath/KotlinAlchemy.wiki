@@ -4,7 +4,7 @@
 | ---------- |
 | [`What is meant by delegation`](https://github.com/devrath/KotlinAlchemy/wiki/what-is-delegation-in-kotlin#what-is-meant-by-delegation) |
 | [`Using delegation with Lazy`](https://github.com/devrath/KotlinAlchemy/wiki/what-is-delegation-in-kotlin#using-delegation-with-lazy) |
-| [`Using delegation with Observable`]() |
+| [`Using delegation with Observable`](https://github.com/devrath/KotlinAlchemy/wiki/what-is-delegation-in-kotlin#using-delegation-with-observable) |
 | [`Deligating objects`](https://github.com/devrath/KotlinAlchemy/wiki/what-is-delegation-in-kotlin#deligating-objects) |
 | [`Property Deligation`](https://github.com/devrath/KotlinAlchemy/wiki/what-is-delegation-in-kotlin#property-delegation) |
 | [`Stop using base activity & use delegation`](https://github.com/devrath/KotlinAlchemy/wiki/what-is-delegation-in-kotlin#stop-using-base-activity--use-delegation) |
@@ -17,7 +17,7 @@
 * Kotlin supports this natively.  
 
 ## [`Using delegation with Lazy`](https://github.com/devrath/KotlinAlchemy/wiki/What-is-%22by-Lazy%22-in-kotlin)
-## [`Using delegation with Observable`]()
+## [`Using delegation with Observable`](https://github.com/devrath/KotlinAlchemy/wiki/Delegation-:-By-using-Observable)
 ## `Deligating objects`
 Delegation in kotlin means, Delegating the responsibility to other objects.
 
