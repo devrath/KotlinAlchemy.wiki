@@ -81,6 +81,9 @@ class SchoolDemoTwo(
 ```
 
 ## `Property delegation`
+* With the property delegation, We can override the getter and setter methods and easily be able to share this behavior.
+* Basically once we override the properties, we can provide our own implementation that can be re-used across multiple places where same behaviour is needed
+* [Example](https://github.com/devrath/KotlinAlchemy/wiki/Delegation:-using-Property-Delegation-in-kotlin)
 
 ## [`Stop using base activity & use delegation`](https://github.com/devrath/KotlinAlchemy/wiki/Delegation-Example:-Log-events-onStart()-and-onResume())
 * We used to use the `base-activity` to have some behavior for all our activities or some of the activities, For this kind of we needed the inheritance there.
