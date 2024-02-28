@@ -82,8 +82,7 @@ class SchoolDemoTwo(
 
 ## `Property delegation`
 
-## [`Stop using base activity & use delegation`](Delegation Example: Log events onStart() and onResume()
-)
+## [`Stop using base activity & use delegation`](https://github.com/devrath/KotlinAlchemy/wiki/Delegation-Example:-Log-events-onStart()-and-onResume())
 * We used to use the `base-activity` to have some behavior for all our activities or some of the activities, For this kind of we needed the inheritance there.
 * Well there is an alternative way of using inheritance, Well it is called delegation.
 * Consider the use case
