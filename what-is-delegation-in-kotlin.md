@@ -8,6 +8,11 @@
 </div>
 
 
+## `What is meant by delegation`
+* Delegation is an object-oriented pattern that helps in code reuse without using inheritance.
+* Kotlin supports this natively.  
+
+
 ## `Deligating objects`
 Delegation in kotlin means, Delegating the responsibility to other objects.
 
