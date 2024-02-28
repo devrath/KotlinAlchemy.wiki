@@ -3,6 +3,7 @@
 | `𝙲𝙾𝙽𝚃𝙴𝙽𝚃𝚂` |
 | ---------- |
 | [`What is meant by delegation`](https://github.com/devrath/KotlinAlchemy/wiki/what-is-delegation-in-kotlin#what-is-meant-by-delegation) |
+| [`Using delegation with Lazy`]() |
 | [`Deligating objects`](https://github.com/devrath/KotlinAlchemy/wiki/what-is-delegation-in-kotlin#deligating-objects) |
 | [`Property Deligation`](https://github.com/devrath/KotlinAlchemy/wiki/what-is-delegation-in-kotlin#property-delegation) |
 | [`Stop using base activity & use delegation`](https://github.com/devrath/KotlinAlchemy/wiki/what-is-delegation-in-kotlin#stop-using-base-activity--use-delegation) |
@@ -14,6 +15,7 @@
 * Delegation is an object-oriented pattern that helps in code reuse without using inheritance.
 * Kotlin supports this natively.  
 
+## [`Using delegation with Lazy`](https://github.com/devrath/KotlinAlchemy/wiki/What-is-%22by-Lazy%22-in-kotlin)
 
 ## `Deligating objects`
 Delegation in kotlin means, Delegating the responsibility to other objects.
@@ -44,7 +46,7 @@ fun main(args: Array<String>) {
 }
 
 /**
- * Studying can perform the action of studying
+ * Studying can act studying
  */
 interface Student {
     fun studying()
