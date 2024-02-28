@@ -2,7 +2,7 @@
 * Notice in the output every time we modify the variable, It gives the `oldValue` and `newValue`.
 * We can do something in the block when the value is accessed or modified.
 * If we just access the variable, it will just return the value, and the block is not executed.
-* Note we cannot reassign  the variable inside the block
+* Note we cannot reassign  the variable inside the block.
 
 **Code**
 ```kotlin
