@@ -90,6 +90,6 @@ class SchoolDemoTwo(
   * Say now you have a functionality `functionality-2` that you want in some another activity --> You create another base activity and add that functionality. You again can use the base activity as a parent with children where you need.
   * Now if you want both `functionality-1` and `functionality-2` in some other scenario we might need a new base activity to be created
   * Use can use delegation to solve this.
-
+* [Demo](https://github.com/devrath/KotlinAlchemy/wiki/Delegation-Example:-Log-events-onStart()-and-onResume())
 
 
