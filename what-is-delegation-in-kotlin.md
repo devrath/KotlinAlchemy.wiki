@@ -3,7 +3,7 @@
 | `𝙲𝙾𝙽𝚃𝙴𝙽𝚃𝚂` |
 | ---------- |
 | [`What is meant by delegation`](https://github.com/devrath/KotlinAlchemy/wiki/what-is-delegation-in-kotlin#what-is-meant-by-delegation) |
-| [`Using delegation with Lazy`]() |
+| [`Using delegation with Lazy`](https://github.com/devrath/KotlinAlchemy/wiki/what-is-delegation-in-kotlin#using-delegation-with-lazy) |
 | [`Deligating objects`](https://github.com/devrath/KotlinAlchemy/wiki/what-is-delegation-in-kotlin#deligating-objects) |
 | [`Property Deligation`](https://github.com/devrath/KotlinAlchemy/wiki/what-is-delegation-in-kotlin#property-delegation) |
 | [`Stop using base activity & use delegation`](https://github.com/devrath/KotlinAlchemy/wiki/what-is-delegation-in-kotlin#stop-using-base-activity--use-delegation) |
