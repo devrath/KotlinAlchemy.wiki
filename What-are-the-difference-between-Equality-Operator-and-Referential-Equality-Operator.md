@@ -26,6 +26,23 @@ In Kotlin, `==` and `===` are used for equality comparisons, but they serve diff
    println(x === z)  // true, both references point to the same object
    ```
 
+3. Prints: true for integers (primitive types share the same memory)
+
+```kotlin
+val firstInput = 5
+val secondInput = 5
+
+println(firstInput === secondInput) // Prints: true for integers (primitive types share the same memory)
+```
+
+4. Prints: false (different objects with the same content)
+```kotlin
+val firstList = listOf(1, 2, 3)
+val secondList = listOf(1, 2, 3)
+
+println(firstList === secondList) // Prints: false (different objects with the same content)
+```
+
 In summary:
 - Use `==` for checking if the content or values are the same.
 - Use `===` for checking if two references point to the exact same object in memory.
