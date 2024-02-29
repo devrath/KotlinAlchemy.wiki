@@ -2,6 +2,7 @@
 #### `If there is just one item that satisfies the condition`
 **Code**
 ```kotlin
+data class Country(val name: String, val isDemocracy: Boolean)
 val countriesList = mutableListOf(
     Country(name = "USA", isDemocracy = true),
     Country(name = "Australia", isDemocracy = true),
