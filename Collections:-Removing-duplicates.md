@@ -1,3 +1,5 @@
+## `Removing duplicates from list of strings`
+
 **`code`**
 ```kotlin
 val input = arrayOf("USA", "Australia", "USA", "Russia", "Russia", "England")
