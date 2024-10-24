@@ -42,3 +42,8 @@ class UserManager {
     }
 }
 ```
+**Usage**
+```kotlin
+val userManager = UserManager()
+userManager.modifyUserStatus(UserStatus.ACTIVE)
+```
